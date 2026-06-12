@@ -1,2 +1,1346 @@
--- This script was generated using the MoonVeil Obfuscator v1.4.5 [https://moonveil.cc]
-local Fa,xc,ne,Oc,id,Tb=type,bit32.bxor,getmetatable,pairs local vb,Cd,Df,ke,Aa,Yc,md,Hd,Dd,Ha,ka,nf,gf,Ne,Oe,Zd,we,xe,j,hb,p,ta,P,e_,De,We,G,ld,Kd,sc,nb,Qa,if_,Pf,Ff,Gd,ac,Fe,ea,qa,yc,Vd,ra,Wc;j=(getfenv());ea,if_,ld=(string.char),(string.byte),(bit32 .bxor);Gd=function(Ud,fc)local Bf,n_,ef,La,Bb,_f,q,_e;q,n_={},function(mf,Ca,hc)q[Ca]=xc(mf,16910)-xc(hc,62211)return q[Ca]end;_e=q[-22782]or n_(122092,-22782,23449)repeat if _e>39997 then if _e>61752 then Bb='';_f,_e,Bf,ef=(#Ud-1)+142,q[32455]or n_(84878,32455,40166),1,142 else if(Bf>=0 and ef>_f)or((Bf<0 or Bf~=Bf)and ef<_f)then _e=q[27543]or n_(57546,27543,63839)else _e=15163 end end elseif _e>39323 then ef=ef+Bf;La=ef if ef~=ef then _e=39016 else _e=q[24958]or n_(124108,24958,18057)end elseif _e>=39016 then if _e<=39016 then return Bb else La=ef if _f~=_f then _e=q[16160]or n_(93169,16160,25236)else _e=61752 end end else _e,Bb=q[6386]or n_(66433,6386,22097),Bb..ea(ld(if_(Ud,(La-142)+1),if_(fc,(La-142)%#fc+1)))end until _e==15002 end;ac=(select);ka=(function(...)return{[1]={...},[2]=ac('#',...)}end);Hd=((function()local function Kf(Ka,tc,ha)if tc>ha then return end return Ka[tc],Kf(Ka,tc+1,ha)end return Kf end)());vb,P=(string.gsub),(string.char);gf=(function(ye)ye=vb(ye,'[^ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=]','')return(ye:gsub('.',function(Pb)if(Pb=='=')then return''end local Hf,Wb='',(('ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/'):find(Pb)-1)for dc=6,1,-1 do Hf=Hf..(Wb%2^dc-Wb%2^(dc-1)>0 and'1'or'0')end return Hf end):gsub('%d%d%d?%d?%d?%d?%d?%d?',function(Db)if(#Db~=8)then return''end local da=0 for wc=1,8 do da=da+(Db:sub(wc,wc)=='1'and 2^(8-wc)or 0)end return P(da)end))end);we,Df,ta,We,Vd,ra,G,Wc=j[Gd('\237PG\247JR','\158$5')][Gd('\219\131\133\207\142\158','\174\237\245')],j[Gd('\163\4\136\185\30\157','\208p\250')][Gd('\168\174\185','\219')],j[Gd('Y%\163C?\182','*Q\209')][Gd('y\152o\132','\27\225')],j[Gd(':\6,\\j','Xo')][Gd('\222z\29\219o\1','\178\tu')],j[Gd('\211\130\197\216\131','\177\235')][Gd('d\153\128\127\140\156','\22\234\232')],j[Gd('v\254\96\164&','\20\151')][Gd('\209\0\221\5','\179a')],j[Gd('\140g\154j\157','\248\6')][Gd('\196\222\15\196\208\21','\167\177a')],{};md=(function(rd)local sa=Wc[rd]if sa then return sa end local yd,df,Me,Ae,eb=We(1,11),We(1,5),1,{},''while Me<=#rd do local ub=ta(rd,Me);Me=Me+1 for pd=79,(8)+78 do local ed=nil if ra(ub,1)~=0 then if Me<=#rd then ed=Df(rd,Me,Me);Me=Me+1 end else if not(Me+1<=#rd)then else local qe=we(Gd(',[ ','\18'),rd,Me);Me=Me+2 local la,Gc=#eb-Vd(qe,5),ra(qe,(df-1))+3;ed=Df(eb,la,la+Gc-1)end end ub=Vd(ub,1)if not(ed)then else Ae[#Ae+1]=ed;eb=Df(eb..ed,-yd)end end end local le=G(Ae);Wc[rd]=le return le end);nb=(function()local x,fb,zf,Tc,cd,O,kb,be,xa,fd,Vc,td=j[Gd('\16\204\6\150@','r\165')][Gd('\167(\170\"','\197P')],j[Gd('\153\238\143\180\201','\251\135')][Gd('Y\29U\24',';|')],j[Gd('6\228 \190f','T\141')][Gd('JGZ','(')],j[Gd('\199\27\209A\151','\165r')][Gd('\135b\189\130w\161','\235\17\213')],j[Gd('\205v\219,\157','\175\31')][Gd('\223\155\5\196\142\25','\173\232m')],j[Gd(',\31\190\54\5\171','_k\204')][Gd('\143\137\158','\252')],j[Gd('a\21\146{\15\135','\18a\224')][Gd('\127\233l\227','\15\136')],j[Gd('p\b\22j\18\3','\3|d')][Gd('Y\234_M\231D',',\132/')],j[Gd('\nZ\152\16@\141','y.\234')][Gd('\155\140\153','\233')],j[Gd('\29\228\v\233\f','i\133')][Gd('\"\23\49\29','Rv')],j[Gd('a7w:p','\21V')][Gd('i\156\154}\145\129','\28\242\234')],j[Gd('&Y0T7','R8')][Gd('\145p\249\157l\254','\248\30\138')]local function Ld(Fd,zc,J,F,Sb)local Kc,Ub,Ee,Gf=Fd[zc],Fd[J],Fd[F],Fd[Sb]local Td;Kc=fb(Kc+Ub,4294967295);Td=x(Gf,Kc);Gf=fb(zf(Tc(Td,16),cd(Td,16)),4294967295);Ee=fb(Ee+Gf,4294967295);Td=x(Ub,Ee);Ub=fb(zf(Tc(Td,12),cd(Td,20)),4294967295);Kc=fb(Kc+Ub,4294967295);Td=x(Gf,Kc);Gf=fb(zf(Tc(Td,8),cd(Td,24)),4294967295);Ee=fb(Ee+Gf,4294967295);Td=x(Ub,Ee);Ub=fb(zf(Tc(Td,7),cd(Td,25)),4294967295);Fd[zc],Fd[J],Fd[F],Fd[Sb]=Kc,Ub,Ee,Gf return Fd end local Jb,Xc={0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0},{0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0}local Va=function(S,Ke,Nc)Jb[1],Jb[2],Jb[3],Jb[4]=2814899724,417218485,1315440359,3824776569 for Pd=256,(8)+255 do Jb[(Pd-255)+4]=S[(Pd-255)]end Jb[13]=Ke for k=115,(3)+114 do Jb[(k-114)+13]=Nc[(k-114)]end for kf=205,(16)+204 do Xc[(kf-204)]=Jb[(kf-204)]end for Of=127,(10)+126 do Ld(Xc,1,5,9,13);Ld(Xc,2,6,10,14);Ld(Xc,3,7,11,15);Ld(Xc,4,8,12,16);Ld(Xc,1,6,11,16);Ld(Xc,2,7,12,13);Ld(Xc,3,8,9,14);Ld(Xc,4,5,10,15)end for zd=196,(16)+195 do Jb[(zd-195)]=fb(Jb[(zd-195)]+Xc[(zd-195)],4294967295)end return Jb end local function gd(cf,ud,Y,v,a_)local pb=#v-a_+1 if not(pb<64)then else local I=O(v,a_);v=I..xa(Gd('\187','\187'),64-pb);a_=1 end j[Gd('\180_\142\176^\137','\213,\253')](#v>=64)local va,_a=fd(be(Gd('\223N\165@\224p\203\152r.\226t\156L3?\215N\165@\224p\203\152r.\226t\156L3?\215','\227\a\145\t\212\57\255\209Fg\214=\168\5\av'),v,a_)),Va(cf,ud,Y)for A=190,(16)+189 do va[(A-189)]=x(va[(A-189)],_a[(A-189)])end local T=kb(Gd('?\147\164\27\181\56\141\205h\rh\28\227-\186l7\147\164\27\181\56\141\205h\rh\28\227-\186l7','\3\218\144R\129q\185\132\\D\\U\215d\142%'),Vc(va))if not(pb<64)then else T=O(T,1,pb)end return T end local function qf(ff)local Ea=''for Qd=145,(#ff)+144 do Ea=Ea..ff[(Qd-144)]end return Ea end local function ce(bf,B,u_,Rf)local ze,se_,W,Qb=fd(be(Gd('\15\238_\160\156\247\30x\a\238_\160\156\247\30x\a','3\167k\233\168\190*1'),bf)),fd(be(Gd('\148\212_\225\169\"\156','\168\157k'),u_)),{},1 while Qb<=#Rf do td(W,gd(ze,B,se_,Rf,Qb));Qb=Qb+64;B=B+1 end return qf(W)end return function(Cb,Yb,uc)return ce(uc,0,Yb,Cb)end end)();sc=(function()local Ib,ge,Ed,qc,oc,ie,ec,Vb,Je,re_,sb=j[Gd('\229\220\243\134\181','\135\181')][Gd('/W\"M','M9')],j[Gd(')\165?\255y','K\204')][Gd('\171$\166.','\201\\')],j[Gd('%\226\51\184u','G\139')][Gd('7\177n,\164r','E\194\6')],j[Gd('\160 \182z\240','\194I')][Gd('\f\164R\t\177N','\96\215:')],j[Gd('\16\f\6V@','re')][Gd('\135\205\139\200','\229\172')],j[Gd('\21W\3\rE','w>')][Gd('\141\128\157','\239')],j[Gd('\231\155\241\150\246','\147\250')][Gd('}\139Pq\151W','\20\229#')],j[Gd('\202G\220J\219','\190&')][Gd('\\\56\135H5\156',')V\247')],j[Gd('\171\53\190\177/\171','\216A\204')][Gd('\189\170\191','\207')],j[Gd('\244\140P\238\150E','\135\248\"')][Gd('\172\203\174\209','\207\163')],j[Gd('\af\248\29|\237','t\18\138')][Gd('\189\136\171\148','\223\241')]local function kc(zb,N)local _d,Xe=Ed(zb,N),qc(zb,32-N)return oc(ie(_d,Xe),4294967295)end local ae=function(Ga)local Bc={1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298}local function Pe(m)local Lf=#m local nd=Lf*8;m=m..Gd('\212','T')local hf=64-((Lf+9)%64)if hf~=64 then m=m..Je(Gd('v','v'),hf)end m=m..re_(oc(Ed(nd,56),255),oc(Ed(nd,48),255),oc(Ed(nd,40),255),oc(Ed(nd,32),255),oc(Ed(nd,24),255),oc(Ed(nd,16),255),oc(Ed(nd,8),255),oc(nd,255))return m end local function Zb(aa)local Rd={}for K=29,(#aa)+28,64 do ec(Rd,aa[Gd('\155\157\138','\232')](aa,(K-28),(K-28)+63))end return Rd end local function D(hd,tb)local Cf={}for s_=112,(64)+111 do if(s_-111)<=16 then Cf[(s_-111)]=ie(qc(sb(hd,((s_-111)-1)*4+1),24),qc(sb(hd,((s_-111)-1)*4+2),16),qc(sb(hd,((s_-111)-1)*4+3),8),sb(hd,((s_-111)-1)*4+4))else local ue,Yd=ge(kc(Cf[(s_-111)-15],7),kc(Cf[(s_-111)-15],18),Ed(Cf[(s_-111)-15],3)),ge(kc(Cf[(s_-111)-2],17),kc(Cf[(s_-111)-2],19),Ed(Cf[(s_-111)-2],10));Cf[(s_-111)]=oc(Cf[(s_-111)-16]+ue+Cf[(s_-111)-7]+Yd,4294967295)end end local Z,db,Qf,Nf,Ge,Ma,Mc,qb=Vb(tb)for U=212,(64)+211 do local Ya,Sd=ge(kc(Ge,6),kc(Ge,11),kc(Ge,25)),ge(oc(Ge,Ma),oc(Ib(Ge),Mc))local R,Nd,Uc=oc(qb+Ya+Sd+Bc[(U-211)]+Cf[(U-211)],4294967295),ge(kc(Z,2),kc(Z,13),kc(Z,22)),ge(oc(Z,db),oc(Z,Qf),oc(db,Qf))local rb=oc(Nd+Uc,4294967295);qb=Mc;Mc=Ma;Ma=Ge;Ge=oc(Nf+R,4294967295);Nf=Qf;Qf=db;db=Z;Z=oc(R+rb,4294967295)end return oc(tb[1]+Z,4294967295),oc(tb[2]+db,4294967295),oc(tb[3]+Qf,4294967295),oc(tb[4]+Nf,4294967295),oc(tb[5]+Ge,4294967295),oc(tb[6]+Ma,4294967295),oc(tb[7]+Mc,4294967295),oc(tb[8]+qb,4294967295)end Ga=Pe(Ga)local Oa,ad,Jc=Zb(Ga),{1779033703,3144134277,1013904242,2773480762,1359893119,2600822924,528734635,1541459225},''for lc,_b in j[Gd('H\21XH\23J','!e9')](Oa)do ad={D(_b,ad)}end for ia,C in j[Gd('OsNOq\\','&\3/')](ad)do Jc=Jc..re_(oc(Ed(C,24),255));Jc=Jc..re_(oc(Ed(C,16),255));Jc=Jc..re_(oc(Ed(C,8),255));Jc=Jc..re_(oc(C,255))end return Jc end return ae end)()local jd,Ic,r_,Ba,xb,E,ee,Q,Wa,za,ve,d_,jf,Re,ma,of,Mf,Ue,gc,tf,He,ga,uf,Sc,z,wf,ab,Ad,Ua,If=j[Gd('\222\145\218\141','\170\232')],j[Gd('\168\131\185\140\180','\216\224')],j[Gd('|\31k\2k','\25m')],j[Gd('\197\6\49\192\220\v:\199','\177i_\181')],j[Gd('\233_:\237^=','\136,I')],j[Gd('\248\\\190\238Z\166','\139\57\210')],j[Gd('\16v\254\22k\24\2g\235\25b\t','c\19\138{\14l')],j[Gd('U\246\173O\236\184','&\130\223')][Gd('.\146P%\156V','H\253\"')],j[Gd('\225\17B\251\vW','\146e0')][Gd('\130\22\"\150\27\57','\247xR')],j[Gd('\v\203\24\17\209\r','x\191j')][Gd('iox','\26')],j[Gd('Kn\238Qt\251','8\26\156')][Gd(']\145K\141','?\232')],j[Gd('\206]\142\212G\155','\189)\252')][Gd('\169j\171p','\202\2')],j[Gd('\247\200\225\197\230','\131\169')][Gd('\16\247\v\253','}\152')],j[Gd('&o0b7','R\14')][Gd('\aV\20\\','w7')],j[Gd('Z\155L\150K','.\250')][Gd('\196\230,\198\224,','\167\148I')],j[Gd('e\255s\242t','\17\158')][Gd('\230\51\246\234/\241','\143]\133')],j[Gd('+n=c:','_\15')][Gd(',(!,&;','OGO')],j[Gd('\216\247\b\31\206\236\19\30\222','\187\152zp')][Gd('\198\139\160\196\141\160','\165\249\197')],j[Gd('\177\167k\30\167\188p\31\183','\210\200\25q')][Gd('\189A\161D\160','\196(')],j[Gd('W\246\57\28A\237\"\29Q','4\153Ks')][Gd('\222\28d\217\20r','\172y\23')],j[Gd('\232\21\2\f\254\14\25\r\238','\139zpc')][Gd('6\146:\141\48','U\254')],j[Gd('Us%Ts?D','2\22Q')],j[Gd('\132\164\146\254\212','\230\205')][Gd('KF[',')')],j[Gd('\215\173\193\247\135','\181\196')][Gd('\30\31\19\21','|g')],j[Gd('\143/\153u\223','\237F')][Gd('PV\\S','27')],j[Gd('\242\215\228\141\162','\144\190')][Gd('\157\29\154\26\139','\255i')],j[Gd('\203\161\221\251\155','\169\200')][Gd('g\20c|\1\127','\21g\v')],j[Gd('I3_i\25','+Z')][Gd('/\195\209*\214\205','C\176\185')],j[Gd("!}7\'q",'C\20')][Gd('\96\49\177w(\166q','\5I\197')],{[43872]={{6,3,false},{1,2,true},{3,0,true},{3,3,true},{5,3,false},{3,5,false},{0,2,true},{0,3,true},{6,0,true},{3,3,false},{1,2,false},{1,5,true},{6,7,true},{3,0,true},{3,8,false},{5,0,true},{3,3,false},{5,3,true},{8,4,true},{6,7,false},{1,1,true},{0,9,true},{3,5,true},{8,4,false},{0,7,true},{5,3,false},{3,3,false},{3,3,true},{8,6,false},{3,0,true},{3,3,false},{5,7,true},{6,0,false},{3,6,false},{5,3,true},{0,6,true},{3,6,false},{8,1,false},{5,2,true},{5,2,true},{1,0,true},{8,2,true},{3,8,false},{1,0,true},{3,0,true},{5,3,true},{1,5,false},{0,3,false},{0,3,false},{5,3,false},{1,7,false},{5,7,false},{5,4,false},{1,7,true},{5,5,true},{3,3,false},{8,4,true},{0,3,true},{3,3,false},{1,9,false},{8,0,true},{8,3,false},{3,7,false},{6,3,false},{6,3,true},{6,2,false},{5,3,true},{3,8,false},{1,4,true},{1,0,false},{3,8,false},{3,6,false},{5,4,false},{1,1,true},{3,1,true},{3,5,false},{8,5,true},{0,7,true},{3,3,false},{3,7,true},{6,7,true},{8,1,true},{0,3,false},{3,3,false},{8,6,false},{1,3,true},{3,3,true},{3,1,true},{3,6,true},{3,6,true},{3,4,false},{8,2,false},{3,3,false},{5,7,false},{6,4,false},{3,3,false},{5,6,false},{3,6,false},{0,1,true},{6,9,false},{1,3,false},{5,3,false},{3,0,true},{5,4,false},{5,1,false},{3,3,false},{8,1,false},{8,1,false},{3,3,false},{3,0,true},{3,4,true},{8,7,true},{8,0,false},{3,3,false},{0,6,false},{3,3,false},{8,6,false},{5,1,true},{3,4,false},{8,5,true},{3,9,true},{0,7,false},{8,5,false},{8,9,true},{8,2,true},{5,7,true},{5,1,false},{8,3,true},{1,3,false},{3,0,false},{5,3,true},{5,5,true},{8,9,true},{0,6,false},{6,0,false},{3,3,false},{0,4,false},{8,7,false},{3,0,true},{8,6,false},{8,0,false},{6,1,true},{3,9,false},{1,1,false},{5,1,false},{5,0,true},{8,6,false},{0,2,false},{3,3,false},{8,6,false},{1,4,true},{3,4,false},{3,1,true},{6,0,false},{3,7,true},{6,5,true},{5,3,false},{5,0,false},{0,4,true},{0,2,true},{5,0,true},{6,7,true},{6,4,true},{1,1,false},{3,3,false},{1,4,true},{6,1,true},{5,9,true},{3,3,false},{3,7,false},{0,2,true},{6,5,false},{5,3,false},{5,7,true},{0,6,false},{5,3,true},{8,4,false},{5,3,false},{5,3,false},{3,3,false},{0,4,true},{1,6,false},{3,3,false},{6,6,false},{5,6,false},{3,3,false},{8,9,true},{3,3,false},{8,9,false},{8,3,false},{5,1,false},{5,4,true},{1,3,false},{6,1,false},{3,6,false},{8,7,false},{3,3,false},{0,3,false},{6,4,false},{3,3,false},{6,9,true},{0,1,true},{6,4,true},{3,3,false},{8,6,false},{8,10,false},{1,6,false},{5,3,false},{3,4,true},{3,3,false},{8,7,true},{0,4,true},{0,0,true},{5,1,false},{8,3,false},{3,5,false},{5,3,false},{8,9,false},{5,6,false},{3,6,false},{3,3,false},{3,4,false},{3,3,false},{5,3,false},{5,0,true},{3,6,true},{8,0,true},{5,3,false},{1,1,false},{3,3,false},{1,7,true},{3,3,false},{5,3,true},{6,3,false},{3,0,true},{5,9,true},{3,8,false},{6,7,true},{1,9,true},{1,0,false},{6,6,true},{8,3,true},{6,1,false},{8,3,true},{3,3,false},{8,4,true},{0,4,false},{5,3,false},{3,0,true},{3,3,false},{1,9,false},{3,6,true},{3,9,true},{1,3,false},{3,0,true},{6,9,false}},[51320]={},[16508]={}}local Cc=(function(Hb)local Le=If[51320][Hb]if(Le)then return Le end local c=1 local function Id()local pa,mb,cb,yf,_c,Eb,Te,ob,de,Xa,Jd,lb,Ie,pe,oe,xf,Se,Xd,Fc,ic,je,Rb,sd,Da,Qe,Rc,Kb,he,Ab,Jf,ua,Md;mb,Ab={},function(Ye,ib,y)mb[Ye]=xc(y,39376)-xc(ib,15603)return mb[Ye]end;pa=mb[-24200]or Ab(-24200,55829,123248)while pa~=40678 do if pa<36603 then if pa<=16315 then if pa<=9431 then if pa>=5833 then if pa<=8058 then if pa>=6943 then if pa>=7273 then if pa<=7273 then if(yf>=0 and pe>ua)or((yf<0 or yf~=yf)and pe<ua)then pa=mb[16678]or Ab(16678,16426,106912)else pa=8058 end else je,pa=nil,2942 end else he=de if he==0 then pa=mb[-25211]or Ab(-25211,64155,73864)continue else pa=mb[2057]or Ab(2057,58972,26002)continue end pa=mb[-31753]or Ab(-31753,24926,114170)end elseif pa<=5833 then if(Rb==8)then pa=mb[4829]or Ab(4829,8320,53033)continue else pa=mb[12496]or Ab(12496,54351,67333)continue end pa=mb[8226]or Ab(8226,20659,29743)else Kb,Fc=z(ab(Qe,8),16777215),nil;Fc=if Kb<8388608 then Kb else Kb-16777216;he[6937],pa=Fc,mb[-17763]or Ab(-17763,10321,20854)end elseif pa>=9118 then if pa>9118 then ob=0;Xa,pa,je,Se=1,22711,112,116 else Md=Te;pe,ua=ma(Md),false;ob,je,yf,pa=(Md)+123,1,124,18312 end elseif pa>8173 then pa,Kb=12893,nil else _c,pa=Sc(Qe,1077129925),43273 continue end elseif pa>2942 then if pa<=4666 then if pa<=4419 then if pa>3594 then Ie,pa=nil,mb[-16116]or Ab(-16116,3958,22059)else if(Eb>=0 and _c>Qe)or((Eb<0 or Eb~=Eb)and _c<Qe)then pa=mb[-6429]or Ab(-6429,31082,63410)else pa=mb[18694]or Ab(18694,49828,67781)end end else pa=mb[-11343]or Ab(-11343,13856,43596)continue end else Eb[55085]=je[Ua(Eb[13820],0,24)+1];pa,Eb[49196]=mb[-550]or Ab(-550,13987,5599),Ua(Eb[13820],31,1)==1 end elseif pa>2214 then if pa>2346 then Se=Wa(Gd('\151','\213'),Hb,c);pa,c=28097,c+1 else Se=je;Md=uf(Md,Ad(z(Se,127),(ob-236)*7))if not wf(Se,128)then pa=mb[16310]or Ab(16310,8374,1430)continue end pa=mb[-26396]or Ab(-26396,16737,8618)end elseif pa>=964 then if pa>964 then if(je>=0 and yf>ob)or((je<0 or je~=je)and yf<ob)then pa=52754 else pa=61338 end else Rb=Wa(Gd('W','\21'),Hb,c);c,pa=c+1,37232 end else ua,pa=false,mb[-26819]or Ab(-26819,54315,68739)end elseif pa>12057 then if pa<15080 then if pa<14964 then if pa>12893 then if(Da>=0 and Kb>Fc)or((Da<0 or Da~=Da)and Kb<Fc)then pa=mb[15148]or Ab(15148,37031,72501)else pa=mb[-5519]or Ab(-5519,46028,14674)end else Fc=Wa(Gd('\230','\133')..he,Hb,c);c,pa=c+he,mb[27301]or Ab(27301,30687,15816)end elseif pa<=14964 then Rb=_c if Qe~=Qe then pa=mb[-30711]or Ab(-30711,62525,26695)else pa=mb[-22070]or Ab(-22070,35823,23798)end else pa,Eb[55085]=mb[30719]or Ab(30719,53575,128675),je[Eb[46059]+1]end elseif pa>=16246 then if pa>16246 then Ie,pa=Sc(cb,18),31740 continue else Eb=Qe;ob=uf(ob,Ad(z(Eb,127),(_c-112)*7))if(not wf(Eb,128))then pa=mb[8136]or Ab(8136,13681,25692)continue else pa=mb[-18155]or Ab(-18155,19744,103492)continue end pa=mb[6480]or Ab(6480,55822,72558)end elseif pa>15080 then pa,Qe=16246,Sc(Eb,18)continue else pe=pe+yf;ob=pe if pe~=pe then pa=mb[21658]or Ab(21658,63852,71910)else pa=mb[14578]or Ab(14578,40964,8368)end end elseif pa<=10358 then if pa<9973 then if pa>9926 then pa,yf=mb[23479]or Ab(23479,504,113994),Sc(ob,-167502082)continue else he[46059]=z(ab(Qe,8),255);he[11349]=z(ab(Qe,16),255);pa,he[47562]=mb[-3057]or Ab(-3057,53868,80755),z(ab(Qe,24),255)end elseif pa<=10077 then if pa<=9973 then he=z(ab(sd,10),1023);Eb[44519],pa=je[he+1],mb[-19968]or Ab(-19968,63716,121862)else lb,pa=ka(Kb),50265 continue end else Qe=Se if Xa~=Xa then pa=mb[-30687]or Ab(-30687,50263,75786)else pa=mb[-2420]or Ab(-2420,24028,26959)end end elseif pa<11715 then if pa<=10441 then Se,pa=Sc(Xa,-167502082),41228 continue else Ie=Wa(Gd('\20','V'),Hb,c);pa,c=57953,c+1 end elseif pa>11715 then Eb[55085]=Ua(Eb[13820],0,1)==1;pa,Eb[49196]=mb[-21232]or Ab(-21232,35976,109546),Ua(Eb[13820],31,1)==1 else he=0;Fc,Kb,Da,pa=222,218,1,31820 end elseif pa>=28097 then if pa>31820 then if pa>34853 then if pa>36285 then lb,pa=ka(Sc(de,-167502082)),43521 continue elseif pa>35740 then if(Rb>=0 and Qe>Eb)or((Rb<0 or Rb~=Rb)and Qe<Eb)then pa=47602 else pa=26351 end else if(_c>=0 and Se>Xa)or((_c<0 or _c~=_c)and Se<Xa)then pa=mb[-19667]or Ab(-19667,42533,122127)else pa=56443 end end elseif pa<33215 then if pa>32769 then lb,pa=ka(nil),mb[25961]or Ab(25961,17312,121856)else pa=mb[14746]or Ab(14746,24343,100011)continue end elseif pa<=34088 then if pa<=33215 then Se=Se+_c;Qe=Se if Se~=Se then pa=43529 else pa=35740 end else Qe,pa=nil,mb[29734]or Ab(29734,38217,102975)end else pa,lb=mb[25229]or Ab(25229,63989,128271),nil end elseif pa>=30145 then if pa<=31672 then if pa<31284 then pa=mb[77]or Ab(77,43553,113814)continue elseif pa<=31284 then Jd,pa=Sc(ic,18),62037 continue else Eb[55085],pa=je[Eb[11349]+1],mb[-19708]or Ab(-19708,17452,25422)end elseif pa<=31740 then cb=Ie;he=uf(he,Ad(z(cb,127),(Rc-218)*7))if not wf(cb,128)then pa=mb[-7193]or Ab(-7193,4059,2810)continue end pa=mb[30007]or Ab(30007,32202,17326)else Rc=Kb if Fc~=Fc then pa=mb[-5448]or Ab(-5448,52844,86240)else pa=14181 end end elseif pa>28482 then Eb[55085],pa=je[Eb[6937]+1],mb[22778]or Ab(22778,2673,8593)elseif pa>=28444 then if pa>28444 then ic=Wa(Gd('j','('),Hb,c);pa,c=mb[-28834]or Ab(-28834,24784,20359),c+1 else pa,Kb=16610,Sc(Fc,1077129925)continue end else je,pa=Sc(Se,18),2346 continue end elseif pa<22711 then if pa<17653 then if pa>16998 then sd=Qe if Eb~=Eb then pa=mb[21804]or Ab(21804,40378,115435)else pa=mb[2610]or Ab(2610,43693,114123)end elseif pa<16610 then if Rb==6 then pa=mb[18851]or Ab(18851,57731,121108)continue elseif(Rb==2)then pa=mb[10126]or Ab(10126,39661,112531)continue else pa=mb[-14326]or Ab(-14326,30522,113213)continue end pa=mb[3510]or Ab(3510,7925,9622)elseif pa<=16610 then Fc=Kb;he[13820]=Fc;of(pe,{});pa=mb[-3835]or Ab(-3835,34582,69849)else Eb[55085],pa=je[Eb[47562]+1],mb[-5552]or Ab(-5552,55604,130646)end elseif pa<=19081 then if pa>=18312 then if pa<=18312 then Se=yf if ob~=ob then pa=52754 else pa=2214 end else Jf,Jd,pa=Xd,nil,mb[24001]or Ab(24001,39373,101712)end else if Rb==1 then pa=mb[-10746]or Ab(-10746,826,99839)continue elseif Rb==4 then pa=mb[-15827]or Ab(-15827,63566,121253)continue elseif(Rb==9)then pa=mb[27263]or Ab(27263,43424,125867)continue else pa=mb[772]or Ab(772,8240,22146)continue end pa=mb[-27]or Ab(-27,55578,130680)end else ob=pe if ua~=ua then pa=mb[-11809]or Ab(-11809,53191,79643)else pa=mb[32473]or Ab(32473,34602,16786)end end elseif pa<25141 then if pa<=24578 then if pa<=22764 then if pa>22711 then pa,Kb=mb[-28928]or Ab(-28928,5857,51391),Fc continue else _c=je if Se~=Se then pa=mb[-10609]or Ab(-10609,62989,26656)else pa=42254 end end else pa=mb[-7547]or Ab(-7547,45179,129737)continue end else Fc=Wa(Gd('6C>','\n'),Hb,c);c,pa=c+4,28444 end elseif pa<=26337 then if pa<=25428 then if pa>25141 then lb,pa=ka(nil),44070 else Eb=Wa(Gd('Z','\24'),Hb,c);c,pa=c+1,mb[32346]or Ab(32346,25076,638)end else pa,Eb[55085]=mb[3838]or Ab(3838,54876,128446),je[Eb[13820]+1]end elseif pa>26351 then Qe=Wa(Gd('{\14s','G'),Hb,c);c,pa=c+4,8173 else _c[(sd-247)],pa=Id(),mb[25470]or Ab(25470,56359,85442)end elseif pa>47602 then if pa<=56616 then if pa>=54294 then if pa<=55332 then if pa>54929 then if pa>55275 then if(Rb==0)then pa=mb[16255]or Ab(16255,18491,110042)continue else pa=mb[-19141]or Ab(-19141,60315,125048)continue end pa=mb[1473]or Ab(1473,5995,23560)else sd,pa=Sc(lb,18),46205 continue end elseif pa<54718 then _c=_c+Eb;Rb=_c if _c~=_c then pa=mb[-14376]or Ab(-14376,37702,16814)else pa=3594 end elseif pa<=54718 then Jf=Wa(Gd('=','\127'),Hb,c);c,pa=c+1,56177 else de,pa=Sc(he,-167502082),mb[-8602]or Ab(-8602,49561,98649)continue end elseif pa<=56443 then if pa>56422 then Eb=pe[(Qe-44)];Rb=Eb[15754]if Rb==0 then pa=mb[16459]or Ab(16459,28554,9098)continue elseif(Rb==10)then pa=mb[-25418]or Ab(-25418,11259,4844)continue else pa=mb[-29358]or Ab(-29358,35925,24255)continue end pa=mb[16341]or Ab(16341,54121,125065)elseif pa<=56177 then pa,Xd=19081,Sc(Jf,18)continue else Eb[55085],pa=je[Eb[9872]+1],mb[3747]or Ab(3747,24523,32039)end else pa,Eb[55085]=mb[13155]or Ab(13155,23229,29149),Ua(Eb[13820],0,16)end elseif pa>50813 then if pa<=52754 then if pa>=52689 then if pa<=52689 then _c,pa=nil,27176 else pa,yf=mb[-1969]or Ab(-1969,30237,62997),nil end else pa,Xa=mb[31505]or Ab(31505,14928,12342),de continue end else Qe=Se if Xa~=Xa then pa=mb[-14134]or Ab(-14134,45579,106705)else pa=35740 end end elseif pa>48981 then if pa>50265 then de,pa=nil,mb[-2499]or Ab(-2499,35083,31339)else pa,sd=mb[-5434]or Ab(-5434,27790,29549),Hd(lb[1],1,lb[2])end elseif pa<=48962 then if pa>48023 then sd,pa=nil,mb[-5639]or Ab(-5639,24963,28256)else Te,pa=Sc(Md,-167502082),mb[19368]or Ab(19368,38056,21033)continue end else pa,Rc=mb[-7056]or Ab(-7056,59934,104998),nil end elseif pa>=62037 then if pa<=62474 then if pa>=62270 then if pa>62322 then pa=mb[-28180]or Ab(-28180,21367,4006)continue elseif pa>62270 then lb=Wa(Gd('\193','\131'),Hb,c);c,pa=c+1,55275 else Qe=Qe+Rb;sd=Qe if Qe~=Qe then pa=mb[18451]or Ab(18451,57668,69241)else pa=mb[-25793]or Ab(-25793,65259,120325)end end elseif pa>62037 then pa,lb=mb[-20670]or Ab(-20670,6195,28873),ka''continue else pa,ic,xf=59931,Jd,nil end elseif pa>64641 then sd,pa=lb,mb[22738]or Ab(22738,35334,116965)elseif pa>63138 then Ie=Rc;de=uf(de,Ad(z(Ie,127),(Da-131)*7))if not wf(Ie,128)then pa=mb[8459]or Ab(8459,33275,109337)continue end pa=mb[-24853]or Ab(-24853,62094,89295)else he=he+Fc;Da=he if he~=he then pa=mb[-642]or Ab(-642,16016,2311)else pa=mb[-26746]or Ab(-26746,47821,125075)end end elseif pa<60165 then if pa>59931 then oe,pa,Te=xf,44383,nil elseif pa<59279 then Rc,pa=Sc(Ie,18),mb[2155]or Ab(2155,48063,72221)continue elseif pa<=59279 then ob=yf;je=ma(ob);pa,Se,Xa,_c=mb[-3870]or Ab(-3870,16057,45840),36,(ob)+35,1 else oe=Wa(Gd('9','{'),Hb,c);c,pa=c+1,43893 end elseif pa>=61228 then if pa<=61228 then if sd==3 then pa=mb[4361]or Ab(4361,36216,16769)continue end pa=mb[29140]or Ab(29140,12786,22741)else if ua then pa=mb[-3820]or Ab(-3820,58831,17310)continue else pa=mb[24721]or Ab(24721,62619,118451)continue end pa=mb[27184]or Ab(27184,47166,108696)end elseif pa>60165 then Se=Se+_c;Qe=Se if Se~=Se then pa=47414 else pa=36720 end else if(Fc>=0 and he>Kb)or((Fc<0 or Fc~=Fc)and he<Kb)then pa=mb[29696]or Ab(29696,42759,111544)else pa=48981 end end elseif pa>=43275 then if pa>45711 then if pa<46735 then if pa<=46205 then if pa>46084 then lb=sd;Xa=uf(Xa,Ad(z(lb,127),(Rb-105)*7))if(not wf(lb,128))then pa=mb[-22294]or Ab(-22294,55998,24919)continue else pa=mb[-19596]or Ab(-19596,10561,28696)continue end pa=mb[3748]or Ab(3748,58630,79835)elseif pa>45838 then if(de)then pa=mb[-15676]or Ab(-15676,39668,117723)continue else pa=mb[-15751]or Ab(-15751,38464,126471)continue end pa=mb[8446]or Ab(8446,11417,17502)else he,Kb=z(ab(sd,10),1023),z(ab(sd,0),1023);Eb[44519]=je[he+1];pa,Eb[2442]=mb[7525]or Ab(7525,55020,127502),je[Kb+1]end else if Rb==5 then pa=mb[-22605]or Ab(-22605,24609,63127)continue elseif(Rb==7)then pa=mb[1292]or Ab(1292,5771,49217)continue else pa=mb[15658]or Ab(15658,263,6969)continue end pa=mb[-6203]or Ab(-6203,49148,105758)end elseif pa>47414 then return{[25141]=pe,[31681]=ic,[9329]='',[19462]=Jf,[2907]=oe,[24212]=_c}elseif pa>=46849 then if pa>46849 then _c,Se,Xa,pa=1,45,(Md)+44,53692 else sd=Eb[13820];lb,de=ab(sd,30),z(ab(sd,20),1023);Eb[55085]=je[de+1];Eb[14136]=lb if lb==2 then pa=mb[-29556]or Ab(-29556,31611,63405)continue elseif(lb==3)then pa=mb[10829]or Ab(10829,28164,106453)continue else pa=mb[20447]or Ab(20447,41622,113140)continue end pa=mb[-19375]or Ab(-19375,60785,117393)end else he[46059]=z(ab(Qe,8),255);Kb=z(ab(Qe,16),65535);he[53843]=Kb;Fc=nil;Fc=if Kb<32768 then Kb else Kb-65536;he[9872],pa=Fc,mb[-5320]or Ab(-5320,46591,107712)end elseif pa<44070 then if pa<43529 then if pa>43275 then pa,sd=mb[21405]or Ab(21405,44347,112088),Hd(lb[1],1,lb[2])else Da=he if Kb~=Kb then pa=mb[10845]or Ab(10845,7195,13964)else pa=60165 end end elseif pa>43893 then Kb,pa=nil,24871 elseif pa<=43529 then pa,Se=mb[-32253]or Ab(-32253,33671,127365),nil else xf,pa=Sc(oe,18),mb[28037]or Ab(28037,22613,120612)continue end elseif pa<44383 then if pa<=44070 then de=0;he,Kb,pa,Fc=131,135,43275,1 else yf=yf+je;Se=yf if yf~=yf then pa=mb[5351]or Ab(5351,40972,127681)else pa=2214 end end elseif pa>=45556 then if pa>45556 then if Rb==2 then pa=mb[12989]or Ab(12989,1941,27575)continue elseif(Rb==6)then pa=mb[21902]or Ab(21902,43848,17393)continue else pa=mb[-25417]or Ab(-25417,60500,117686)continue end pa=mb[-17480]or Ab(-17480,2347,11847)else pa,Eb=mb[-6149]or Ab(-6149,19311,58032),nil end else Md=0;pe,ua,pa,yf=236,240,22387,1 end elseif pa<41228 then if pa<=37566 then if pa>37232 then if pa>37306 then pa,sd=62322,nil else Xd,pa=nil,54718 end elseif pa<36720 then pa,Xa=52689,nil elseif pa<=36720 then if(_c>=0 and Se>Xa)or((_c<0 or _c~=_c)and Se<Xa)then pa=47414 else pa=mb[-23491]or Ab(-23491,9376,21399)end else Eb,pa=Sc(Rb,18),mb[5013]or Ab(5013,45649,109241)continue end elseif pa<=39873 then if pa>=39488 then if pa>39488 then je=je+Xa;_c=je if je~=je then pa=mb[6654]or Ab(6654,18895,1534)else pa=42254 end else pa,je[(Qe-35)]=mb[-32393]or Ab(-32393,16171,30215),sd end else Kb=Kb+Da;Rc=Kb if Kb~=Kb then pa=mb[1929]or Ab(1929,48073,115739)else pa=mb[3484]or Ab(3484,20362,13070)end end else cb=Wa(Gd('\\','\30'),Hb,c);c,pa=c+1,mb[12176]or Ab(12176,57906,100268)end elseif pa<42225 then if pa<=41795 then if pa<41686 then Xa=Se;_c=ma(Xa);Rb,pa,Qe,Eb=1,17113,248,(Xa)+247 elseif pa>41686 then pa,ua=mb[-20309]or Ab(-20309,37639,116159),Xa else if(sd==5)then pa=mb[12901]or Ab(12901,6265,17097)continue else pa=mb[-9929]or Ab(-9929,20834,116077)continue end pa=mb[-4700]or Ab(-4700,40785,118390)end else Rb=Eb if(Rb==3)then pa=mb[-24171]or Ab(-24171,28884,21616)continue else pa=mb[-12410]or Ab(-12410,21648,12773)continue end pa=mb[-22242]or Ab(-22242,22369,105474)end elseif pa>42969 then if pa>43233 then Qe=_c;Eb=z(Qe,255);Rb=If[43872][Eb+1];sd,lb,de=Rb[1],Rb[2],Rb[3];he={[7416]=Eb,[39703]=nil,[2442]=0,[55085]=0,[46059]=0,[49196]=0,[6937]=0,[14136]=0,[13820]=0,[9872]=0,[11349]=0,[53843]=0,[15754]=lb,[44519]=0,[47562]=0};of(pe,he)if(sd==8)then pa=mb[-28590]or Ab(-28590,37640,20548)continue else pa=mb[-31783]or Ab(-31783,57311,73682)continue end pa=mb[-5054]or Ab(-5054,28215,106264)else Xa=0;Qe,Eb,_c,pa=109,1,105,14964 end elseif pa<=42254 then if pa<=42225 then pa,lb=65184,de continue else if(Xa>=0 and je>Se)or((Xa<0 or Xa~=Xa)and je<Se)then pa=mb[10309]or Ab(10309,40662,20679)else pa=34088 end end else de=Wa(Gd('\nR','6'),Hb,c);c,pa=c+8,42225 end end end local o_=Id();If[51320][Hb]=o_ return o_ end)local Nb=(function(vc,L)vc=Cc(vc)local i_=ga()local function f_(kd,Ta)local rf=(function(...)return{...},E('#',...)end)local od;od=(function(b_,wd,Ja)if wd>Ja then return end return b_[wd],od(b_,wd+1,Ja)end)local function Za(Pc,qd,vd,mc)local wa,h,fe,Od,pf,Hc,af,oa,lf,nc,cc,Fb,g,Ob,rc,Xb,dd,na,M,X,bd,wb,V,ba;Hc,h=function(yb,Na,Af)h[Na]=xc(Af,10753)-xc(yb,35325)return h[Na]end,{};lf=h[6947]or Hc(57282,6947,98057)repeat if lf>=32705 then if lf>49873 then if lf<=56891 then if lf>53888 then if lf>55215 then if lf<=56260 then if lf>=55548 then if lf<=55548 then na,dd=wb[2442],rc[2442];dd=Gd('\216\221\25\183l[\185','ji\160')..dd;Xb='';lf,V,cc,wa=h[5792]or Hc(45438,5792,69146),1,65,(#na-1)+65 else cc=na if dd~=dd then lf=h[-14859]or Hc(44042,-14859,45791)else lf=h[-1769]or Hc(27060,-1769,56380)end end elseif lf<=55245 then X={g(Pc[fe+1],Pc[fe+2])};jf(X,1,wb,fe+3,Pc)if Pc[fe+3]~=nil then lf=h[18840]or Hc(61355,18840,33400)continue else lf=h[4121]or Hc(42745,4121,78543)continue end lf=h[6768]or Hc(15684,6768,63010)else fe,wb=rc[46059],rc[11349];g=wb-1 if(g==-1)then lf=h[-24805]or Hc(16187,-24805,56511)continue else lf=h[26007]or Hc(14242,26007,68127)continue end lf=10632 end elseif lf<=56855 then if lf>56372 then if bd>49 then lf=h[26309]or Hc(63521,26309,95906)continue else lf=h[-21671]or Hc(52078,-21671,51883)continue end lf=h[10483]or Hc(55480,10483,21166)else g,lf=na,9350 continue end else lf,Pc[rc[11349]]=h[-26532]or Hc(35991,-26532,1749),nc end elseif lf>=54703 then if lf<55099 then if lf>54703 then if bd>148 then lf=h[18243]or Hc(15076,18243,53530)continue else lf=h[1360]or Hc(59235,1360,37587)continue end lf=h[1389]or Hc(15145,1389,61503)else if(fe==3)then lf=h[-28415]or Hc(40043,-28415,75290)continue else lf=h[11194]or Hc(7833,11194,71865)continue end lf=h[-5770]or Hc(27132,-5770,86356)end elseif lf<=55099 then wa=dd if Xb~=Xb then lf=h[-19524]or Hc(352,-19524,39430)else lf=h[5231]or Hc(23693,5231,111894)end else X=X+dd;Xb=X if X~=X then lf=h[-7104]or Hc(40205,-7104,55594)else lf=53356 end end elseif lf<54335 then if lf>54187 then nc=(function(...)for bb,Ec,Ze,pc,ca,Mb,Qc,jc,Bd,Lb,Sa,Ia,fa_,Gb,Be,l_,Ra,me,jb,Wd in...do gc{bb,Ec,Ze,pc,ca,Mb,Qc,jc,Bd,Lb,Sa,Ia,fa_,Gb,Be,l_,Ra,me,jb,Wd}end gc(-2)end);lf,oa[g]=h[5564]or Hc(37619,5564,27025),Ue(nc)else Pc[rc[46059]],lf=nil,h[-26761]or Hc(22370,-26761,76808)end elseif lf<=54335 then Fb-=1;vd[Fb],lf={[7416]=108,[46059]=Sc(rc[46059],105),[11349]=Sc(rc[11349],176),[47562]=0},h[-24286]or Hc(4085,-24286,34675)else if bd>78 then lf=h[815]or Hc(27634,815,76032)continue else lf=h[-1941]or Hc(18607,-1941,64654)continue end lf=h[-30373]or Hc(52751,-30373,17757)end elseif lf<=52347 then if lf>=51556 then if lf>51653 then if lf<=51693 then if rc[47562]==34 then lf=h[-22325]or Hc(35615,-22325,34213)continue elseif rc[47562]==126 then lf=h[-23997]or Hc(32726,-23997,94218)continue elseif(rc[47562]==196)then lf=h[-636]or Hc(9984,-636,81578)continue else lf=h[27873]or Hc(37107,27873,56196)continue end lf=h[19476]or Hc(45860,19476,18498)else i_[rc[55085]]=Pc[rc[11349]];Fb+=1;lf=h[-7053]or Hc(64634,-7053,46832)end elseif lf<=51623 then if lf<=51556 then Fb+=rc[9872];lf=h[3158]or Hc(63778,3158,45640)else if(cc>=0 and dd>Xb)or((cc<0 or cc~=cc)and dd<Xb)then lf=h[-30009]or Hc(18310,-30009,57316)else lf=7704 end end else if(bd>227)then lf=h[-22304]or Hc(57292,-22304,63814)continue else lf=h[11087]or Hc(59777,11087,58778)continue end lf=h[15074]or Hc(55771,15074,23953)end elseif lf<50647 then if lf<=50161 then nc,lf=nil,h[12224]or Hc(50220,12224,22280)else if rc[47562]==43 then lf=h[3370]or Hc(47087,3370,69275)continue elseif(rc[47562]==99)then lf=h[-26099]or Hc(35802,-26099,17111)continue else lf=h[-16805]or Hc(5023,-16805,65976)continue end lf=h[8366]or Hc(44639,8366,25869)end elseif lf<=50647 then oa[rc]=nil;Fb+=1;lf=h[9155]or Hc(45916,9155,18442)else Fb+=rc[9872];lf=h[-5244]or Hc(47403,-5244,29249)end elseif lf>=53262 then if lf>=53580 then if lf>53580 then af={[2]=Ob,[3]=Pc};ba[Ob],lf=af,h[-11336]or Hc(39811,-11336,2458)else V=Xb if cc~=cc then lf=h[-13769]or Hc(31440,-13769,92614)else lf=h[-22133]or Hc(12024,-22133,61300)end end elseif lf<=53262 then fe=rc[49196]if((Pc[rc[46059]]==nil)~=fe)then lf=h[-30650]or Hc(23526,-30650,109195)continue else lf=h[20552]or Hc(28220,20552,68641)continue end lf=h[-24064]or Hc(60921,-24064,41327)else if(dd>=0 and X>na)or((dd<0 or dd~=dd)and X<na)then lf=h[18101]or Hc(32912,18101,52649)else lf=h[27130]or Hc(25667,27130,87176)end end elseif lf>=53032 then if lf>53032 then lf,na=h[-28984]or Hc(28835,-28984,116440),na..d_(Sc(ve(nc,(wa-55)+1),ve(X,(wa-55)%#X+1)))else nc,X=wb[55085],rc[55085];X=Gd('\213\251\a\186JE\180','gO\190')..X;na='';lf,dd,Xb,cc=h[-28400]or Hc(7220,-28400,94875),55,(#nc-1)+55,1 end elseif lf>52605 then if bd>220 then lf=h[1566]or Hc(19347,1566,84878)continue else lf=h[-5349]or Hc(42095,-5349,57740)continue end lf=h[-26570]or Hc(27889,-26570,75383)else Xb=Xb+wa;V=Xb if Xb~=Xb then lf=h[890]or Hc(37806,890,16620)else lf=7792 end end elseif lf>=60648 then if lf>63968 then if lf<=64583 then if lf<=64500 then if lf>=64298 then if lf>64298 then Fb+=rc[9872];lf=h[-778]or Hc(34309,-778,7523)else Fb+=rc[9872];lf=h[9536]or Hc(54687,9536,43469)end else if bd>175 then lf=h[-10926]or Hc(3607,-10926,77687)continue else lf=h[10849]or Hc(63053,10849,69022)continue end lf=h[-22371]or Hc(40132,-22371,5794)end else lf,Pc[rc[46059]][Pc[rc[47562]]]=h[1983]or Hc(56664,1983,22030),Pc[rc[11349]]end elseif lf>65104 then Od,Fb,ba,lf,oa,M=-1,1,ee({},{[Gd('\240E\4\192~\f','\175\26i')]=Gd('|y','\n')}),10090,ee({},{[Gd('\168k\249\152P\241','\247\52\148')]=Gd('\159\135','\244')}),false elseif lf>64804 then fe,wb,g=rc[55085],rc[49196],Pc[rc[46059]]if((g==fe)~=wb)then lf=h[-11652]or Hc(57901,-11652,84025)continue else lf=h[24295]or Hc(1303,24295,64904)continue end lf=h[-11152]or Hc(56303,-11152,21373)else cc=cc+V;pf=cc if cc~=cc then lf=h[-16096]or Hc(48938,-16096,47778)else lf=h[19832]or Hc(20873,19832,55877)end end elseif lf>=63080 then if lf<63905 then if lf>63080 then nc,lf=nil,h[-32425]or Hc(22228,-32425,127752)else Fb+=rc[9872];lf=h[-8899]or Hc(35253,-8899,3507)end elseif lf<=63905 then if bd>41 then lf=h[4154]or Hc(64205,4154,96440)continue else lf=h[-13147]or Hc(47976,-13147,17770)continue end lf=h[31251]or Hc(16458,31251,56096)else X,na=wb[44519],rc[44519];na=Gd('r\14s\29\191\49\19','\192\186\202')..na;dd='';wa,lf,cc,Xb=1,53580,(#X-1)+93,93 end elseif lf>62331 then fe=rc[55085];Pc[rc[11349]][fe]=Pc[rc[47562]];Fb+=1;lf=h[3255]or Hc(14271,3255,53165)elseif lf>60931 then dd=dd+cc;wa=dd if dd~=dd then lf=h[28146]or Hc(8502,28146,110334)else lf=36980 end elseif lf>60648 then V=Xb if cc~=cc then lf=h[5300]or Hc(19337,5300,95209)else lf=h[24850]or Hc(24420,24850,90581)end else if(bd>92)then lf=h[-8716]or Hc(62411,-8716,76606)continue else lf=h[22247]or Hc(19720,22247,78187)continue end lf=h[14108]or Hc(672,14108,39110)end elseif lf<59016 then if lf>58286 then if lf>58851 then if bd>25 then lf=h[-18211]or Hc(54184,-18211,43966)continue else lf=h[-28270]or Hc(42428,-28270,68970)continue end lf=h[3484]or Hc(51837,3484,16619)elseif lf<=58825 then if(bd>58)then lf=h[9071]or Hc(35465,9071,29901)continue else lf=h[-15340]or Hc(46766,-15340,26178)continue end lf=h[10821]or Hc(9811,10821,64793)else He(na);oa[X],lf=nil,h[12932]or Hc(10752,12932,37523)end elseif lf<58228 then if lf<=57225 then if(bd>47)then lf=h[7468]or Hc(22078,7468,84430)continue else lf=h[-23445]or Hc(64223,-23445,45197)continue end lf=h[-26322]or Hc(29179,-26322,79217)else if bd>4 then lf=h[-30317]or Hc(37525,-30317,63576)continue else lf=h[13850]or Hc(20031,13850,74677)continue end lf=h[-11952]or Hc(58614,-11952,48756)end elseif lf>58228 then if(bd>190)then lf=h[-28788]or Hc(30658,-28788,81061)continue else lf=h[6938]or Hc(31082,6938,128714)continue end lf=h[-27807]or Hc(24585,-27807,80735)else if(bd>229)then lf=h[-31060]or Hc(27073,-31060,111971)continue else lf=h[28225]or Hc(15691,28225,72300)continue end lf=h[-1609]or Hc(11307,-1609,59201)end elseif lf>59850 then if lf<60312 then if bd>86 then lf=h[-18657]or Hc(21164,-18657,80184)continue else lf=h[544]or Hc(36635,544,20134)continue end lf=h[28145]or Hc(9878,28145,64724)elseif lf<=60312 then pf=cc if wa~=wa then lf=h[-4345]or Hc(53346,-4345,39274)else lf=h[18530]or Hc(61841,18530,47677)end else fe=qd[rc[55085]+1];wb=fe[2907];g=ma(wb);Pc[rc[46059]]=f_(fe,g);na,lf,nc,X=1,2808,46,(wb)+45 end elseif lf<59201 then if lf>59016 then fe=Pc[rc[11349]];lf,Pc[rc[47562]]=h[-1742]or Hc(23749,-1742,54947),if fe then fe else rc[55085]or false else Fb-=1;lf,vd[Fb]=h[21614]or Hc(21446,21614,76708),{[7416]=209,[46059]=Sc(rc[46059],86),[11349]=Sc(rc[11349],77),[47562]=0}end elseif lf<59539 then r_'';lf=h[17774]or Hc(47602,17774,33377)elseif lf>59539 then Fb+=1;lf=h[-8015]or Hc(33514,-8015,6272)else if(na==-2)then lf=h[-10559]or Hc(4781,-10559,84774)continue else lf=h[-18034]or Hc(24791,-18034,72611)continue end lf=h[1215]or Hc(18700,1215,49754)end elseif lf>40471 then if lf>=46305 then if lf>=48562 then if lf>=49052 then if lf<49662 then if lf>49052 then if bd>104 then lf=h[-11140]or Hc(28335,-11140,111723)continue else lf=h[23919]or Hc(28869,23919,69636)continue end lf=h[12802]or Hc(33760,12802,7046)else Xb=vd[Fb];Fb+=1;cc=Xb[46059]if(cc==0)then lf=h[-16841]or Hc(18382,-16841,51932)continue else lf=h[28176]or Hc(24806,28176,55961)continue end lf=h[-2283]or Hc(52917,-2283,29308)end elseif lf<=49662 then Fb-=1;lf,vd[Fb]=h[-14782]or Hc(6189,-14782,37691),{[7416]=229,[46059]=Sc(rc[46059],169),[11349]=Sc(rc[11349],101),[47562]=0}else wa=dd if Xb~=Xb then lf=h[-22639]or Hc(56905,-22639,72169)else lf=h[-28088]or Hc(18290,-28088,95490)end end elseif lf<=48800 then if lf<=48596 then if lf<=48562 then fe[55085]=wb;lf,rc[7416]=h[-10913]or Hc(8748,-10913,63802),47 else if bd>130 then lf=h[6335]or Hc(26869,6335,85406)continue else lf=h[22168]or Hc(14589,22168,54875)continue end lf=h[-31438]or Hc(44253,-31438,26251)end else Fb+=1;lf=h[-18101]or Hc(34767,-18101,8093)end else fe,wb=rc[47562],rc[46059];g,nc=Ic(Mf,Pc,'',fe,wb)if not g then lf=h[-30651]or Hc(39112,-30651,6721)continue end lf=56891 end elseif lf<=47306 then if lf>46872 then if lf>46995 then fe,lf,wb=vd[Fb],h[-29165]or Hc(19545,-29165,108666),nil else jf(na,1,dd,fe,Pc);lf=h[-32157]or Hc(8166,-32157,38788)end elseif lf>=46833 then if lf<=46833 then if bd>14 then lf=h[6385]or Hc(36,6385,59821)continue else lf=h[-21694]or Hc(60770,-21694,90479)continue end lf=h[-19914]or Hc(60906,-19914,41344)else lf,Pc[rc[47562]]=h[-12491]or Hc(37575,-12491,26789),Pc[rc[46059]]-Pc[rc[11349]]end else if Pc[rc[46059]]<Pc[rc[13820]]then lf=h[10848]or Hc(55839,10848,76618)continue else lf=h[27391]or Hc(46871,27391,31016)continue end lf=h[-25394]or Hc(30308,-25394,68866)end elseif lf>=48343 then if lf<=48343 then g,nc=fe[55085],rc[55085];nc=Gd('\166\212\145\201e\211\199','\20\96(')..nc;X='';dd,Xb,na,lf=(#g-1)+112,1,112,h[-916]or Hc(53535,-916,73383)else dd,lf=g-1,h[27254]or Hc(38223,27254,65092)end else if(bd>167)then lf=h[10525]or Hc(24982,10525,50368)continue else lf=h[-19253]or Hc(54054,-19253,72701)continue end lf=h[25692]or Hc(25509,25692,80835)end elseif lf>=44226 then if lf<=44666 then if lf>=44636 then if lf>=44655 then if lf>44655 then Fb+=1;lf=h[4643]or Hc(62055,4643,35077)else Fb+=rc[9872];lf=h[-17113]or Hc(9404,-17113,65194)end else fe=rc[55085];Pc[rc[46059]]=Pc[rc[47562]][fe];Fb+=1;lf=h[13256]or Hc(3049,13256,33663)end elseif lf<=44226 then Fb-=1;lf,vd[Fb]=h[-84]or Hc(46641,-84,19767),{[7416]=182,[46059]=Sc(rc[46059],73),[11349]=Sc(rc[11349],165),[47562]=0}else Fb+=1;lf=h[4879]or Hc(53275,4879,43857)end elseif lf<45788 then lf,dd=h[18208]or Hc(10403,18208,83162),dd..d_(Sc(ve(X,(V-93)+1),ve(na,(V-93)%#na+1)))elseif lf<=45788 then Ob={[1]=Pc[V[11349]],[2]=1};Ob[3]=Ob;lf,na[(wa-149)]=h[13418]or Hc(58657,13418,20584),Ob else Fb+=rc[9872];lf=h[29504]or Hc(20562,29504,76568)end elseif lf<42761 then if lf>41360 then if(bd>108)then lf=h[13505]or Hc(29961,13505,72838)continue else lf=h[-21453]or Hc(49441,-21453,46547)continue end lf=h[-25638]or Hc(9497,-25638,65103)elseif lf<=40737 then if(Pc[rc[46059]])then lf=h[-3565]or Hc(65347,-3565,74070)continue else lf=h[8805]or Hc(32958,8805,6828)continue end lf=h[13257]or Hc(19997,13257,50507)else Pc[rc[46059]],lf=rc[55085],h[9232]or Hc(26087,9232,80261)end elseif lf>=42991 then if lf<=42991 then if(Pc[rc[46059]]==Pc[rc[13820]])then lf=h[-31521]or Hc(27543,-31521,113381)continue else lf=h[-21351]or Hc(30757,-21351,102717)continue end lf=h[-14583]or Hc(18129,-14583,56471)else fe,wb,g=rc[47562],rc[46059],rc[11349]-1 if g==-1 then lf=h[27078]or Hc(37966,27078,34085)continue end lf=34791 end elseif lf>42761 then Fb+=1;lf=h[9770]or Hc(36512,9770,1222)else Fb+=rc[9872];lf=h[3913]or Hc(31964,3913,79498)end elseif lf<37067 then if lf>=34696 then if lf<35524 then if lf>=34856 then if lf<=34856 then if bd>138 then lf=h[-21106]or Hc(44068,-21106,51773)continue else lf=h[-29342]or Hc(36784,-29342,24964)continue end lf=h[30066]or Hc(19706,30066,50800)else fe=ne(wb)if fe~=nil and fe[Gd('\n\139\229!\177\254','U\212\140')]~=nil then lf=h[-5660]or Hc(34510,-5660,9694)continue elseif Fa(wb)==Gd('P\197F\200A','$\164')then lf=h[15769]or Hc(52820,15769,41453)continue end lf=h[-20421]or Hc(59583,-20421,22614)end elseif lf<=34696 then if(bd>187)then lf=h[-21398]or Hc(30362,-21398,117012)continue else lf=h[7060]or Hc(40346,7060,1746)continue end lf=h[6979]or Hc(36938,6979,27424)else jf(Pc,wb,wb+g-1,rc[13820],Pc[fe]);Fb+=1;lf=h[4948]or Hc(49781,4948,22771)end elseif lf<=36836 then if lf<=36526 then if lf<=35524 then Ob=V[11349];af=ba[Ob]if af==nil then lf=h[-23701]or Hc(28165,-23701,102521)continue end lf=4381 else if(bd>209)then lf=h[-11252]or Hc(62871,-11252,81598)continue else lf=h[28488]or Hc(9258,28488,49699)continue end lf=h[12250]or Hc(63293,12250,35883)end else wb,g,nc=fe[Gd('\159\165\148\180\159\143','\192\250\253')](wb);lf=h[-17083]or Hc(46662,-17083,32337)end else if(cc>=0 and dd>Xb)or((cc<0 or cc~=cc)and dd<Xb)then lf=h[-14947]or Hc(48949,-14947,80125)else lf=53209 end end elseif lf<=34069 then if lf>33048 then if lf>33804 then lf,Pc[rc[11349]]=h[-19844]or Hc(32018,-19844,79448),Pc[rc[46059]]*Pc[rc[47562]]else fe,wb=nil,Sc(rc[53843],40877);fe=if wb<32768 then wb else wb-65536;g=fe;nc=qd[g+1];X=nc[2907];na=ma(X);Pc[Sc(rc[46059],178)]=f_(nc,na);Xb,lf,dd,cc=(X)+149,h[-2888]or Hc(27553,-2888,103318),150,1 end elseif lf<32841 then Fb-=1;vd[Fb],lf={[7416]=135,[46059]=Sc(rc[46059],203),[11349]=Sc(rc[11349],202),[47562]=0},h[-11505]or Hc(53198,-11505,18332)elseif lf<=32841 then if bd>194 then lf=h[29536]or Hc(35040,29536,57571)continue else lf=h[-24880]or Hc(21155,-24880,88429)continue end lf=h[32220]or Hc(36138,32220,1600)else lf,dd=h[11006]or Hc(12715,11006,69388),dd..d_(Sc(ve(X,(V-61)+1),ve(na,(V-61)%#na+1)))end elseif lf<34455 then if rc[47562]==148 then lf=h[-18616]or Hc(33275,-18616,46252)continue else lf=h[19933]or Hc(45868,19933,23328)continue end lf=h[-7413]or Hc(44461,-7413,25019)elseif lf<=34455 then fe,wb,g=rc[55085],rc[49196],Pc[rc[46059]]if(g==fe)~=wb then lf=h[-31463]or Hc(24267,-31463,76261)continue else lf=h[11079]or Hc(19633,11079,80357)continue end lf=h[-8614]or Hc(9255,-8614,65349)else if not Pc[rc[46059]]then lf=h[-3758]or Hc(64165,-3758,68858)continue end lf=h[-25222]or Hc(47468,-25222,32250)end elseif lf<38926 then if lf>38041 then if lf<38607 then Fb-=1;vd[Fb],lf={[7416]=30,[46059]=Sc(rc[46059],194),[11349]=Sc(rc[11349],198),[47562]=0},h[24315]or Hc(13458,24315,52952)elseif lf>38607 then nc,lf=dd,h[-472]or Hc(11845,-472,55928)continue else if bd>135 then lf=h[15836]or Hc(41885,15836,62141)continue else lf=h[3835]or Hc(61757,3835,40829)continue end lf=h[24915]or Hc(15359,24915,62317)end elseif lf<37233 then if lf>37067 then if(rc[47562]==136)then lf=h[4171]or Hc(38607,4171,45552)continue else lf=h[708]or Hc(36138,708,41268)continue end lf=h[-3689]or Hc(40261,-3689,5667)else nc..=Pc[Xb];lf=h[25228]or Hc(59464,25228,70501)end elseif lf>37321 then Fb+=rc[9872];lf=h[22233]or Hc(49515,22233,23041)elseif lf<=37233 then lf,g=h[-24539]or Hc(42642,-24539,40279),Od-wb+1 else Pc[rc[46059]],lf=g[rc[44519]],h[17050]or Hc(60277,17050,46382)end elseif lf<=39764 then if lf<38997 then if lf>38926 then na[1]=na[3][na[2]];na[3]=na;na[2]=1;ba[X],lf=nil,h[-1763]or Hc(21769,-1763,56170)else if(bd>168)then lf=h[-13985]or Hc(18687,-13985,90763)continue else lf=h[-12702]or Hc(51035,-12702,64719)continue end lf=h[18402]or Hc(29430,18402,67700)end elseif lf>39637 then rc[7416]=243;Fb+=1;lf=h[1275]or Hc(46562,1275,18824)elseif lf<=38997 then fe,wb=nil,Sc(rc[53843],51057);fe=if wb<32768 then wb else wb-65536;g=fe;lf,Pc[Sc(rc[46059],66)]=h[-28171]or Hc(44127,-28171,26381),g else fe,wb,g,lf=rc[14136],vd[Fb+1],nil,53032 end elseif lf<=40443 then if lf>39896 then fe=Ta[rc[11349]+1];lf,Pc[rc[46059]]=h[19094]or Hc(57785,19094,42415),fe[3][fe[2]]else if bd>66 then lf=h[-9717]or Hc(15358,-9717,64776)continue else lf=h[-21506]or Hc(7789,-21506,87896)continue end lf=h[21100]or Hc(29828,21100,69346)end else if(bd>29)then lf=h[22474]or Hc(44919,22474,68138)continue else lf=h[20817]or Hc(53548,20817,36071)continue end lf=h[-5448]or Hc(23571,-5448,55129)end elseif lf<=16376 then if lf>9454 then if lf<=13721 then if lf>=11438 then if lf<=12781 then if lf<=12010 then if lf<=11812 then if lf>11438 then wb,g,nc=oa if Fa(wb)~=Gd('\27\207\23~\t\211\22s','}\186y\29')then lf=h[-7815]or Hc(12006,-7815,52209)continue end lf=h[-13580]or Hc(15639,-13580,58238)else Fb+=rc[9872];lf=h[-5258]or Hc(14788,-5258,64930)end else if(bd>26)then lf=h[6665]or Hc(32725,6665,125090)continue else lf=h[-20482]or Hc(6457,-20482,89327)continue end lf=h[-4264]or Hc(8829,-4264,63723)end elseif lf<=12088 then X,na=wb[44519],rc[44519];na=Gd('\231G\187\136\246\249\134','U\243\2')..na;dd='';lf,Xb,wa,cc=h[756]or Hc(39226,756,54475),61,1,(#X-1)+61 else lf,wb[2442]=h[250]or Hc(4491,250,72139),X end elseif lf<13184 then Xb,lf=Xb..d_(Sc(ve(na,(pf-65)+1),ve(dd,(pf-65)%#dd+1))),h[-25838]or Hc(9636,-25838,99196)elseif lf>13184 then if bd>223 then lf=h[10911]or Hc(46177,10911,43519)continue else lf=h[-10266]or Hc(3654,-10266,98119)continue end lf=h[29089]or Hc(48935,29089,29765)else lf,Pc[rc[46059]]=h[-6165]or Hc(41108,-6165,19473),g[rc[44519]][rc[2442]]end elseif lf>=10632 then if lf>11292 then lf,X=h[28049]or Hc(46600,28049,46392),X..d_(Sc(ve(g,(cc-112)+1),ve(nc,(cc-112)%#nc+1)))elseif lf>10792 then if na[2]>=rc[46059]then lf=h[25989]or Hc(35747,25989,3405)continue end lf=h[24248]or Hc(43828,24248,6623)elseif lf>10632 then if bd>196 then lf=h[15812]or Hc(45662,15812,56940)continue else lf=h[31298]or Hc(21580,31298,84167)continue end lf=h[-19613]or Hc(48731,-19613,29969)else return od(Pc,fe,fe+nc-1)end elseif lf>=10370 then if lf<=10370 then Fb+=rc[9872];lf=h[-9855]or Hc(28755,-9855,68377)else r_'';lf=h[-277]or Hc(6066,-277,85631)end elseif lf<=9478 then Pc[rc[47562]],lf=Pc[rc[11349]]*rc[55085],h[-24499]or Hc(3051,-24499,33665)else if not M then lf=h[-23622]or Hc(62945,-23622,40432)continue end lf=h[27594]or Hc(7020,27594,77312)end elseif lf<15061 then if lf>=14731 then if lf<14803 then if lf<=14731 then X,na=tf(oa[rc],g,Pc[fe+1],Pc[fe+2])if not X then lf=h[11073]or Hc(1116,11073,55005)continue end lf=59539 else fe,wb,g=Sc(rc[46059],170),Sc(rc[47562],166),Sc(rc[11349],23);nc,X=wb==0 and Od-fe or wb-1,Pc[fe];na,dd=rf(X(od(Pc,fe+1,fe+nc)))if g==0 then lf=h[20684]or Hc(42749,20684,20376)continue else lf=h[30898]or Hc(14425,30898,83072)continue end lf=46995 end elseif lf<=14803 then if rc[47562]==253 then lf=h[-20197]or Hc(60502,-20197,69032)continue else lf=h[-20720]or Hc(63478,-20720,61828)continue end lf=h[1540]or Hc(42404,1540,31170)else if bd>205 then lf=h[10405]or Hc(62777,10405,93360)continue else lf=h[810]or Hc(27420,810,75528)continue end lf=h[28357]or Hc(827,28357,38961)end elseif lf>13977 then if bd>105 then lf=h[31260]or Hc(49830,31260,55939)continue else lf=h[11526]or Hc(52764,11526,74416)continue end lf=h[5544]or Hc(48889,5544,29807)elseif lf<=13904 then fe,wb=rc[46059],rc[11349]-1 if(wb==-1)then lf=h[11209]or Hc(13801,11209,53338)continue else lf=h[10076]or Hc(25120,10076,51062)continue end lf=h[-12834]or Hc(47546,-12834,7136)else Od,lf=fe+dd-1,h[-28216]or Hc(16326,-28216,83919)end elseif lf>=15574 then if lf<=15967 then if lf>15943 then Fb+=1;lf=h[25152]or Hc(64852,25152,46610)elseif lf>15574 then wb=mc[55184];Od,lf=fe+wb-1,h[5490]or Hc(3313,5490,44199)else if(bd>39)then lf=h[2593]or Hc(31859,2593,113250)continue else lf=h[-20018]or Hc(29612,-20018,77044)continue end lf=h[27145]or Hc(10080,27145,64518)end else lf,nc=h[-22911]or Hc(19446,-22911,49554),Od-fe+1 end elseif lf>=15527 then if lf<=15527 then Fb+=1;lf=h[6228]or Hc(6622,6228,40332)else lf,Pc[rc[46059]]=h[-19425]or Hc(15754,-19425,61920),not Pc[rc[11349]]end elseif lf>15061 then rc=vd[Fb];bd,lf=rc[7416],h[31518]or Hc(23373,31518,93729)else fe=ne(wb)if(fe~=nil and fe[Gd('\247O\133\220u\158','\168\16\236')]~=nil)then lf=h[4413]or Hc(26579,4413,87059)continue else lf=h[29912]or Hc(44823,29912,44548)continue end lf=h[3934]or Hc(12241,3934,37056)end elseif lf>=5183 then if lf<=6729 then if lf>=5620 then if lf<6245 then if lf<=5620 then if(Xb>=0 and na>dd)or((Xb<0 or Xb~=Xb)and na<dd)then lf=h[617]or Hc(25772,617,84537)else lf=11352 end else if(V>=0 and cc>wa)or((V<0 or V~=V)and cc<wa)then lf=h[-31083]or Hc(47513,-31083,41009)else lf=h[-23284]or Hc(59766,-23284,47526)end end elseif lf>6252 then Pc[rc[11349]]=rc[47562]==1;Fb+=rc[46059];lf=h[-22157]or Hc(60121,-22157,41103)elseif lf<=6245 then Pc[rc[11349]],lf=Pc[rc[46059]]+rc[55085],h[-11583]or Hc(36503,-11583,1237)else if bd>182 then lf=h[-22241]or Hc(3644,-22241,110089)continue else lf=h[10178]or Hc(16661,10178,74200)continue end lf=h[-1953]or Hc(56145,-1953,20503)end elseif lf>=5269 then if lf>5269 then lf,Pc[rc[46059]]=h[-30095]or Hc(26709,-30095,74515),Pc[rc[47562]]+Pc[rc[11349]]else X,na=wb(g,nc);nc=X if nc==nil then lf=31267 else lf=h[-7858]or Hc(25237,-7858,129866)end end elseif lf<=5183 then Fb+=rc[9872];lf=h[5444]or Hc(2609,5444,33079)else X,na=wb(g,nc);nc=X if nc==nil then lf=h[25145]or Hc(60544,25145,47520)else lf=h[30622]or Hc(23513,30622,82001)end end elseif lf>=8373 then if lf<=9350 then if lf<=8434 then if lf<=8373 then if(bd>30)then lf=h[11125]or Hc(11460,11125,89926)continue else lf=h[18643]or Hc(34110,18643,32065)continue end lf=h[1830]or Hc(19716,1830,50786)else Pc[rc[47562]],lf=Pc[rc[11349]][Pc[rc[46059]]],h[2101]or Hc(44397,2101,25083)end else wb[55085]=g if(fe==2)then lf=h[-10711]or Hc(10483,-10711,85758)continue else lf=h[-17855]or Hc(22346,-17855,106087)continue end lf=39764 end else na[1]=na[3][na[2]];na[3]=na;na[2]=1;ba[X],lf=nil,h[-12660]or Hc(42256,-12660,5123)end elseif lf<=7792 then if lf>7704 then if(wa>=0 and Xb>cc)or((wa<0 or wa~=wa)and Xb<cc)then lf=h[-21267]or Hc(43801,-21267,22911)else lf=h[8374]or Hc(26833,8374,113347)end else V=vd[Fb];Fb+=1;pf=V[46059]if(pf==0)then lf=h[22032]or Hc(64857,22032,68993)continue else lf=h[340]or Hc(46417,340,46557)continue end lf=h[-22082]or Hc(55629,-22082,29756)end else nc=Pc[fe];na,dd,lf,X=wb,1,30151,fe+1 end elseif lf>3236 then if lf>=4373 then if lf>=4405 then if lf>4405 then wa={[1]=Pc[Xb[11349]],[2]=1};wa[3]=wa;g[(dd-45)],lf=wa,h[16215]or Hc(63466,16215,42317)else nc=nc+na;dd=nc if nc~=nc then lf=h[27225]or Hc(16989,27225,55563)else lf=h[-22734]or Hc(47611,-22734,32802)end end elseif lf>4373 then lf,na[(wa-149)]=h[-22047]or Hc(1036,-22047,45439),af else X,na=wb(g,nc);nc=X if nc==nil then lf=h[31091]or Hc(42286,31091,32316)else lf=h[-7584]or Hc(28036,-7584,80532)end end elseif lf<=3350 then if lf<=3312 then if bd>54 then lf=h[-30908]or Hc(41916,-30908,28299)continue else lf=h[-30459]or Hc(20461,-30459,126561)continue end lf=h[22204]or Hc(28777,22204,68351)else wb,g,nc=Oc(wb);lf=h[554]or Hc(12531,554,59268)end else dd=dd+cc;wa=dd if dd~=dd then lf=h[31206]or Hc(44302,31206,26204)else lf=51623 end end elseif lf>=1499 then if lf<=1917 then if lf<=1622 then if lf>1499 then fe=Pc[rc[11349]];lf,Pc[rc[47562]]=h[-6345]or Hc(11665,-6345,57815),if fe then Pc[rc[46059]]or false else fe else g=vd[Fb+rc[9872]]if oa[g]==nil then lf=h[29295]or Hc(44044,29295,54179)continue end lf=h[23837]or Hc(37654,23837,26988)end else if cc==2 then lf=h[-18870]or Hc(60786,-18870,62735)continue end lf=h[-2701]or Hc(48961,-2701,28144)end elseif lf>2808 then if(bd>31)then lf=h[-11826]or Hc(7495,-11826,50427)continue else lf=h[-8997]or Hc(47837,-8997,31188)continue end lf=h[-27844]or Hc(59699,-27844,41529)else dd=nc if X~=X then lf=h[-22566]or Hc(16002,-22566,62696)else lf=h[18229]or Hc(49590,18229,59497)end end elseif lf<=531 then if lf>410 then fe,wb,g=rc[11349],rc[47562],rc[55085];nc=Pc[wb];Pc[fe+1]=nc;Pc[fe]=nc[g];Fb+=1;lf=h[9263]or Hc(52255,9263,18253)elseif lf>172 then jf(mc[39367],1,wb,fe,Pc);lf=h[18568]or Hc(9536,18568,65062)else wb,g,nc=fe[Gd('\145\237\1\186\215\26','\206\178h')](wb);lf=h[14232]or Hc(1960,14232,46443)end else wb,g,nc=ba if(Fa(wb)~=Gd('\25i\241\16\vu\240\29','\127\28\159s'))then lf=h[-14783]or Hc(23155,-14783,96889)continue else lf=h[13196]or Hc(17695,13196,52056)continue end lf=h[-28581]or Hc(59131,-28581,43388)end elseif lf<=23930 then if lf<=19069 then if lf>=17720 then if lf>18552 then if lf<=18996 then if lf<=18625 then lf,wb[44519]=h[-13158]or Hc(12519,-13158,97903),nc else wb,g,nc=ba if(Fa(wb)~=Gd('\27&!\198\t: \203','}SO\165'))then lf=h[789]or Hc(50782,789,62420)continue else lf=h[29164]or Hc(32912,29164,12419)continue end lf=h[-21677]or Hc(61880,-21677,41819)end else if(rc[47562]==101)then lf=h[919]or Hc(61361,919,52236)continue else lf=h[15790]or Hc(9857,15790,54427)continue end lf=h[-26019]or Hc(4768,-26019,59590)end elseif lf<18234 then if lf<=17720 then if(bd>131)then lf=h[740]or Hc(35717,740,45894)continue else lf=h[-30790]or Hc(43814,-30790,51886)continue end lf=h[-31430]or Hc(51194,-31430,24432)else fe,wb=Pc[rc[46059]],nil;wb=jd(fe)==Gd('\225\143C:\243\147B7','\135\250-Y')if not wb then lf=h[15925]or Hc(34729,15925,15918)continue end lf=h[19691]or Hc(61340,19691,42210)end elseif lf<18434 then Pc[rc[11349]]=ma(rc[13820]);Fb+=1;lf=h[-13880]or Hc(11905,-13880,58599)elseif lf<=18434 then fe,wb=rc[46059],rc[55085];Od=fe+6;g,nc=Pc[fe],nil;nc=jd(g)==Gd('\194\205b\28\208\209c\17','\164\184\f\127')if(nc)then lf=h[-19475]or Hc(52647,-19475,79398)continue else lf=h[9640]or Hc(309,9640,59474)continue end lf=h[5597]or Hc(31340,5597,78074)else jf(na,1,wb,fe+3,Pc);Pc[fe+2]=Pc[fe+3];Fb+=rc[9872];lf=h[-32122]or Hc(49560,-32122,17870)end elseif lf<=16882 then if lf<16548 then if lf<=16456 then wb,g,nc=fe[Gd('\22p\180=J\175','I/\221')](wb);lf=h[25182]or Hc(15833,25182,58010)else if(bd>243)then lf=h[-31561]or Hc(15128,-31561,78961)continue else lf=h[-4747]or Hc(28540,-4747,102176)continue end lf=h[17812]or Hc(43872,17812,24582)end elseif lf<16589 then Pc[rc[46059]],lf=Pc[rc[47562]]-rc[55085],h[-23743]or Hc(35263,-23743,3501)elseif lf<=16589 then if(bd>101)then lf=h[-8352]or Hc(63622,-8352,80138)continue else lf=h[-16481]or Hc(6553,-16481,87885)continue end lf=h[-10514]or Hc(5865,-10514,60543)else if(bd>3)then lf=h[-25765]or Hc(48783,-25765,62586)continue else lf=h[15695]or Hc(11537,15695,53436)continue end lf=h[12737]or Hc(37610,12737,26752)end elseif lf<17137 then Pc[fe+2]=Pc[fe+3];Fb+=rc[9872];lf=h[-13452]or Hc(61574,-13452,35556)elseif lf<=17137 then if bd>178 then lf=h[-1318]or Hc(19670,-1318,107300)continue else lf=h[-14033]or Hc(57017,-14033,96261)continue end lf=h[-16569]or Hc(577,-16569,39207)else wb,g,nc=Oc(wb);lf=h[14016]or Hc(40300,14016,4007)end elseif lf<22133 then if lf<=20120 then if lf<=19989 then if lf>=19290 then if lf>19290 then if bd>16 then lf=h[-1061]or Hc(54562,-1061,41416)continue else lf=h[23907]or Hc(19467,23907,98964)continue end lf=h[15185]or Hc(57841,15185,42359)else if bd>118 then lf=h[-14792]or Hc(13527,-14792,88074)continue else lf=h[-30457]or Hc(14144,-30457,54624)continue end lf=h[23018]or Hc(39866,23018,5040)end else Fb+=1;lf=h[-15879]or Hc(35102,-15879,588)end else Fb+=1;lf=h[16216]or Hc(41057,16216,31495)end elseif lf<=20634 then if lf>20254 then lf,nc=h[15554]or Hc(49232,15554,36882),dd continue else if rc[47562]==237 then lf=h[22311]or Hc(17367,22311,111720)continue else lf=h[4066]or Hc(7984,4066,82041)continue end lf=h[-9999]or Hc(33331,-9999,6457)end else if bd>2 then lf=h[-15855]or Hc(59213,-15855,81400)continue else lf=h[-12105]or Hc(46264,-12105,5465)continue end lf=h[-1911]or Hc(42668,-1911,31930)end elseif lf>23104 then if lf<=23835 then if lf>23384 then if(Fa(wb)==Gd('\26\180\f\185\v','n\213'))then lf=h[11293]or Hc(50939,11293,33473)continue else lf=h[-18245]or Hc(55062,-18245,22913)continue end lf=h[24537]or Hc(23941,24537,49932)else if Pc[rc[46059]]==Pc[rc[13820]]then lf=h[-23056]or Hc(7669,-23056,108029)continue else lf=h[-1134]or Hc(24468,-1134,87105)continue end lf=h[-23161]or Hc(26886,-23161,74340)end else lf,Pc[rc[46059]]=h[21480]or Hc(22212,21480,76962),Pc[rc[11349]]end elseif lf<22970 then if lf<=22133 then fe=Ta[rc[11349]+1];lf,fe[3][fe[2]]=h[-11890]or Hc(15067,-11890,61585),Pc[rc[46059]]else lf,Pc[rc[46059]]=h[2841]or Hc(34988,2841,698),-Pc[rc[11349]]end elseif lf>22988 then fe,wb=rc[14136],rc[55085];g=i_[wb]or If[16508][wb]if fe==1 then lf=h[-1839]or Hc(323,-1839,49737)continue elseif fe==2 then lf=h[22982]or Hc(4814,22982,67325)continue elseif fe==3 then lf=h[-6771]or Hc(27285,-6771,81129)continue end lf=15527 elseif lf<=22970 then wb,g,nc=Oc(wb);lf=h[-602]or Hc(42123,-602,26634)else lf,X=h[-23290]or Hc(363,-23290,36994),Xb continue end elseif lf<=28774 then if lf<26287 then if lf>=25023 then if lf>25568 then Fb-=1;vd[Fb],lf={[7416]=148,[46059]=Sc(rc[46059],168),[11349]=Sc(rc[11349],128),[47562]=0},h[758]or Hc(61248,758,42022)elseif lf>25392 then Fb-=1;lf,vd[Fb]=h[17533]or Hc(853,17533,38931),{[7416]=92,[46059]=Sc(rc[46059],177),[11349]=Sc(rc[11349],217),[47562]=0}elseif lf>25023 then if pf==1 then lf=h[-21018]or Hc(58376,-21018,53944)continue elseif pf==2 then lf=h[-13560]or Hc(13692,-13560,68679)continue end lf=h[2933]or Hc(1346,2933,45133)else nc,lf=wb-1,h[-401]or Hc(40876,-401,5592)end elseif lf>24458 then if bd>231 then lf=h[31154]or Hc(29509,31154,121514)continue else lf=h[15982]or Hc(19975,15982,98671)continue end lf=h[21508]or Hc(54858,21508,44320)elseif lf<24388 then if bd>70 then lf=h[-15728]or Hc(7053,-15728,73876)continue else lf=h[-15566]or Hc(13239,-15566,97315)continue end lf=h[-2419]or Hc(38908,-2419,28522)elseif lf>24388 then lf,Pc[rc[46059]]=h[-9389]or Hc(21381,-9389,81182),g else na=na+Xb;cc=na if na~=na then lf=h[-3752]or Hc(8577,-3752,78178)else lf=5620 end end elseif lf<28447 then if lf>27531 then Xb=Xb+wa;V=Xb if Xb~=Xb then lf=h[26704]or Hc(26722,26704,86802)else lf=30011 end elseif lf<=27077 then if lf<=26287 then Fb-=1;lf,vd[Fb]=h[-1584]or Hc(24736,-1584,80582),{[7416]=16,[46059]=Sc(rc[46059],58),[11349]=Sc(rc[11349],132),[47562]=0}else lf,na[(wa-149)]=h[26427]or Hc(20477,26427,63884),Ta[V[11349]+1]end else fe,wb=nil,Pc[rc[46059]];fe=jd(wb)==Gd('Be^\155Py_\150','$\16\48\248')if not fe then lf=h[10992]or Hc(34294,10992,7870)continue end lf=50735 end elseif lf>28493 then wb[44519]=nc;X,lf=nil,h[11114]or Hc(47482,11114,74626)elseif lf>=28475 then if lf>28475 then if(Fa(wb)==Gd('\v\200\29\197\26','\127\169'))then lf=h[-3499]or Hc(35114,-3499,10220)continue else lf=h[-13830]or Hc(43601,-13830,4642)continue end lf=h[-13906]or Hc(15528,-13906,58317)else r_(na);lf=h[25735]or Hc(54040,25735,92537)end else if bd>216 then lf=h[19461]or Hc(23624,19461,74063)continue else lf=h[-26721]or Hc(62733,-26721,74143)continue end lf=h[-21584]or Hc(25630,-21584,81740)end elseif lf<31267 then if lf<30151 then if lf>=29415 then if lf<=29415 then lf,wb=48562,X continue else if(wa>=0 and Xb>cc)or((wa<0 or wa~=wa)and Xb<cc)then lf=h[14306]or Hc(64950,14306,74174)else lf=h[15029]or Hc(26306,15029,88662)end end else M=false;Fb+=1 if(bd>115)then lf=h[12334]or Hc(11909,12334,69056)continue else lf=h[-13238]or Hc(58914,-13238,92151)continue end lf=h[20634]or Hc(20828,20634,76298)end elseif lf>=30801 then if lf<=30801 then Fb+=rc[9872];lf=h[-32621]or Hc(38804,-32621,28626)else if(na>=0 and nc>X)or((na<0 or na~=na)and nc<X)then lf=h[-24975]or Hc(35874,-24975,1864)else lf=49052 end end elseif lf>30151 then if(bd>83)then lf=h[-956]or Hc(35694,-956,25548)continue else lf=h[6686]or Hc(2536,6686,98236)continue end lf=h[9198]or Hc(3839,9198,33901)else Xb=X if na~=na then lf=h[-9965]or Hc(24358,-9965,106263)else lf=h[-20394]or Hc(25289,-20394,102817)end end elseif lf>=31935 then if lf>32022 then fe,wb=nil,Pc[rc[46059]];fe=jd(wb)==Gd('\235\247\50\2\249\235\51\15','\141\130\\a')if not fe then lf=h[-4992]or Hc(52881,-4992,66732)continue end lf=30801 elseif lf<=31978 then if lf<=31935 then Fb-=1;vd[Fb],lf={[7416]=220,[46059]=Sc(rc[46059],74),[11349]=Sc(rc[11349],187),[47562]=0},h[-32299]or Hc(40569,-32299,5359)else fe=ne(wb)if(fe~=nil and fe[Gd('=\177\24\22\139\3','b\238q')]~=nil)then lf=h[10535]or Hc(10097,10535,50389)continue else lf=h[7369]or Hc(37445,7369,41220)continue end lf=h[-2973]or Hc(54253,-2973,17542)end else if bd>234 then lf=h[-30020]or Hc(46029,-30020,20682)continue else lf=h[-26974]or Hc(39571,-26974,23026)continue end lf=h[1004]or Hc(35293,1004,3467)end elseif lf>31359 then lf,Pc[rc[46059]]=h[30665]or Hc(4655,30665,59709),#Pc[rc[11349]]elseif lf<=31267 then lf=h[6784]or Hc(46330,6784,21332)continue else lf,g[(dd-45)]=h[-28571]or Hc(52500,-28571,31775),Ta[Xb[11349]+1]end until lf==15438 end return function(...)local Dc,Ce,Ve,Ac,gb,bc,te,ya,Zc,sf,H;Zc,ya={},function(vf,t_,xd)Zc[xd]=xc(vf,53126)-xc(t_,37774)return Zc[xd]end;Ce=Zc[-6817]or ya(115055,48519,-6817)while Ce~=23160 do if Ce>=44530 then if Ce<=57568 then if Ce>46370 then Dc,te,gb=Re(...),ma(kd[19462]),{[39367]={},[55184]=0};jf(Dc,1,kd[31681],0,te)if(kd[31681]<Dc[Gd('\225','\143')])then Ce=Zc[6614]or ya(28620,52391,6614)continue else Ce=Zc[21966]or ya(39906,56514,21966)continue end Ce=Zc[6039]or ya(62191,43999,6039)elseif Ce>44530 then return r_(Ve,0)else Ve,sf=bc[2],nil;Ac=Ve;sf=jd(Ac)==Gd('\25\144\189\3\138\168','j\228\207')if(sf==false)then Ce=Zc[-12279]or ya(103398,62454,-12279)continue else Ce=Zc[32664]or ya(103830,14176,32664)continue end Ce=Zc[31557]or ya(94012,30742,31557)end else Ce,Ve=Zc[15601]or ya(111517,21879,15601),jd(Ve)end elseif Ce<=16673 then if Ce>1642 then bc,H=kd[31681]+1,Dc[Gd('-','C')]-kd[31681];gb[55184]=H;jf(Dc,bc,bc+H-1,1,gb[39367]);Ce=Zc[28748]or ya(26102,14038,28748)elseif Ce>1304 then Ce=Zc[-8812]or ya(45167,46847,-8812)continue else bc,H=rf(Ic(Za,te,kd[24212],kd[25141],gb))if(bc[1])then Ce=Zc[-2931]or ya(8293,12915,-2931)continue else Ce=Zc[17891]or ya(84651,17589,17891)continue end Ce=Zc[1783]or ya(16200,31210,1783)end else return od(bc,2,H)end end end end return f_(vc,L)end)local ja;ja,id={[0]=0},function()ja[0]=ja[0]+1 return{[3]=ja,[2]=ja[0]}end;Tb=Nb return(function()local w_,Ef,Pa,Lc;Pa={[1]=Tb,[2]=1};Pa[3]=Pa;Ef={[2]=1,[1]=md};Ef[3]=Ef;Lc={[1]=nb,[2]=1};Lc[3]=Lc;w_={[2]=1,[1]=sc};w_[3]=w_ return Tb(gf'GhIW8K+Coh1z+IjIc/mJyAixM0CtsDNAthkm5JOyMUDFsjNAthgm5XP5iMhz+onIc/uKyAi2M0CttjJACLczQK23MUBz/ovIc4+3I7YfJOe2HiTmthsk5rYaJuaTsjBAxbIzQLYZJuVzirYjFPiWYrYaJOZz5n5r6q+Coh0Ry6OCoh1NtqvP4lZR9V/jYEWrtbLZ3UkGQN9+UrV5b7qNveRtae2xwI3pkVmpOBlnm5CAzsjZm3aOeh/HAkcXEX8D4hHtQv7hUPFspCH5lg6Ex9zgeQxXuAvrjaRPbg6XQyR1pBENCm6nmiS11hZpRbiFXTIBlNzTtuO3oVwvjtBCp+yqG0Dz/M1ZERHZ+6n0xf4bKU8N95MqfwJig3sqO3wCmiDpSGLvBLESE3/Pwy2iyMkeio8D0H6n2m5HKJKGDAatFgicIcpcmo5LzZvjrFVJ+WBScT728ZZIRuxtg0H98r10MTcgykQX/e1vBvMnvNUwgXtc/syO6AIlMJno54m1SRTRzQBR9BiGOB0MM42HmO3NN9e08+GlpMm2SSGM56HQZIUFiByR7O8TIIiJ/sx2cXmMVB8/StRdIH6PA0ioaM7+lUghseId1czdYJWU2xwtpKBA9vKhy1ChQn0RV23pWPleD73xnKMGvDVWcqo8iCRgY0OyXe4CpukYSZCmsC+rz7S/00DHL1dlYPThktcUjchKg3fVMA2I39TK5fm48wJ9H27Ev8P+QRLUFr4oi1pzhxrf/H51dkqRjOTg0tShYyNJoQUuGYfy8E7aWRX26YsFhrF3k/jh2Yjbxo0swuu0H6UbnYY3jneaTOMGwmpcYiiuHq+x/fJ5YmLmbECHe2qhvsb6v6pukwQ+8bbhbau+hZ/RqpTWlGtDyEiI6feCSosV/aHpL8rBPPfx+QOTiBmb6xK3c4QYFfvdo607p/+oLQag2xrNf4txiVVUXwU7vHY9iey8aWDOz6fIzcFmJBDHABVqEvX9ppoFOm/H28AcP6+qqm/2gH+wyVWqxx6tMwqiWU+GrJ9G9XG9QKiLKevCt/agqmUCFAO9vLVZeqYcL/eFn3Dnhx03hFxxz9NPAw5nRjyFXgOhSk7yztde6x0DUNc9Hr3/7vTuKlUdMmNBeJdbvOAv0k+YdQ+4VMT9qvlIwsznI84BO+LVQjzoCFdXKZryLc2TcnJ3jlHwendXkmflZXR8qpzZ3AnTj/KpdofmcaCiurn1i6wi5pK3YgfaSdUUnO95AL1XC6mngSCnYK5d46t/thYjdkDiX3F9gguRxdvYSqsQZJCMqxLqrDUk+9xFJRJyGG+Sr4NUDSQyMVGc8hNBxQYq0zMBGtED9t2J2bTYO35AxVG+W0hWboE18latkbnf+AtmO0+JFYJaqfiGH6sPr5/viXoxnNTFk1W0bUsgttZSl7o9lB7g4OYKqPjSfSDqTfURPR3rp3ja4EL4a0UJx6q2krxZPPz3rnCT7Hd87LrL1JK2Av5qN5F00sKa3/X64MVVcOtt0UDdbhI+eKq9c5/+J6LMMPpIS8EVJAHqnUzKUJ3fY5yxYf4ElMxrBAhpmEPc5KY0XeCaCxmRj5d8NovhJwYDwCH9387GF2gILB8+ZJNpqKKJW8ZHJ7fY3CC8vmWQD2JZG8zvp1UFadAJlMjYB6+9YxROZD+6k53k9nSWAsf5OMGPrj7qrzCe6ZN96ZTv7w2eZmsR4BXL6GVwcx8Xu/5X324Id1F3RnERFtAJtoxjVXnXrIKcTYQABmNWe10c4I/LH1Iir8rvWE6iD3x/bjQMpYaorDflN/+kK/hYA3lKao81IPmr0Jfxf4q7Ekq7brBJ9a4dcVXQeyjIKelSldMShTe5x+/bFWlOtLq/DMwJUF3bxfYATPO6IwRqQH0bim8ypDsJRUYnvZyKZIusAHIi+mzPHENs8LyvhMezkoPEI/siC7pqmR1dBd5zFaWlQZF+GejxlPI6xiQABE3XzamM6RZ93GEVaXyh4taD0zI6FHjvYU0F40vOrtTlgBl6DXi7/uf2/WiDfAogkgGmARKAFAJ42QM02KXfkWIjy8gGVjCXx0H3kPzWQOfixac6pLHZ61MdEE5/VPxVAnyOJ/iDYkucFhnYK/2Wgtc8FWXGQPlHbaMNR/M6xkw49YKsr1gemZiwJY+EM+5J1w82JB2w+yuylkmmBEJ0Ia0xlcGajRAFiTH9ZLAQLKEGxBqLtaRh06O0v0/2QQ/MdHRIfyr9cO9SG1Z9wBVPQzDYIPKEcDcPxyLVi/YrfVv+9MQRpqaAoh1R0dRNDbRbcso7mg2KZxO8oDK5vwsA60kuWOeXGJW/1PwP1aSu0+Q5kGdhAOw5Txj4TwgCkjTV70ceXUhNXW2mblU/l9kWm6dk8CSoCshN54T747EdscF0r9YBpT3EVyqXR2kIuQNMQF7o6Vk6mgmT5VokZEA2KJOJVkQiXmJMtLRud0XGluQifsMxG+R5vx4U24JX5AFuRcqVWxn2MUeBik/QbMgP16HBBH9E6nnNHKa9yMi6/Y1JLw0xKz21qqjlzDlSgl0coHAkmHwjm0JQgF13wST+09pTje4RDAV5X+0YI9F+P/ldsnjO6jWuzbytj8HJB7KOyNnk2Xmg5nsXD9NDXyYzHnj9oxrhzY50hBXaKG8/AXWAz+k3XrbLmUh0xLo0dY5gCcMjPeMYTm9pxdR9WYHRmVygbgLH2Q2DXqY4+X230w9+2Qx3wEJpwlxTunHcp7ZGK6TroaPnEPJdHjXsw2d6q1K5bFrW4/piluzcSMgWkAa5K/sHWCpNWyAGbkoRCWQwgUYamXeANgCu9zlYlBzj6JMBMalmJeJkJZgnm9ltc5CQfX2UfKtlvSDhiBNhpi7s2SFg3BdgsmacKmdYr+5uCq08HalHJR54Gi8tAh+32OpBrMdLwXQXpffJ9n3rAksIkOvHjqW1hfPFXheiCQrKEboaIZTJgyWx81AAZMK/TDyQAzYMc1awHai7psb4ScX2ULRm4bxbo4k7X3oGaytLjxM0nVF0fH+mVPci3GCXSgw8BFsam3tv7x88HEpt8TM2fbUxQiShTP2JP/KeOUD8ITf4bVkA2iIdUHtVp8Csog8wYHAAAjxbE6FyPIYh3FooojEzP2VifgMjojq1hp3reHxh6W5WSBpAumi7ue4wM+VV/RlkdClw3cYx8AiVA3UVv8YF55RnspRDKATFndO9Lv79Oc8A8xjH34UnZFGG9zDJKJFwR6ty8R75fyqBW2nkL4GoQ1bV5AeE6wf3axboL9xaBEdowQHKloIXtGb3CKeqYYSK3t+9/9Ax5MW06zbinqPXL8vtacT6BefbzzWqm3KcIG3BF6NotDwBiRGTsU9O+zLJ6XNnasEoxFkr5efe4e1UzH8y9HAiNaJip7nTR/TwDqLrBAEdZVrcpBFuSm5HXO1apHb9qKskONRSn+aUUKGK/PryVzzontenDk5GP0dECLv+e7KAwDr9DDvMrY7BTlI21cMGn7+Ma7WnsyhgA/vkjJDig3coJZ+mNCl88OfUzBg3fTgoSYFiN+yoybmAw3aL/cCdiR7/QXi1/ZBYZm/w7Nn4KncQxQ4YrorlqhtZl2bpXxQOfHFLk4ojH33NCG2Mw/FyOmuujkEpBGpICfxdFMi9dtXZawe9bG2PdIr6r/RagvcGauzwPHOg4v2mGRdPPU9NEjaMOz8ASpz2glzIk2pn7s7ABBM50bUH4PGFviW4+SNPf4YP84MSRZpJz0/HJrteDqy+IU3atxmXTyXo/ygYL98rd6Ak164GchDGMpfSgGV/oFF9pRep8DWdlXjQfyvKSZ7F5gBKXOtyCojUsWdsuzTZeEU/5mO0fD8oBzwPtb7UH5vv/9qiL5vJfRL53ejXnt1SprOR6tVZJrut32Na/BqDw4oL5YWKSt99iW3r4TcxwDo1f93qsPF17qiH3k9YFm0fmQFo6R0nK1S6UtWau6XlzLvUd3D/0IwZaHJnv30i8Qt56emYDl85QPx5bCcLEWMY7sRMw8rMsXxw6jCy3wSYrsU1h2Ru7zMJVzbeP0FM7e2oAmR5P8WPRIzBGu8+dhjLKbnSu6lEfuOPnLgGGk7C5KDTPb9JPj7/Qt73chyUTSRTbuSAFdS+CfLpQr4jaEMgBbhy/GkxZvwTdk1rmKPXTVfuCuWYULgxXPqP8s2VCjcEnxBbEsM7SpGJhu030QIOYq8DpPY62od4mRag4ub8Abvv+bX2Xv6AWVrjkgHj4ZFdmAA+UAHaNkvJ29yJ7J8G61OrvbbeyK0fRQIQaZXQ1eZQzmtLKoO0CLpxk/6NnVEFVPKB3yNMOxsD8lvdTe1ZW/ivHFEQdsPj45zxaYa2FODshW0GuvFTXWOnTIo5Bn+/Vuj1POL3facbxyOtptaaNopejPd0zZ2JbzKFyaQiK9QP5SPQ8XbrZ+lQGwEvCpLodZNAZlTo+kug69gO20xpYoaZ6kDOpHDuwisWV8x4cXGiZ9xjh1kRt8t88ywv4yVuwBfsnLmIEyY7Ik5UMumVGbvKfH5o2Tk/yQUZ8QFPxgQYhWf/nNfJ9UmI+ZBFIgjY0hqpkkhdMd/2KTVkqY36WBmXydKqTvfkgAV2Cp5dzzd5mHESnxOdPChe1aHX4BhzSGTR8z8UGGrgfEVogX2oflt6XdBNiXRUsHZ9soBxuV1mci9c77Gj5xZgq2hjqZ1Oqq+ygsyiM8wEvaCNFkNbMMQ1RoA1LQoG1R8ef3QAYun1yjc2LkuRkbwlzzFbOM9uiLPaY7iXzrmeuC4lGpgSEH4ET003Buh98VrBE3yomGo33vDxPOSsPMoOeuBqc9W+6KFnFbuNp2Qd6Z8m6NCpPDezAUYia81SS6frF04sCNOpeTewp+hXNrzwiptU9IwOEMpggcAVwWY4wz/wpDwwymmVJOq4YatDVEDMySPFb4AmwD9rtlXVB5AURaiLZE+y442SIaqQEZLYW4yLTZKQw8N9IykF6V5RcBmWzD1w56nB4keMSGLu9xuAeg2+NkrTyfBcuEmjKXvnqdb6iWX7VQ7xfJUr+QkVNTk+WwZEm91+/vh7ZK/CAAWmE+i8qMiQm38aY8Xqe41SyBgGO8MBIPTLic+EswKb9SrTqtJXWz+Mxxntbm3jdy7HD++K4ausYJru2tMD/wRjtUX8/uJOTDOHM0yGOWLxM8eWiaqAXNvqft4swNfkmG6qeS4LOl/tH7e0SHrMMR+ta7U6S7Um0iJdEFEn5ObWuTh/7queACcYAqW526Ejs+UftHfR0HxrttQ4FCqNkTEZmPjlkrr7S7/IAYSuePQw6Wg8YGp+yzNtwObhBFUOP71HScak5uXW1ZTfWGnzEENYZbzTNuTiJF1xqrY2RadMEmTdc4qw1Ns5Xsc9H27YOJp6+PYKS12ocFquNJQ0Xmm4X4YUTB56CxPpzrMrIvbfrlobqHv2lX6CVj/m7C7kPtJ8FGmhDPxk79pLVidl4AoYxOOPf95XdhDvVJsh71v2dfj1RERtwTzYAuYEw81YEm6JPUVRgi+isGqmAPccQFkQZjsY0P8ZVoYaTCAfLzcxFLMfbJJUA7j/LDc6ckabUKil6/7J4Fq6lLDlsY6GvHZgsjf8kHwEp03d2/BC7XT8PKwDlpb0LbjJUGayZmikYYXk50lQ0uz8s3gL9f9N6QZrRaNNpqjzYVX/YiUkr/u25ImYGZO9UBEetsZin+1BOgtYWK9LSCVVyPN8365loqDioSKXK+CpLBkcPMQiyhtKa1uY8t+zXvKLRvJ2hzgL/K6Zq/ca030Fz2EB+yWc5jI6IjMQaFZmpCczx4C5+BqTJTsCRYjF4YfsGjX8GJoXef24RqzRH3ZjF5aVHjuXx/BvDGAyIBzBs9/61iuZHjllHnvWjTg0T8MPpDwJOW49z9tIqKjd8OoE/1TWXY2CAxIG8C3UTiTbssQbOyQm9M7UtS7aQ6L6BmbNfbGNaQPCVR6/RvL+d1V6vjadj7dBP6Jb8/WZxMcRtlH6/OoGaKNeiwPSv0rDYd4jwPjAqdyKtEcj6S3fny5FSuEBKFVLLjxhqJBHLEdkZwlGlxXXp78gOBYawgvMDWNfmEUzOtNmRhP53g9NztpuZYs/t69kk48MbEN5jZiwg7sqWq0ZrCV3shS8v7lKNVhRfg6JlhpdRDcE1PeWxpcYeIt6AM8IjhDt5ynF2XQRyqF/K41so6dpNCPNlarGxNcrVsmgp9GkhhAbc3umd6NUSqgf1cnBxdgSFYn5Ur74fYa2eytNriV25InbEHgiDIgYhye0CdT9BhrONlpGOB6Wyb0l1ZoSLe8mrNHNrkCiyW5WC22DdCz07iF7EMNOi+0gUpsN+ab5m9F5Vx4KPuNR5irAmnJFt5KP6J4bk3i+F5QnJcEFDQ5TvYRmgvTwObYRs6KarRTd3Od2+GzBMejzSPlD4SoOqO/I2Nz2njspOxq9piTZJNxfCifdU7rabZmMrlLTlKXyjTaJSDo73l6uSbiP0LMT0P/kYYJmLipwzXl3nYMeI9xCNhw91BXZFUjz0FyVY8WIC+efLrVz1B9nF/gL+u5ulm/gdcimVZsgbSRciDOeCd8Cky9YxykHF9Dsb4BmNZF3hZiTJJ7woSXqhGH+qE9rBU/zzFOti0y2GF6pXArXFfdxhV57Y/04qOTZjs6QVyrzg0Cuz7kCxF4glIOWmIoKVM/ZIXArkLZ5Hp6RooZXMg1piU6jN94tlKcb0XvH8r0hZ2FCt2YF82RcipjckMY/kIsUJ3Lxjla0bJB3f3MRd94FsxtXBOyNQtmqd19z8cG5ccevfRm/dBxwF6X6rqT7fhWMU06HH3IAEtNQb+0OzN69rYnnJyMaRnaK1R/VyQfwRjYyRf8b6x61gn2MziHwMkVWwkgLQp7HspdZ1yuk+pQRtJI7aoxTsFGwr8dE+rAuKLmeNm4K/FHS5JPdEXX2oqIYRrUSFE3BnvK+LCMgegfbRTs0rrWDGa5rr4+TPL6MwYPHT+SuELHPEM6EaL6ODX8W7PitWRHdaJWz1Zknv7RXuC7kBxDY+2K+6o/Fl6fr76BOX57uEmykW4x6xhSiDnAyAGq3RMjPkwz6BjGPYEvMfz4VzCTUrfpYm6GJ0L9HprIgJEan+dJbcHV9i0Lkd6lBCB9CDJWkvZU/Pc/8No+6LQFaVB6Eeapf8ZZpuTFGDcMNhsCXpcZxcmYyd+Crh4IrvXgmivkwb9Uhi0QfudmCDw2LgUMj6YxGGbRfSzy605WmkepzggAEvw/JML4O8NIUCm0NEBBAxbDUSjBZiGw7Z8AaRI92ShaJqc52ILhIHyOpZtSZNAEqGXyuLqbDYJRU21BWtxxSIfkbvDkBcyvTrayhUSAhCqqEMuGkT3Rn6i7ED8w+k6NdH0zC+tNfxeOURfsDG28kJC7XxYCrYfRTWcaV6Q6GhUo3wn5qWXGshnH5nJeNSxkO8Wwvz16SYAaa63+gTzKZHURxRge7VkvO7PPwyGddC+1k5mC0LwyjI69UEE9wXk7Q7PCSKWd8dxSaDDkl66yV25kGrZ0eoKVpk8+BzZKNY8+G6AC0l7VeoE2zoOlwa0OsGi4bM0Soph6CB53vvDSsh15MQHf1mRgCQLdMH+Ldc6PpVRmdsLFfmocIkJCsbDQJfBfZmgph3jHKkHKxVFEdWVh7qd8GnScuBKyMFXusHguMDmjSiMwnnR7j4yMO78A3fV4+JeOkMUjrF1wIiVyn6fg4zueqnHpcpko2siWuxnoMOspVN8tD/J0hZ8d2OCr4hI5gY0KZPYutct+UZVjNFvxOvE8/6yvOSgexWNYh1mG8+wm5VD5YPAQyZTlkrNgQMyIO6eUIqB2MKRJFtBnTFTDeYkvHKOYv/J7bhiebmLSPbpCKq26GDxCt3HMXpgGhiL0GPnMg7rnh3PAsSxPPOeXTJqWQz607kcc7W+ax3yJhDQ7oO/NDczPk3mGq9WClOmucwzeoKTK/F9fT55nZB/xmwOtCmq3PtfJpCP3QOXhCoxUIyrOWjwBSXdrl1xo+BxRkfR/jED512yA2Cz+dA1DZAF4RcbotBBswcqxRWQ2N9eSQ4hH9rJmSBi/wdFT00GTYwjHRiC70HgxI6pzJdsWBTwEj6szDHUoOh1xERaI1Rwcamh6FbB9bMnTiZC1uNSUfzunVC0sS3wBXRZh9pGXBBzWIpo/IxVvTnxl9CKkCtMF00eeAlkoVfrjrdaqwOv80/WRhrLqcjekYTooLeDKfhtW3GG6u1cu4kznmrAJa74bMUHUmzVqhrq8p70s+mLJrnagVYIWr7/pj5G0LeMelAWj5aJPzDzuRyJQGRkTDd+rrbQ2DPCZPxu9uGIto6tE5w236LbpFCncHSAx0cH1smagYbWeAPKtT3GvY7nxN3k9oCm+7YFUauk806RFW0LR6YscSc4BGPUWNT0uu22+5OIaGcI++hcXE7cDkGQ7v5h3vrSOiAijNQIFhOk2sYZg0KEHYp+kDVoOUBeGajiKsvLV57J99a3v6WX8TvF2f9e94THbGnZXgX9RhzYjTT6RSsOzdeXrPt6sZoBleIDwzO9Sq7/pXORFDxNApj6/BK25dB3wJYofDRa2MD+mc9UDHv3nsEkfviMiyeMfXb67ZxddA8VPxqEuK0p66icefFvAqJDIP/xD9X4x4ot343Tn07QfFIy2CKPAyF6BR5Al3zaSGTQSPu54KBWVrxqhWRKvgAp/gRGsBMX60WNEsY2RNrp7yDrmMxQzGZGkpwCL5qIT91sHuTRjCX/iJIhVhG5xEcJyWiVr78BreBz7gvGodn49QZqHRQuvvxDG5yrs8mW4XBSFuvi9asqpYtd5Zn+QJkDd1CLmmsuDDhAhFx/rdlAmvsx3RJ4FX36cLiGwT1B/IS3NfKn1QkxpsRl3b3sSL3OOKDX/h+ZUdceV022f1HI5+0Tj7JXZxXvPDkRjAQ92p7Euu6K7qWzgs9qJj0aZ68szYN5/ot18KOVnZk+dCSRTYpJsV51K9vvwE1XP2CMW2iLyiGjuoN0cedIaNjQPu31xYexnHBKRS/r4ZkLGfwdk7HYquryY2kq1cIOPxrW5qIgE5NnJZrEwRkQxz4vDGxk468u/yeR9U+M8ESyTAcB3ET7BhtElWz/3sBk7DHfDfjdyKGM3m2sEpE4BYqfcqsyR7kXySdco5KgNw/CAEfj2A48jL9Uys/0l9EVRLn1iNuFABwGbDa/tCwE7jYCYp4MKqFxRz+aRHcfUgqjpGrQMpjXBspCsH7Bn9WRq3rHuXduwJWmXYczI1GOERG9y9LQTqOQI5V42rtDthUz4ay+JZz0deUSdT82ljmw3sZtQLUpwdpDl1mFC7ZFZBlE5rWGudH84NGt6xVSVV1WwT8Qhn4wGn6+wWVlvhbGkPDMMEl/Hrz887JF1BqFMiqYmrFjArl/Emzg8W9g2QS9kucWo3pjrtP7QGs0gvklGhIWKG8nCT6kVmZuHiAT6EaDCj+O57CwpNYGOMQV8D4rpxgx6wF9VHFF+fEOAMb8CXgQnQnfVNpJmMd0i9zQtkgqJT7Of6wQo81pdwvtN7CgSLPGzvRzss6CxT0G8tFK2OZoy5DoYJx1UKiSXBZ11iffyl6EkmX8Ux+pSadnq6/OTBuHvOKtikalJYthB+EB+m5/VO0mhR7xU55HXpsVyjdOnaRs/9tJHAvUklK02SRayTEi59Rk+SAfdvCMjdiVKKLaeYAKWtNNeMLc4hg2FlhFf4WaE1Bfxe+0BsYNIaXNol3T5QTUGViFrJD2EgoQnfRX+sbX18Uo5NrkzzXwTczLX9JEBxoNJn/fJKDxtqtMQ64bleDwHb+ZepsJ8D2hIMTpcP6+Q38TKvND91og06xZ8spT8b2/pGC4bcDswmTAgaaI2wI1Wjd96g1XlhIEFjIqrtcUzlmncD45gij23Iwpx/OQx4/HH7ArhYSGC6eHOYbkfiGGP+iUsAzTLSPS6w0kO48VYh3LbbJD6bWhB8HbNn2Tm5t09ZAq8c7nrEjXXiZx3e1bsru/eobHC2KM55iJWvW7vmk9ndZj1sTcljzCJDgbajY+53pifvkwaxoWpKMYF61CeED58ty6X8DpcT6KbI/lGnb5i3x4/qcUEHKYMHy5oalPvLI5nfskcCd6N3LsJ3Hqd3qp0pqpU6G2fWHMwzcoIugv5oKgZ02GmE1id70WNBR+m3tnfeKx1zdEn+IZmc/o3Feaj3jqPA2cYDv6gojpjOFkx9wf30AqSBclDOoCwxYgAfwe2eStqdHlnztoIJkaluDfzH0JNvNJo8SBeDJOtc5r12sDqZ0asuVJb+9UZkDO+ftCNHqzM2/B5rlYZP9zfVVYX9AI/BPGWzXp1uYgoG22AF+hA1NXG/u/lBqQZWQ2GzfBZSjKohWZ6GhGLhyiQ9TQNcc+7ioia4eDpSPaTD/PEwti8wbeWqWnFLYJnEYJFhACEc9RbDAu4scKAIu/74Q7AAaoO6AS71DOGk+M0Sj/QP4szBkz2p9Em7/F3Nq/43fg/1HVdOPOdDX+rV7WyoNpN6OQdl0y7oSecJ5JThEpboAMev0e3XpTb5wZupLa6k4iIqGOe26cAAHgnYPQ2xkLvCpQwl/BoirYPVvKAPKySVbxocMpMaaf6W8EOPCyWun9H3vwZr54joP7v0OtABDIT13Qbul7Lp2T5U3sDzKCM8OBRAg4o1c63eqFHA2xg7CZ25vBQteqZY1B9Yn2Xyo/uJmrvrltgEA228S7N2VXm3YHZzTv5G6tUdIOPYbN+3+JkEk3sk0m8GtLAqmdStbnsYRTsdCVpAnBxXpFUypn/+nb83FvbQ3beSV/cwavzN08+iOdo6iCK/ahCsyaulRZoNY7jAR9Jnrzrg4kpacPl+ID8RlRRwdLLI21xqoHPXXZEtNjv09BP0PNQCiLP1Qi4X7AQP551+Z5yHE61eYwfDFMrmAc+5X3QXQ2wvrCRiQL5Ghsm65l2KfOJxwEQIMaEqHmI1jFpypPTX6Hil0yEA05ichujCZMOrCUZfSp8g8YaoGMqQompHPhNl6F+yggpRrOAnK/O9vAYxFbQkNrmv63PGqCEzwAiKji0jPxNBJhpIbZFAWDyyy+CBbMQbdi9MkaUljSJEUHiYHSoBwo0z8Gfc+2847d8PYAl8bCAkldxqP2Ftfai3aKthkmnxkdf7A7dWDTeSA5i6hQLrMmAsRA7hrAJsbv62s6TMCdPNTwSDSI7/9AY6wxSMLUQZrzPno6l/gfY0PUB6xtrtbVLS42nrxkQe0euZLd2xmvus/reJsZ+R1bCf0EuRcanK8iHzZTWW1GkpJCYd3nW6OZjhi4mJC7uZeJW8oAmvG8EoDDaxrCQJkIyoe6BOb8YSbXrYQdIqPFQkVcRbwnlZZhM99ss4RhWGAPts1hfb3Calj+SdxpRvu2ZN6b4o0HGdl5zmE1YwqOyobgo4pSG8f7d96gHJWInQe51boMxEJWIukH1Kj7GToHTg9Ehgh8aYgxn4mU08V/+0jGgjckscDmg1a7PxDX9zZ5K5RALfDZEF8QPfHM8Vw5vJmofrIhxq3hVyrqdQb2O2yK6pcgxf42hhTS9enCwh86WZ62aKoptwSvtjx/FXOsNr4pXLTc5/eIK3iQwGWk01fGkzWg8jJ0UyFSMdut7U6piipGjYkNwCBE63PLrf7hutzrnufqILvT7QlGcpp8XxyKoRWiDOPTqoCbWf/4YHqaztRDaSYoNLAZExntPIo2OZTqLn/Kgr+CrQA1s0FohzZgzZZXjjHjZuwKX0nsJPhdD7Ott4iMub6JPfq6YyMZ4IzYjSj15i5I7iWtbGY7sZ0h/fISYuo2ZBhlIU2gfpvBCAS916fnI4RUJW1qHQ9MRSpdhvswSCzS6TqIsuHGSiZdh4/dUXBReqKoD5BQY1otZwWhV3VUeBUYGBumPAsDALu2flWs1TbK5jUfbn/oEP1q+krydhXK0Q3gvCmfZrOc8+rwYiACiTDLY8+9D4dWlF6A+gnBTZy6hrBRSnedbKHpLW4DUKmMRdHoD/yb047dKp8GVsYixgb6qd3Q+1W21i32Ucg2LNG6D/GqLymWr7DiFXt5O5CKC86drPK201JtBo3AgR6/VEWfC2aoHgaPOFbCMPJHIcRc8vhP1TojIJWmzB+Ep7RaXwA8cbpu9HBtab8V0NytkS9EoABifbWxQRS0iHKqzrj9KcU6/+TuGa+h7v7VfemI4amRgb7QgWyuQqVNBVdX+/PyaT+oth95XaPHwUsUaii02HmeQvRFAFUTJ1xAQkGzoUurjOAmjBQRkGg3LhcKGkobO93BPjsxkYbysB/7P6E5kWQMakgRLfHhNDtJTmCSmfbCoi3wzkMwZc2IeKiGsCBhUbpgRQL1Xk/N0bZ2vSH/niqQNy7JIz7t9ZvvaIwQGI955TWrHITid/HORAHSa5p4JJ+qDGLrHqRPONzhjLpidHkJxCGvQOz5peSGy39VKZ5L+NVTar5R1EuSrQs0miba073vH1nIy/JrQ2VdfBLmLojuudC4fGEh1XJGH3kFllhEzS4DEI9ZYhYVC2NOzjaHMNZE1Id87MHCt0+aowq8jq8bB4eS7XpZfWtcaL2Bym1KfiYrZIQJP2VW5CMYsWlKx7xfV2j6ZoVDpHv/UjcyNq5MY9sLnyvEdSlIcmUQ24JDkHNV3YWPw6Y3aJst1kNPoJkRfQo64MvZ1oW821b8bjFHtMnZhjds3qd8B1xunri6ehtFeds64AxVqUR+Eth063SfySqfON5OGCv5DyRutavYyixiVvmO50uYMoM+7aHX0p6IoqICaPg0UzlRPC3YDxkoJhrHEXTUTMUPuo1vBns2ik1mQlKLAQuqcVuJvAS0IP7oGfiN7mLVFPj1Vzjn5Ws1escqbHaNSfzZXlckFHACDS+mmrKGvAxMrM1+p4ubQ282JzJ4LiYjZRTtm8YEh6cC5xk/4sNvmkDMaP9tlPQz39iUG9wIOgzWUXW4ShfvRFIskOuzmFRxxpnHIGcg4BqGN9yIRo6DChCMV/QaefgG2As7VZdH5cYnUKsFpyufzqeM+KxNVHur8Yn7GxOLAvGCtDUX/HGVh4ydmm5NWwozIG9Bnt/7BPhLkpk6hCeDTwYVo4SyvTi2diS7pRrC74a/kVkd/bVaIDNfv0ETAYEIuKzWpJG/hL3a9dI0EzH6Sd84Juztt0moST5t5EokVjDoECjaHIaCYJBITsHszq12fbG/Rt8OxFQoZIdTN4b7ADfEPbPBL9n7ku5Z+3aN5t9hc0pT5AjSRP2cLVXgZFee2pV3k/aETnAIL8KUut/7m4FUIz9vJxib9asb7J4dEQF4qqMqtKGvE4y2fMBw+1lKXdt+8mNXEktlQSpnKq6yxHhe9mi/z63zXrHHpEt57y0SpBSjXDA6xhTG5T3Hjdbz07RcAIqQ+YZqn4GI3UwadQORqz5SpwRYCS+/HeveaTbM0c6hEHxAPcRE+r+NAieRCUa5wOmbJmHhCUyOKPlOYgvzw1nXkUV9EOIb0927n90LYrwYTsUzZ9CGeczXDe1gaHk4RHXwemjsslyrJvwAu9xUxct3XPjEWaR/CsocDHBDk6U/qpGj7AqfAJu3bqYCW4YPaG0EV+LTeKSjzSrnTXdPRW09NbjFcHo99GrHr8JDI/k3j5n4JBhURLlhaMKRSSgnLbW/4/n+Eifly1ss2xAa9w/3rkTsE3eeJECT7AMSLyL1le/A+xVerWynWnL8MYuTogGCzv1Lo5wAne3VIQUhMw13izxWeukf3jwjzez8XuQidg6/CRlcaMDyiKzORQ7sMhrz67wLdFVKKqNMsFF9oh/R9+ZNpqCff6sj92JPNlpyKtrQb/o5cmStHDEh8ua51J86LhyPZtb8qVqTJ8Dryqfx47rP0dhG6Tcc0JMxfDkSJqoj0jDxF/4BZguwhvGiMjoziHw8L2/60+HL8diVhklAeoxC0QtdQoRkwxDpZuCTZ5zIBc+ZSxJW2BT3rbuU6p1tjYbon5p31CPKUvzIdghgTwoIUe5w9GTkOoio4fin5EvchPltg6SxEjrAQZelDvEXEV/2gY77rYdSJDhQ62LvBhNS6F8AKlNL53albsNR49BidTZLSlo13y3d5AwEAfYWc1HQ3HzODVL129IgtiaYxU2RTSOpVZIgNUCBxzMXdl2goKbinUzdNoNH7N3RWAJBbk1+EoM8rRIxn65/dZtEdADK3mUj8Q6bHq3JxIW2wEwzeXujuYlyl++KAHz4PN8JJRIGuXcqZF2EpE2x2sBZXdCBdgbL70alAjMG2K4lamlVWrCu1R6eo/PBh2M1UqteWspHV85z1Nma+7TTTaVjUJ9ruK8lY4jXKeZsgoihRPDCJY0L4BCHl1F3CYwkkg6EO2kuN0ildx4Zt1hZTFjVrsef2g0s9geZ5ko/3d/av4i9FIow77WSewG2UdiiW9PgQiE0oyipYuK2lH0SwdK5VxAQiigJx85v4ry6f+bcnUM4KcB6GrdM1QDwURSRyT40MiDuWPNTnLQyKgR7AZ9QYcY1qfLtIbyp72x5GMm8kmYubPOFmbLZs9CnzneSAMJKGD5Jo1mkxKW+pcO7cRA/3UXs294O/VXxTmO4fvZFHHe/I0CNXbUPSkt/2GmhBxo98mnNX/vtEhMVDqd+YJJYkOfLDyelzSgdbUGp0m4E3au2ftY8QegLlWvGe5tBgg1AnEI3beg4V5zV2CbPM3sA9XfNJQhuQo730HaFYm8bAzRIM19f5wuCdD8bLWC8wRZg6GjvFDy9z1eZd7hx5wgaTv7e5ZhTbLY4hwOHPc2SdGvGzG4qKIdx4ehh27aL/7ftaq/dlsUjSSjzfXFe881S8tDbslBGmSKWafNtrZMlmkraX1Qx1nIf24ZR1vo5clVwi6MK/9mPikUSVwbXJ6sxmBgKHsqOkKnrdaUY92eTdX6MommHmgPV9+cT/gIUTx9KKJdkIiZKQwZ1M5+5mfT8H/RhWD2BhpE41ZwzEpB1xVXpXANa5hxpeBsxMUWEvz/vfisibjOquUjmxK3K0ZDGsqCQM2eDMWP3spvR7N5h0qJUePwtQqNGggvrNYrAW4uNNOuSsncqw1c48TSwHj5u0Y7BHDsEJsvJrPN/ugQxo2i3Gj58MTDLxTQRf929JRKQuEVVrbaK2KuQ97z5SNGNshlTHz3it0LF+Z7Onp/GSs3Yn0u2mlXleA7GyhRIdsmuG6HaWpDI6WaUbUZsgcfD/MACHzSWuFbXvCjdJFDZBth56UjxEXfMBnbcDsnlT2d/8W1Q2/CS4JicO3LQJow+fx+T+Cfo+yXEd/RwPJJCyNAv2eGbZYCGRVXCKeaL6tMv9cx3ab0+9WbBquq84yiCPVvnqxmEDL1g1MRsmjsa0ucms9r+AChUdAKUISvvdtMomeonol54oAkJctioBsCEuOv14f33Hvb3CmzdGB9x81NONla0Sxng7ShcEzS3VY39otibfvoGHBHs24mKabqafpIq5YKmujdqmF+ve9/SiG3T0SDUWzo3xs9BJ+RoBfSkjTPc/0qKYfEtcUwxc4xaFS9R7MHc2A8W4HAwTX9A/aPsIPmutBDIl5yUx3skWw9R2RqZy+jOFOBRz7gR/fUTD4WDQQbJIRe82Gi3g19G/IsqViPR7XoeaTcBzRbwfTRvwb2U/LnFFTOyTdflQT+TQQ/U/rioJpI5g/uUtqvF9Qd3yleD8CIOcrB8ml3YeKzaW8TfWxGNAoDzTPN24lWzzD6oqEBZaQCncjp5g0lozQTHnajPfIM+68/+S0a5KmLXH4YwGqCyJ+g40vAxbVtWnF1g0rUSNocBJ2Gm8ugm9sV9JwQSmP/L5GHIgBqRVuOwiM59YbyJxoO5ywbuX7nb4aUUzA5nd+s70a5b28V+eBnlcItsrU8X82eO0dfuAioUNvhsT7aSUqSmAM6jYjhK3+zR6ZR59IeLC1jDhWdiGA70xeoazH/6pJhlpxyBe2Q9dm3qX47NFH1PBtNkpBqR0YNGFRQUcaHm0uSkvF8BQY/DAsF/ZIraTNubLlmQSw0boIm3todyvg2XVxQubvev16l5i8Ud78Qcm+BxTfSdgRJSIpPnC5K9agtmncHl0wE3qYRXu6PgMILfH5GUpLnnlcUVkP+FZSY5gM9gMq27d1++id+j9u6l7YeUb7wm6UCh1JaHuICHPU3+hMxLnM02loWbwLsqjpgMF7/I23k2EJPnHrlfqumn/YjQgRu4+8EmHXquYLVi8t+BN9dToORo6R8r4kE3b6mt6A9shUsfBUsPIyQixfpk9lw5/s0qqv2QBWQD8ZZbL5BZw3Y0lAx4JZWqBKh7l24eSPPE1lYRmCooExzao5OKxSUoTHFbwHlHPi8VqBHh3n6AaMv4+tyc9Oo11iIyldmJbHkIBXVJUK4Z1ovJsK9mGoXKH3OmbGeGkEvRAVPMUyunvNgY7xZXcj89A4sjaNtkbKmnrEcknaQn7QKP+gkfqIzozR6CfKiH09zJd9lCTtZlQljWwg8/WFmXgZlRM2zNtsgVVW8m53WRwJal4o/lxxu/dLcQB2ZkzQgdNrLAi1fbSB+U+TgHJ7c8Q0AdWwJf1Y1MkatCwHF7gHlxpei9wqKG1WsSGZQGXKafQgFZGXjY2DXhARX/2mCpPQAOd4QxRg94O53Q6pS5MsTiDQ9rcPDe1erzMFOB78CYvxI/MRlNza1zCPlwUAaEhZ2g3sQ+lK1sKyrfEFIZOvDHn2wj8suqTUPB/zIOwBhFUh9vKovoXJdQjTWoe9mV5UliC74EYcVYIfSpXqIN5+r+5I+Qrx1x2eW1v18kSwWE/R6XRdii899qbZ0zXh8SGMwZ5fqRsKHNyPFCA8kaqV7OhgtG9UKIZFnA+r48losiW7YkRwz9yt3qUYqTv13qTJ286aXlEZkUbiq3dkRrjOOyycUsI2OAXZGfuKeYUsFX7SHyopXoOc3KzW37nM/Rr0PunZoRrJ7/VpkMLm35oWucI2cKSb5tXuOvbTywAJBMkHTQmeaOYKml8dOfzIbn6gOzleKJwzOTJ4mTFoL//6AdAPee2BXLjSMLEUq9W0VI5HlVgFt327JbpyYRo2GpvlxYaU0GNCYSKjwXEgctdkx4ogtnDSx94OLSWUElK0tkBqfWAr5j103CXYb6p++gRmyJp/3NKCv+Jyef1NvquMBHIMkxzA5YbwDdQrgud7dZ5M/GkoXOAxYwfuOj/qbMgz7m6zBsNULM4IQpBZWoj3WECR0q8AJStJyxBXKByGifoH4JBRohYoikktOVIHObCCurdy4+BLnDEoRsftnX0ePREietkAjKljQojnYmLz5pKR6gipawTnDbD7g30Tj2IjkA0+FsuyCstE/CtwQcqo5ja7EbRdCdKm/4Qji5vyiY/ofRCel59yyHY9y7+ETKY2LzPG5aoNOZ4j54ylt5Kqu2wafPsoEBAkNk84TbsI7wXUI4Uxm9XnvmaRbbYldZIMOL3YRz3T/385DWQRFYnIzY9qHIS1wFMoTKR7O5vpinNkaW2lw8hdSii6VSrcilncjUCZQ7/ZkN86X7bfepQ7gG6To1+CCQd9ySwoyTVi3xcXveV66tGs3zJ58HwnGkdbAIA3yjJg/l8pDREGsZiwWqH09BeQzxXIQRej41326W3r5oabRGyBUKC9q+M7xm22sMVltZSEkgSZpzxRyB/AmS1N4+zpyKGNXuZ940YS76VBRDAgASoVEZm4lUdpJxC2nme4+AW2dx27k50DIzdn8auebti19gIjyVHgoM27MAwzoccl/b8ENJ6NXUIY3k0JfujZ+DeDEcYfTuDz6exlFA8gVS89u5OAOPna+PSp1vYLZWW2/o36SqHJbuPIBANEdBGssDJ9E6mkl9tDk0Lhp1D+SINtIms/z7nMTHtgob50RQHY7yosVUduJGu6BFuHVM1w1hoMAM2AJITtGvDMjg924xbjoSeYNmaeP6+l6PB0WyQKg1yTr/BhtO+cbbsfAiXVzPt7NihuthSHJGxe23eyflV5IDySlh95/g1e8URVbWuno/buqYE8xhO+G79eZsdo4Ky8yOJE4jP2vJNFPNNsI618kyp2dN3k0hh7BinL3sMjl+hSUTGAU3Ao3TZEyaQFQ/s/dU/K8W+PYXt4cjLeNDvXOsaAOTg9X+psAT7bqliwh71bIV+IZJbO7vPbzyK29FPgcjhZPFqkALlY96Lw8PkjY9Yy4QXAk8GYvmurkdui50UZ8l19QLlmM8RUowa0RoaWOXu9N6HCrHGjL4NS5PUVDVJeOdU0sTeKk+uw3uwtHEVibdWllGBlX0nGxTnc4Zl3ZZB/whRbXudgRhkvMQikJcmjiLvasCrmuvTODaNDwMnxXfpTdk1OxpjeLFpWZqhxWvPKjTJwvX2ZMPneOXfOgxivFsHj3PjujGBrdtkhVc+Bv+tyFbvXvbsbIn6sTnGScqIsBlYr+GkcelpiQTM7AiNwsrVrz/qcEEUObPkOGa4wJkk/E1uRBNvhmtP6+SclmPOiQuJIuohiLYxQnIDDqlQ69W7RwnskAAYuVjAZqmkUdsQSYkWM5dX1/NbJ+mno7skI01lIpAOjuJgebL6UOoqSPvrcBtq+1qj0VSRuTsaVN81HsiIvSt55ySY/GbZVFquiow/J7/9tBlGJpeK+UPyPQ95SwHfHcsOX5uBSAluFN68hnitPhzOmJeKalVulX9zPQLpjQwWhfg0P1N8yGsUQulOZFPckJqVW5zSfBAZTMC+dKHyE5y9Z/5jdhtzVLBauoS3AqmzqUMJ3QWohAZIFwNAbjl9jx/xPQhMtZnl9Bj+La6Nk8bsGlzUzP6l2Zg/qdvCFhspdcJe+C5xcHQqqCjB0VuQBgcOKrrcH+NrePs+qESa7aBBaxB133ocLcCoX++Cyt69agb1G3mMe9hvR10BkvUu6fSQqA2/Y6gaJlf7K5EuDNwJo9YLHm+iF6t9rT1DH7kEJmKUjW37KRMuf1tbq+DnyPSuhTJmE/J8oVgXtcQnTLlOiEJmTvW4+EKxORSP+WC6PbyIUKYkrdV7UsRuSrKFbhwJeXUHgvtYIwOIhSIl71vLZpKk5qjPM2nLVeZ67Tz+Oq6WWntI5z42ePMuDHKJ7qD3uyHitdZOv441G26JZ4KOWgOdcXIj1orlpuV2gA1mpPhitGqHQ1yjTqSy5o1YNJIzbsRFBvU22tv01vW3JqjIZpllAorajdC127Z0JmnudZbeQIDal34V2VIBdbBg6td4wIgC4CzmQX8jz7hlsCWfK0digosPDAFlZWt+U2vXbROv2ptXAa0U7pJ2PcPqsujZPhamCyev54HzamATUGjhkJg4cbW7fhfuKFYp0DNJytM3d1HBHRPPbGBpJ1ROj9quDyatO6Z7ilChSG5Y3DSZRO101zhmL0ysWWfCLKDK7aPk5U5TsC87xkJlZoqhM/DmL2qyYzlJDcB1ZslJrN+QtLcLlLd+nzOyhemAjvb+r3F1aE3H+9B7r5pxijPKKlEKBK5RRYEF8RcjH94Pk3xiwfPMR9Hoypoq8TQVkCwmExs16QpHXEa8y2thq0KTVWcGokTxdkGCEbzkx+r2yedDWHbCQI1WRFHvUMaE1u6KFwV2SL7UU6MJc/QKdYNxNrrXe1roH93IzxXrXogNcI8mRJM1DvYp3ssDSz+ySNIRXrXAlQ2+mVDyUFyQXOSE5XgnOXanHG70WLu9sDDQ8s0EOxs1Q5547eFoa2KrgeU6+W2vfDsWbHt47SblaIMOu40+GghCwLO0/LMLLR1+lVfWYOXaRddF0/rZN3FDZ1Eam2XX8xLHv1TXSQzz8yzCl8Kqm11yljaC4RcINDVCD5jciJoyzKTiDP2SOIsnaPW7fqCu/XX+9K57JNAe2OR41BMwYbUkqR9BD9sJogkqW7H3JMl2KjOqllFPatZNf3ZMeImxto0fmG3Q+VXriZO3ef9H+hU2hwjk0g02n20J3TwKeW66yb+0AlUyN8ZMBdVQ3D0ZwGQEN8XWfHdqykeFSLWHO40u3XmMAgMaFnxlg1a72awzuIQOuU7Fu7OG4YTa12U6sq+uPtZ7gtaQZJlW+m1MPyQ2CwflenhJGUrJ8GvMJ/3n01KJvBvYKgurt3CxRJ1gGXlNEl17JD7HMRdhbcWH0Dzl/m1xCbo16OAWLrw0WICdBjwOWTBiTlq97i+sya+3S3Gf7cSftG8QGAuBbKSBByhiv9+UQPZnP/8fcKrPcer2Oq2kVcaj84FtI1i0gD6RjljRvmMck1W8+dmcsvOu9nExYuNFv/AmLVdwW/vqs9v94LpquEit7XIpGISXVPWcJibkiDafznidcNeZ4wG/fdpj+HKiKlyjYlyFLL5Tsg67lyf6Gp236uqTaMUuzpuoXa+26j8cDrnfBIMmjWrq5FuZRBE8+fg3yoBNaHRZxBUBuDDvHRdNWkjDkLjgq3/ZxoJGScPuLx3gQkZzIJMb9Pk9NiY+0y82r+N4QpkeaAtlVY/W1zfqQElk91ddfofPeJaj35TXf+eGvYOfejBvpor+FFvjcPOpOGZkILRdJW8bH3Vrc46ql5x/EvELBtzPudpFt/eXzusDpjgHx3qw9YPwj4yOYDj4Xy7SADgFcK/C3UDhg5NoKSNYCjpH2zRLTcJRq/c5qFMQ8cK4UiUhftzZYkUtz5uht1VrwXQeROjLKWyZQkvOIpjqpkLiPnkfh3/D0F024rqu0JTP3Bb6WVyrlcmg5jgT19P5NssxEDPQhMyF6eHS5xUebrvutWepuf1DRbeY6wsbqjwektvkrCQh/ZCI5rhRsEb59m3n/slgMPg7djped/GAzOcjscgALHaj3bHVnvnp9YQvzqvHgdlk0YPFBejBi5l75/X3PoVwe3XhnU7DCJC9ARPPvL38PmiwLiuu9k8yxjkAR1N+Fsk8QIqkY7pn9SR6AfgaLi0knxsJqn6YEZC4dpg0IfhpPWSnW5nThNohqgIEvDTBXeC1IKqsgcNvt6+guFpOCLuXq7BbQSLNRDGEUKKW0QxZtx2Q9J5e0Qo3UoVt2ZRCeM+d9tiaOfRffZe4BN3cbgdDZWsQqqZYvyfoVqXLQ+V4MExRq6WE80pv9HLoV0ETzgHJRkOr8/AmIbNUnTu0F1csqiy3ySMq61zIqsLfNzc5fYw6A3kJzSiwDAv9uo3k+9T5S/OcDf9mA2lrxE3GylQsk9M2zDj1LJsfLIBu0762C4c7q+8yQSunoOvzssaLYH/W96shP94d0OPRGwi2t2UkD9T0DSAlccT+P0BntUZd6802YqrVzsmXlQAOb/DXlvn4DsyPpwvoVw+oGv5KAopXAOpQa93ySKD0Ue9BnYMPFwnH/E4FDagBUQkKl4WzboclwPdQgU0L+uNbsBEfVcu35WEYgvOkFXn24BQj8pVST2eAvPMC8EsFOyBuiThpB+brzaHp1Qr8zrgDvP25kErB95UtZcuDFllexXF4FTN9jbfZFxFHumlQmqIAe5DTRHvBfpPe7kJEEEoVs2PG7gqevxzvqFRim1wOMSiT3/23MVvQ9+UD74FZd+p1OkZMwJ49EsPY2jqEYZ7FmhfJjSj+UI0G2W2SbXWTY6URIMn+twK2DuB3xbPjsJikU0oQ1oN/iHAjZqSebbk4Emk7GsNaEP3lKxNMbjzpPvl0C4xw1kzCu+ShEfCuCeicXnC9PygMGsCuMfm3h2QFJCJC+Ki48MrDEsZSvZOpsQH0i2FLyID2b5MO+nqzOFETDbN3X9wUIP73TSVgYZ5j9u1umR92rlwcMGxBzb3TdSZ4twaVrkhNwj8hgjL1RWVRV+p2H/fcBP2xXx3vicjk+T8an19bAah02rGSwa3MnLs71f3V4Tv/8j5HzjxR5P5dUYqjkldO+DSW9doFTnszWQMqJ4+Yl3mW9VihJSNMLtiwjO1CxHvZ6pq0CnlADOV7WowO5IaI2wM44bX5U2/7Nw5JGHQyhk1en7MBvm2bVBudxspT/1qEWk1S5k0y13eUAbLwQ7PRi1m0myPDHxuxLPh1+oHGkhKc4zMQjTbpX+ZGgY0mtjkWwSjfzCfj1aIvY69Zdd5PyLMvRftggvXq8wGdFL83JuqiOmG8YZ1obuitW1ol+I5XCdo+5oeU8Nuv3fIVdib8b/wS+jNnvpfQ5A0sTS0L9IwXnui/MNmOvJci/fokgFio9KaJbJznpHAY/YV9PYGa5aDIJFKNoHHsBpGTC/tgiz6dMBbS7IfT8k5vB1m78yCoi1bbuUQvOAUpLd99y6EQu05+0v/ECsmM0vr2oSxpYJe4VNLlmPEk+aXxMKG0TevNwm5ly+XxZPWnMkpOzWFbEJ/AB4D1PdPqKJHgyAR3FPXBiKO91I/K2mtvR+dS5/Oz77592iNELmkzTgF24a4mJwxfNwndoqUlxm+cXQrNbhiae0qF7oSZvQ4rOQSuFAEliII/FYYiZDMblxyevJSlSiF5YFjqdHjnHiEHi5k1YczMEeBcIE6n0tqxCcJVjblnamueybA/y+I4JgDcWL0RpPlKDOWhBh8YAq9Cd+Trow6dIDHRwabkBKryLeaZgNGP4nxcKGD1hFAPJ8a/W6TgfFNF3OI3z/HmIlcOhaYziegypRLvI2IOcvNVdgLyUrd0AcLJFiDHBTjm4VbvvB6oSqjrHBec4Tlzf/W19YnN+CRnwtMwoaEcVuZe/q0cQ2VCSchGSVA0jRsVZwGDZ0MBhxa1qD2RCPaNvojnuFwXXlLaXdWN3N5Crw0nzClz5+gFIPnXssaqPmxCKSUzpyfga7OVRRDVXnmeoikTyNzxi1SPhNuYZm3TZN661BoU/6RupuBEqCcnY0EqbJ/ERdiVsBeZpzei6vYBfhDc+Qb5U+mosjoFU7jSkzLLgTR8pAEEQrybv02Vi3cjv6MYtlTk5MTRfj3bw6EXv2Y70AWnjUiikW0+LqkD5/y8k7S0ROqSWuP5/qJa2Zk6fIPuRkLETleuYYAjefcwySRzmyyNpZn/IUcmjJvf/0tPoE3lSvg+haKgH7gw+El3vo5+D+00Pc6vkq2bRDT0Ti3vbDEtU5pvW4AzeZYD52SkzuB7ZJboD2QlIg7v5czoQo3nqZcOJ90oL+6Ksvz+pCNBG5M9vUeCqCUBzVYqtuoGkEm6kiQK6fCA5FU0Iq7xfEaXwmsr6kHvV+K6EuxIftX1VQZtcCxJB2Q0rBt+VTqvw+6LETzfwZOoONfb90E2pVD0ywtRP7qg8/jP2/KhJWG2PumPs5fKFNRg0gGXu3rZB9FeguxIAl+2lwywL7LIuVfoxoq/oYnxdASnvLlfo5+OAzeT5jtD28dUZrbqZsWLANT+0BQPIYc8sT1dYj/fffg4XfxATwYJjxIHEbxKP2Vjs20iLgj4VnkORD/9da6afgWlYU1U9DNw/h8RtxE352xlcJxc/SdYTYTbY0luxpnZknNIQlzmRodZ6P+FODdiLIuXaa69cOpyzgVzoj3IbzjVhIVrSObxzNvD6p9ue50wX04QRI38YKB/aQkZ+K60+rH0w9MFtZoxToNxi865n02loba2K/UJ+wy+hl4EnxwelZ3FHVM9Zx1XMhQF1/v1S1NdCO5RDmWFG7r6NNYmJI1dIJqcJvQMB3z+6z8/cpaNBaH9RtwrGzt8mojJ3llPGrZivOGY7YLAyXXDQN98pMxHrHHI2KDE9MvEKxZCAyJNu+MvJLmB1NVsB978XmiMyV6rhNIy56X2N6nVy6+pLsP3iMOpAkhKgJ6mitWdhleBRbundOkXHmAXjk2iXFAPyqneIh34V1T1KKcptHqUQPk1zS2j/neaAht/cpxsuBvmT/NfteFhIjCXi4hxgMINbk3jBYjrmRJ3AH1LLtDJLMvQBAIXZWUEEFYfmJWAicGR0a4qaRcXr0eWBgzEcaOZhZ0QbGQ0afuqVJ4j0YmYfPYEZJYgRnpk96rCV2lt2aEkf05xTmOXSy1M7l9VJfH5rVhCTF04vsQsqBiw9lf+xUG45CRMQ6XKRC4d95+53+nNYO+xYLpYAsyUIWCwuceQEeGjQ3GzHonNwC90BVGid9FPSx7jzrCjhy6ZTl2y7GjS/OKxX7k3mM9kNum75lpOvevgcLAq17lEqtaWpfBxvfnEBlYWRNzJ9KokRXRlGERFh8qv2ihEQSVcvjmkgcSYZSeHXkGyc7anwCHqyxgXaEz2SXSMgaqo5rOEYvFq25oS1I2uR/9+zjtf13/ABigcyqs+jlt3zjTPbCDiWl5neuMyVljNJYlVwK6G4zESBpyiGRU3MX7xa+3Frl1WXdwpg84ma31JIjMIA+WHSAQmQU6ZUCKniIEe3+8OKs3snfUpVPHaBQ7jPSV1KsRwenz1F9jDsHUPEfjCsgYGVWSRbt2FMgIsVvnJ1GnPvlIV5d6mUS7CLqzoAmlqnbKYltDqqJDkiilDiy416onZl7J6QibcA+Fr8OUTjdvNY8+gKWzwSxHZ77avkGcnP/ctz61rLG59s2ajurWUMc5+Tz140Rd2IWYkMlvlNAxXd9z/AZZtHVebWG333hOEdvG2CfCsgzlWE50m0HZ79gM+dEDNILRDyXi5NSYMMjwCgMWkv1xXY4cWp3/JWJ18TwqKSyoqdqD0awU/xV9PHBwd9oyFJuRm7fp6vsBpqlccDkXsH56CJrJZGi8b0hFxTPkKQDlMC7wgf9pwW7Mobq8DIZzu+PsAuFPde/okhuO7VZH7qY7qIRRbYnuwMeREwnN1ckmfkUWi5zHItu/zlf2ezBbe39tjKAMBLCEBEH2SecKVVe2zL5sgO6U5IE41TrMnm3n8GANvaHh6X6HYbLCDF6p+AZ34//uCQ/55oIFAtKnum4BrzSVvDyV6U/iyb0LWqsyNFqHsEeacJgtf0nRl7/DvJhZ4pfs+Kaz7wfHl+HqfDgTqjDuaXS9PLTMy1H+qS1fNwR/jLV3LMLPXG+4OQKsImCKnjHVjuGTVlTZNx/4BqiL89RoBr1RFE65hCU1i0w84G8cxsPWWiSSc9sCIVFAFuDFR9ShTPvhzQmDEDliz8DYele0IKEH+U7uTaYxp15c15aiwlpESnx5KxoATekjxCJ37U+hX+6ar1SwSqkio+UOkYzEYnE1hFCWCK57ChufDWz0T52KArpg7cex+Yir7BNEHC0zRXoVTKbTQoGF7bFGcLBYg2IstggHZux3dPDeD3O61e4eOxCenm+C7I4gQYYtQ7o3D5M/JzsbUGMqhF+LHGzSchNHkM8OD6yL29vFBgilBPOa2jN5tO87eeDM7KeZ1XavNDDgz4d9NC6T328VIzkHKxFDFvGQ80Zmuy+SqpmuDuA/3WfwDb2rbN39K4R2I8noJCfbxO0yzbA89bQIfQnJ3W9y9hF/ikgWdw4/eC7QcgFQgv7MwRFEugXL5EHg+QbKn4dBnPfv4AQPTOiHqynQ6+7ZbCOqPhSJbDRnoXkiBXcLyVE1OPHvvSNoFY/16tIYc+8DRWsh/FNPJ4cnXFt7iU9toifTh/5k6vG0Qx20IcLUa4qSDG2/SgbFJKrmbvU/gIDvffatjtUL/6zoxFEIHkxMjfcFG+2uCurMWaHDS6sB8TiZqHY8/cORIf22FMwv7MPUKQx9s7ZYN97pussGm09S+0g8EJdT9yy9RVc9MewpnffgykAxr3Xtu+E+93UioEaotNo1BCAbqnrp9E4HiJDGgCSU5ljjYWrbeuRbKfULMOP0YeiABpd8q7tYD3NzIIcUslexyEHVvHf2sXMPKV3X7QcnkftIC+KrFwa2AqPeRqLwdI6EGyluCnfbsxQT1Y0Jh1HWljGEMzqXCjwjTPtOxi5qyWlxagp2j+KU3opt+P29c9hFpsdCobsS3UEHsqvYITg3fiAwmilGEBHkzKxcd3/sHhVw/TRljfQcg9oipv9lHrofCd35T2dNOa+U8gaYC6LL7WLhVzHoYU9kUN+nw2X9Udl+wGB6uX4FANk3IScMQY6AK0pKGn/S2ZH4r/lYZuhiW2w3Qe+H/Sswdk5mmpllPTpyO0YL6VZcypfljrOZd7qpZA9JNLjxMcPtVMTSslSB9KgBPFbwo1VFX232vk6RwE/FNbhKbXVfj5pVvp71WI0tXNLBymQDWRgspTHHisxiBruZZXJEktiUvUQ+K0+YHQspdFRuYCRKdIXoUjixQmGPnzvF+lm/1ZqtH0IQeKWvHskb1wWjwxXkFa9+mTTNrGjARRjlM9zSI/DL8uk8SwHHHtcUeovUJxEgYpVlzh9oDHhN0Kx/fNT63MrsDrACYT1GFUQZMaNls/aVO/bd2JJvr+0bM93Mf7Qlko2FFbN+qRW7HxafAlzxgwTGKyYEK5q8Zeo/wof3c0+fDuhH9SVpC7liZU4XutD1hFaxzFvTgABrrfn8b+VgcjGuW2IaGyB9X+LKh0ZfE4CzG+7EPkMHwpJut03ORi78jjva3pd3OMdPwkC765/Q21tQfkB9igsfYJVjVv7cmNZaWrMjzE6aYdCfe2H1Uj3FMsK8VaOXvHqmeCY4Wy7FbVQgsZxLf6D4DkPYAL+QNwQ8g+l1VEn7rEKm8MDscLAbRGHPgup38shg1VRVSX5uCC+e7e0DusdY8/mDUcqDMNSrhwbsfDeCTCodJqqDkkkukthf0qHQgHspwtXC770fJ0EuIG/u8pZx3CeDp+Z7pSAjYNn8vvFT18h3Au6JrY6TFKn3NWyasznwiwmoPlxiHSvckTAnz483V3Rmlrkd160qJ2h2JWmXkeq+DNCY5g7UTlivzKBXOxdu6VO3n7mWVFY09tO3fThx42XPDVIJq2HztTGJzN8L7aYDw1wxp63mraNnIunGcRWVQNldoAwo3JAriJv0aLnz3f+nj9Go+7SNJdsZx25+UB+EEUNKiXsuTVJPT8RIfwAcFh0cOZQmJPqinwOeIQsiECwzfoHHspOZeQboJKP4c1AUGltPsPr7LjjdYiFC56xgW1qVhFcSfksVTxaBtpKIpffg1O/OrUMsIv2kzaeBKNPcp3qTOnRGF8dNDl3b/bjBHsS4D8HfbT5cC6GNFDp3EU7DNdj433c+ya7LmxfhCHvZ6uX9Uh6phFBfykw4jJrBamuz8MkDiHqrSmJssLYV6j9z05MpxGfBEYSmGyddoDUeNmqeSBvzsFGU2ybF92EiAJcbZaWJGy0ahin4QfhGE92bxwNG7J5ytZijfcJPjNTzMzBMUmFuXysmuGZKZGS8vUDoSynRIFyVPZUPxSaYKO4MyHHG67xv5ak7b0twE6QwdNyimUTk4KsIfM1Fe1I6uNo+US8p04+pB2qWrQCEqGB49sDsyHVpCJhAVlGAGIvpHJB0RslGInFsJ1H/MAS70Un3J54X60erKTgP0KGY6OhCVf1Mf4Gdc1noSHv+akPW/C+6kHc+IpgX6h2hov4A7k3b6HtQl6sXNe1f+N8DMWoZ6wD86mdxWSo5raSOXNXXN7YTyHbR46OyF8aZoqbWiGmMzyKzz00g2aiaMKMUPS1HHTAFl8L3K94aqOZ3da84PJBNEikB37dOaMYSeYu2P6EonhHOHYyXFQ/Z2q107EibHvDcFX+3S7/u4aXPOtDtSl/vIOlOIK0m2fit7KihHZ+8cIY/x5feMOfVTV/3K1xzSY9on8V/hMMsOeq/r6q619HNxoL1aDOKfWycNUG82/dOx6Szy1EZ9dMTbs/z+GBdnTf1gKyNqoWht6ysvXC4LTowfCdcvF5C97FxNzhCictu1pS82tWCoJ1fZ4WxxyuQzHxHub32WTWPBsXlRh99Q8qns8N8kM+Drpl6RCYg6D0o0jZza7kBOCJe0N9giquoGh43Jmz1O+jVvrK5JNwt/+pkHYpjqYpr+eXiQ/Nl7Tc4/K7UqrqA3Zm4kshVMtaDCT9veRUgAqoArqAnAWo/KfR+OOaNw3cGCMsKFQZS7XTDZy2fq02O/cMadRDqz1X8DAMA2V8QPN7jHwD+WeayqPQGN8Mbyyj3rHTECanFMDHwaH555cpBFzvicv8yYKHsbR0Q2NqPHLULLhDIYlA16ucCwVBbJlmNS65JQk0A+BukR526k3jhYkH0zYj+jpcATldsrO0o4s6D6s9YeFk4XU0Uw56G6zAb3nHnaB3Gd5rvGWRNzo9dMmSTYPEmloXz7poVn/ugcziSTDRR5dBAAcX/Rk+x0CyqBBZh9X0+mfyt1txPm+HwRRcQGljx28d3E1X6Sw79lNv0bWtxdTy5yRrztTqBlhFRrJWNAO5yGPOcJFhmYyV3GCmH/xG0K1HXTs1uAt+1WMqvLMFVM6BaojPO2E7eQvcFXm65dqXirUzK2c5FeLv2GO19kGuPySH+d3fTnLruI6Lc3vx6/TzkF6hVNGYCHghzNYZjsBeesrI68SdPniTsGmfWF49lD1i3sCX40bM7frYeMxSJlpppzZgbSeIaQQbAaH2STKcGk97AsDbraM5eSlMCcj8RFzZrBxc8lzNHBbV8C2yN4b5inTbeGY+0Ls1JqzGp78TFG/g2f4/8qCnOKZTCxThGwLSkT5KeNnhzPh6lU3SVtO61b9oYsu+H6ssvL2mDUIJS8h0ePj08y90tZjRl8g6gLyGdXrDm9SyxlRXVxs/eLkS7qnsEPqbDkZ3+8Lq5VVlm12l/fNiZnsDv0DFTVv1LGoREvoBOQa37/Fv/HkqYYD1opNUDcECNc/EsUOYIMso4Rirve3NYXg6r0kzccx5Ga6s373UeEsgKXelhXDcIG0OVgmW8OwZhAt6+UNArtwdoLx78mhsjoPMOqMpa5TLCSP02UX8+5N/JqebC/QiGBb/F22hpGEbr+XlmHyvWkp7kY0RBFGpTv4JzWXuhj9x5kq3aEwD5H0lBWxw8qlI/rAEe0NgoQLrbVSkzD95QIPKE5NmWVHM2RjL42Dz99nfkd+0XjX9wLgVQArh+rKzf3wnw58ifc78wcZhhvJIOi+9F0T8oVqdN/fDJqt/4jDuVtQF0cnZzE+I8BvzqDP7tViuups5E8QrF7iTMc3HJNlBg6d44TJHr1DzD4jA39EWKRBEa7xlqPxgv8IEBjtBpqgjvP+umPfIKTp/HIdxY+4aEc4sVqAqQXk3RlSEpSB8PyimSZybiG7wjWF+Fm1z1xuN7a9ImKZJTrKVQGM1i9kfHM8YHL/URBAjsJcnldqFWyB9oIL1Y+mvYSsCT8692N35hwvPIO+nLuvXYXwTiDTEMh6+PCbBQqfu4zU+EDi03czE7BFveMxnGCyyqwWwaU4Zua9r0GdxWwa/2KjDJbTLE7RALIfpL7qgiSvXfzShtVAJkRJMVskSZB1XVNMF1Q01bCs5IpjZuis/oXa1rRI2r2uYNMKgp8KqMrdejlnEqT1cZvmc9Q1cHCmMSfVHcFjqMN38s9NRvgSMA43E4SkBsw84RZxXzg6QExtR52jYb1LFIW7TUD56mMJBa6ZFLcXoonZku3GBgIIYLGRrCXZP2m/qNZoAVcepQI4/1BXy1yrGUV6/80mV9/TXrQq3dAwk4lsfXi5gcaf0fsUWTHd439BW3grRi0a7vJ0I1ghhA0rSrHk89gUdFPkiyPPs1i75AcwHPwCXEFsdIoK47sQc+4XTUXtghcOclWS6bXlMHrJwIfi7glyXStn/5yRZhmOOOsJ5Bg0ZlvF/S2RABOO4WbX7aaWtukiYViHebXtFkG6jW+9cHnpcZLziY6KTGI51CIdC5ZdTwkDbRMHoOBaD4XzUokFUct9NMaihDTqVTKdXRmFqab/eccwa5EqRQxnvoaDNHUoAouFqOxifmPy6Pg6YkUu5sB4FxnD/FF+qWOgskAUqVNqUzzQRLv7WOI/Ry+9GBnr7Uy7ElbuKJyudnkyQpbYDdeOmCKjZODnVlxMmSQO2HvGepwtT99Uho4ArcLPC+LDafeI4lcuCk+LxfcC7FOjjErGsUfNPrTKvVosTAwNJjmdqSUBky5mTCTWO2XKmcA3AVjEYAYNUK9VATqzV+JCpMquFc/aNaBt1tln/oolrwv3gDY9e/SF79++6OtFtebsJP4S8bM4u3s3eDfC+N0pR5adH+fLPUI0kkDuuRAP35YbFbotW74rXXKCh4rJnQOJSJHrPKJi08sJroTs5DZ0UjnGUni7choqXI5COvaTJsAtABOA72LNJcSotDG26d1jaeIHqCP6geh9ZEIE9Gillitz4rPIhc1g/qQawd3IsDLM4Alxv2jGfO3BG0tgdfe+DKJlU5Oms/OL2GkycuOAKf4GNlAB97ubNS5oeLIXcwnmt5WIMltR09Gh0Dpm3b8nC3QuM8Qw0W4B2d+/Zw15VU3IYm1Zm1TCPNv6xWRZMBhedrDu1KPsFrsoA4PEShW7fGsGY2ILChXZ8BzchORxBczfSPfSxvKZgCZGkRAGLn3KNHJfopLdN/dry+dZ5wUlLJpaQZGviGHsgfy0eDkqeXjPhyY6a0a7JQ5kR+Rl8erUagBDaw/+VjoisfONdg1lSe8S7z90jxSoSHTjyKs+QaAVAqWQCazaYXxM0QA4JM711FPY+huDbBgkTRnXQK1jq3aV33Gc1tu8r62rlUz4ATTk2uEu3Ce+K2ikE/ugVhVSGiukuybBVAnV0C0EcSPvaZdx/wFzD2nmenaA9jRXerV/Fab85JsKPhlOGXbdgkff51LDFO5vpLGboxBpYK1mzaCCLwZN6PGGG3W5fS9BcNR7hEOJdz6JHubFk2yAMQ34LJNDn4GVmcvlNYfvl2JrzxtHqaduoURFwAz7WK6ltEgthnMEaFvQmhLbI8s/1BaAIl9Ztpc+nawp4315BZoca1cELQKH2UHd2tfgxEZe0H6vkHogYM3v0Dj/dKmvQ8EuxwR37AkFciWdX9eiI5yeTxRl3dOTnE2EgKc7UnEKseFMy1tYd2XfanQottQS3fofbJlzikn1BJmP8E/kjzCoJe9c7l3KUxA6bUGA6lX6PwqR81KcI6OqIbLKBFUiYRI0fGtXSow1s69j0yntYMLMNmyExsewtifMnjaLO9V+aqhRArPlbOiNUqR7iDSdma5N5WHokw29KETHSRscrt0I98oVEa61t9z4ZScFIsjsMqhFllU6D21YogVXpgNWe8bQqvW7LIH2XpikmnG5jeauuNc2w5Gr2kii34Y0HrCBSO3dE13qE4VKhYv1fu4OknDn8QA/UIX1BDtOluN75YgPAd5cUXWUjIjdrSNPjHT8v3WU6TcyTEzFEOYOaBqKIcDL3Ync7Wf8AOe9OWi/GL++0EkR/zBtaDMZgBdEN3Jx/4w8DuzBJtpFJkgO+e9H82W96Ey4TIxc4nA7arqZgxnwkHFXGn98bJc8VGlXBJUbt3zXtIAlb6Q/eRoCTlTyg11HZKfbnzwIFqzUJY64yLjtEAFhgrfp+eP2Cw3A44DTx/bFZ3AEY41YPHhu8yxg/ddBZaApGMc9wXdr9l5FojYQyqJ2KYQHlDr9FqIl/cjLPMMzG2ARTN7opUOCAvkxG7NGyruqSl5VCAnMC3IggG5qWJSNYKna3ma7FwwdTOd0iSQNiYPJaGke8QtbbIQjZzaw0B093THHmFy1TOa5SsZThkDyyhuLR0gmNdYDtv+OpOV9BdOdKJb5wW5/JRHXUdlGc77lSfTkCG0qfleIy3lC+ZqB9XZkXEWkypDwzYSUtSNwi06BY5ANipmAxW4b7dwM5SqNye+sBwXiHHr+yuRNNL2JkbGywRxxmMAPT1GudEc4+jNRV/MpFkk4udCYiNHCYQVTcYtNv2oR9iRu2bc7ZKaFYXEqasWUHbMtHk5n+KB5Mhx0zU7siyYNcpqYqZjlXf0fL0IuBC8KnO6i9MuecSjF7QGDi7Fm6umOl07b0E4NhVBML+N1+HZ1bF5HJfro5DCtnZgpLwWnfd0XqoW87WVJr5ySKwf2NmWDTP4wmeChANmRx0E0F9onJu5ClH+I0c6aTt1W0ztVGzqKbcAypCLJc9EFJ+Lnj1ToBb8ijYkDZ8p7shs70LkRLBPB9erywPscN6eIisdeU6MuwmA/j3v+luAMaBV2gK9iHBn6uyu1I4yBee4WXP2V88DPXo6RTStw3yEcgaVOG+qQWClF+bmTOhffmxdEbacIuBTUm/rQT/0rroT8vQCvGNgJH7XldL4Vq6DNsCwJfsldsJ7QTUKkW182z1noW2klKqW12s3+75M3oirIABb7ADIQf1GGsDbHjggBVGyQnxr+D6/NYQUvfG930uYnW866wWiGPXcMmMZlteQ0uVDHhCuLFrKlC4mHgiupYpZKAEFwdGztBW56GnR8f5jq65gY7PSOwxa7kxrFRqc0gjmODA3LGHi9Ow+/xkBSVucytnMsqKhA3NP5RAC31oCc/39YhSOeUcTIa43NTFqunzq8VEdDe2XmwsQuEcM2Ncmp5SHf7/v0lDJtD0H15Ii3CPm1cGdWUB/vVo+GUvAxJ+KdDFmIf4PL7ltT+INHNcP3ulq2n4zYZOdOZlSTHveLqsyRlySN6hTzhsMLJsaudvUOFA/OFjLwo8M9KtrYy3Jz5UA4Pok5SqBsw4rkgzBSGWaIFej94pNh1snWrZJaxK/x6+4JNXoqR1dzsNhhAbhK67poJeo+ZU8C8ydCCXBV1+6FMTO46gpG9melAt4WnJC9n8CdulQquaot4CsWIp2btFCqlgTOV9S7ELWQJjifgBF7bfrMV7oM7zIJ6fQfozxAdqNx07asgpoW+zWUUwbP1nHIfXO4kKvbIvrkVURZLI0qBcco7FtCIHbGPuuFZGZUwTEPNczTgwbEzMDnzUZZQjLt7n3ucdO85j4CXnQyLBIOwqfsYrDBpTh50HH4yO83ATk5D5lI8uymaeEKQyZPfdAxjdam114PkUF2Qm7WYHAIN5wuzhOOcLRFt4GmXl+RMVG4JV+s7TAyxFxbgzgjA3TIRK1CruF1pQClCa7jvEvJ46HZ1GNFn0bzVe5zFtbi7h54FCvMl144Yek1z6edwE0Gh1ai2JoHNj3fqfqwNfELiWoSHOvnGVnQKsbf13IfABGBYId9bh5s27EDr3ds+xq4ZlDErDGgTQ4bp2JCkhfpw5YCNLc2W0t5uYmFCkR6ZVivIeRZVcTsU4zu6ICPaiqutp6Zej4BPDxH3VLiXCOKaTeeeRQ+goQZnHY33267h+UGfagC0BzbTVeuNmi0PtOE7pRgNnmET7S6eDQfq0EUEMmhxx/RxdhuW2QGmDvIGNuM4ZmCg7w2Xd6HlUkz6Cuh9EK0L+qpQm9pDxPZu4424ELN4r06XlxxKiOyMXdLR0EOwnMuqTq4lsyKGk1TbBY5ID+I2BOuCLLMLEN0vBfZloYmL63TZdYOUigaSqHQImcvcDm/JclAt976gCvyL4eDWbdQTmJRDdz/fvlrPp9RysHQUHnQCxPrLmJ8E53HaKl4yzvz2q0hj7jhYwdA6T3kbw7E/+wnf7safdRLwCokM4G/y8KZ/iTFpwu44g2Ug/+fxra5MD/fKcACvyhrGC4G4vpx4rdiaPHOFzudXANi0jTkOmUpBNYjemu9mTiyBGAVIEiAJuG+JJ9R1QpL1Ju20bp3vCdTQhC3ps5XMn1CzyXRFY46mKMiqSXIyDudw1MaGk7oURx0Bp7haytqd0q6xnqqeXE24w46LS66V8YzgRFpkUQ6lIRP0fK8/5irk8GVA7b7kee0o6LYGAO+ofSaAdBhAEWNDNdI0/tJl6NcIf4WOhBS8OoLA1MK0TCmoqPabq+9sgLHwgFPlzHzrVNdiEUetM2Ouw+CGbO0WcpJ7kf/3hBIZwlgqBP/otvvA7epxwTIroYKA795i8TevSnTJNM4lZfcxokn4QQa15h4B5dmMSdBZ3IXo88t5SyWsqtzWO+u0GcaqpexLC1mvq1UfDVNXy8+9XuMYhCyPbL8BYx+lzSfsV2al52IF2Xl05/mGuuRbFrw4t2QH5TEPAWNgsofaqPhwvLTsGrThVbLJuZopEtCDRKd08MQOOZv5nGcp6EkUSgeWanKnNFaH7OB6D2BKOZy1cqg1AsNKVi1YZeOzf6Lnq0BEZNRf3ugC4ZI0wh77UgcPBjpSPeHCtzmch0vVESyCfKtUCWWpqQ4ljU9SM29Q4i7sqd3zcVW1g+mTNmQ+tnD7QRqO28SNNwgvfsOAW6sdMDqdLxmXka9VL2Zpgsx8SZQFkpjSFp9bl76Sunf11Oq7sjNco2IoV93TVVJMfFBHmGfv3xKTT/xg1MkIN+lThrBoJUvbUYc5IDOHQTTC1w+mT780k7wGaZSMmdvrWFscyL7OqphDal3R/UU9JUTPJSd7NmD6L7b5pQEF4OboIc+BEQ2LsKc758YHrn5uQGWP42Rq81wOROhagYCbE6cQD+HkfLr4yMT1Gc3x5T+qGrFZS0T9uhkAf8uiCFaQQ1C/NdbPuOXJKdU49uYSJtIneTrJB6BUrcq8PNAqhDa831eQixURu68fkRi5atRCiCXPvoMO4T/0NwvEecdZxrSpckyihBNCFd1wd1AA3ZaMv84MPO/bJtGXSD9MZDsmbLPlDn1l8HPBHNn84xCB+BB64bGJreZb4H91XzOja6f+Gop6aeeSETQK1yZm0q6nu5KlAoDOuIB6O4FnSg95zmnG72c9W0rvUqhHSt68uAStyMBrriUrE+RLdhStlYoMezhN0K+UTC/g4HxvswAYg3j/4YtlscTFxZijFJPgyB5mmPe/g8Cad/KOYUGIidyZjs00OmDo/aSFXABXizvy4YuXtKZ0S8ckndQUJXHSiyh88IXkwS7ERiq4U8MpYtSMzDy6GW2yfZ5aUDgY2ffpuEVOVmAvrJiGK0gq6ikuheRyfEjIC2V+er8gG2xkE1nWQ2uuRwQV2d6R2GLZPj1mxmI1CdvJTomZizULhZQZp8p5qprPpARiXUyY0El3etRk73Q62FzYVgkAYGeCNc/Y+EMs1onxkVhyyvtDszGrCFECqlz+849dYMOhqKTW0mrtyzhtssOkj64tOFeSxsUJxujh+u/ww0FVtvga2M3itJSZ9Ozm1tDEaHLYsDCWh6VZ6gU3TbmufEy4zjvze7WjDK0nj883Ipm0FR+P0KoEs7roERCCJVPsIAdsoasjl2WH2nRGmAQT5Iu3gtkepL9Qf2w29LLWnQ9ScbXFskFNox02txj1hWOJ4EKPV95fGtdwtGcP3V79HGekGfJEjK3DBDeNEDt9z+W2Q+KGS935MQUs4xLp+dbCwg7z8o5LiT+r3KIkKp8JNy8uQKd4RDcu8QXBtxshH1B4lVg3Y/voqHipU9KEf4t8GHRWYYmMOefndoGQLhQvmYTiJQpBbkIgoafcJ/rdZIIg+VgzZAUOmTZDoH0xnimXnihlGkq0RwwRRugBh7fv6tj+OKxatiK4oiAdvwoLwCytAMWBUkVe5o6RHJT/cKHznAN7NMadk060ydMJtf0/LbHz06xrJp+o+i6BLKuhIV7zLRWArIkPnmuYiGIMYOlLY3FNX6yY70jBLs1DgKBU/T7uVTipgxWot6mQ1n0vUgvYUSZlbR1cWBnVBR5bCtK3Mv96QYFpX9AkNRCNYBJQl5Zxfb5N1KkA5IQ6Vvke0Q+mcv+vcXAbtTDz7MAGYSVTQ+aFKBYn4L9ES7ytx0EIcZCaGWGQ77UQEI3FMgic7HXHJqq9W3q8oqbBnSk3AhBWsyM4mn7ICR1dXP5AxbLnGNrtzvTNx+bxJCoOHsJSN1tUF72d0kN6bG8k53co7STy0nlkZASBHCfcwhfdVSN+hIFpJFafQQVhaPA02NDA17d70s+KQmO8RBN5mqi3AYxIwh+hMnNf2yTPQK/wYsFvAb0bV5J4tbxHz0YhlD+YziEo+ipX/YoKDCkh9KtuZBXxRYYFbE9wDKwFQh8NIIl60/9KRNsgyCKHmN01w9D6R5HbQaD+n+EU5oYuAqWkHy6CR1PagF7fKZHZfMxCp3iybTp2frYzNca58reFSnXu4MM6hXMlISqQ3ApXrc9ZuGGEp+JcTt54e1ap0xMqT0afQ39MEL3ENmo0cYFnIfcO/U5j3CTuntO3mEB4uw95r7zQRwgqessTyooIi9OShrEi1dDpHxKUX5FSEIjJqJESccHPokHQM0DhY2xQ1pg3EzMexEmflOBbk8Kh2KeaVt7wnW+6xL+cFTrO0Jsou0aNTrRAIXhXTdyDYrvgsk0NV4BY7btiG8ywELjh0V5bbE2d6zBQ6gUnoQwWdUQT/A+9q6LSQzSCgmwfK3XUZTLNeoL2MoKWOrZPdeX7iUXct4cGBs2Td/v1VT5gycGBtBnGExRUGg42vAb0WBKFt54cpuhzHXzAyuP6kDAGP/hKfbBzRC32CLkD3kPSmrwKQI2Sa2bXfQefXCrbTefJuqh0acUMnKQDKSyNWOC2zupF1GNOYq2VNNG8DPJGs4Tk13IUjob57fK4/giOC6pjdpD5C+soARdiEYHq63Qqr+2eOPi17EyldhX0YKEvo8cGyTIxhBuBHM1JrylM83hUES+al0JP/I8W5PUacmrb3nDqGUqgMM10u2MLf3CTrxm3YVUKj7rHKb/hVSKbjAR5uB+9V+sDiE+1gy408emJdPGoR1xHqA46fhOo8bs4qT6JGcGmDa5UwWmxao8gQwfXfDlybefuyQd8jVjaJB2L6R/wfxDeZWyvaAexbtPMXqHgvSm6K7Xkya2+ffdWeDpJ1CyZgbPCe0Oiw5NLF+SHzQCmryPcY/DR/h5gLIFhWEWBaDzGfQVjWI9Z4VVUp3oPmZ/7SWbWBNVz8DCYRrGVBH1LEgA319YzfxmKPLsTouiJDUuwHDbJyisQUuRtwtCwvM+Pyc2m4Yx8zMETvLwwSVh5qMhrnwcbpKmfV/+H5UWVDHV8BzZkhWcBr/28j4kDg0HGscJStv+M4SOYTddck5GCRlvc+Dshatl/p8zO7rCEuANjcYh4TvZNOr98p7fbTbBq4Cer+oqLcuIg7a322PHsZXB7FbQpTyoj3uMnk2ZDWXPe/L3CfyQIZba0E9Ehe72mYKFtDt0fL9giigcpDga61YMnPy2oBIraO3IA3YQFVppJ/y/dNwEsee3LPbK/aOXCoTzADG03qq/RzXUUW0l88RH7uEs+Nbou9iv1Xt0eD9onowo4BwDudsi/HVpQLtNw/5HNzWprxUIW/9dMWThT9O/LUyBaUHqj4Z6DJBP9eT/6TOWNdFS+LZ0YbWPuFn4WKgTxS94lQTVsDNNDYUSMbGvu9BvjNnQOPR5MOyBf+n8nd9Q0fGP5aj6H+uYGanMDwGXc3Wa3aB89Hdc0dhe0MY3ORKabd6b78JHPB9VAbPSTIT3jZnRhNEBnWw49HHfU/LDu+mANG1nmhqXAgDcxOSYZHLcekMX9c4s/7SpxtFstRgc1uCMxK0DszhlCfUbqUZ+D/FWmCE/gIKR9IiaQptQ6yYVyEpAP+j21ekl7Jvz7EzO4RirwBPU9LBXEsVSUTDCwpj5B9aW1r1Aehm6DsJ2wS87QZfC8ZMRSBX7AFOGsCgpsT63+Hd9W3QURbytPXS1m54Pu+8/+E5U+/P1IYCj4jk/Hlf0FKuZ1WI0Oimqmg+yAA85GAIij+65KDLRooIvGfAb7uS9mWYzWhV+8ULDz0a5dPcxgCQlKLFcUjoD4bgDb9HWeQdc+emDhlIeZf6pttTfe85K0nPJynVSEeWMwbZjRM8WaIAYxBUT0pd63XaMM685O1j2RG1CH0qBLgvF6GcUPEXGDdxCHkmDAngPj2tM0lzes0WdgG+Jg1mWLY2Jo00C8ceW415ECPCuYhlOBo4lVub6ZEMVBnvyQWp5qeUmu/H1+K7Vt6dsKJutcDkhr4XUD/T+Zu+GUqvVn0i64C5XAusGdZ2wVi6hqeok4HptN2mb3AjQs8f9DmRLsXcMn3RFKcTgWmA8/fo70btknyaBkFoK9QAU94d+dn18Hj/vEyiqlkW+CVh11EfCDVNadgj64fzEpPk4fYcAoZWSkZuuk6vLYW9kkfbFm6qxOT6egU+AhR0XHZD+SVP9pUtt6bFmH4SQxV+DDs5jI8iEuU6oz8hYZejq0DznJXq2U/fRQ+JdKONd0Bpn7UHPNRCgn0GDIBwcdfHCHcY3RU1kqKO7lnvSg1J6O3uf8Nm4TpsW5jn/WqdMfPPl7NPQJGl/e8IyhGLKh3iWJVECnQ/Y5cIXzAT5vJsG9ys2l0+gdciCNqoFs40yC5hU7TzzGkaC1ykQqZgwjpAdTa0XCHTtG8PszuQgNgwLC/+B8MAb60DPgCYHP/BHQScDxPkX/G05ypAiwOW2TNU/zOJNrJls9gEUkJlC6QsXAIRNz37ApogJjhoCm9RpXpeMu/OLsynjSagOQe5o/MMzeE8jCyLpnbSl2aY3Ah3wJzCUEZcmAHrou+gRVkIB4PYReBJpwnR9ZEijsMJt+iUnf4xGN2TrwPA91J1qBRA5uq5vmytmOYPGxpUNvoGtlXu7zxqDYOVfJdnb13pnvHzNBrCsumB61UFseiAdCjk08+AqRM1IW3kUZLaTXDDGDX4lvXUEfZ/5OLUrio1QkIPOvYJazTCJwqJ0ZepeWPbiSDW9bwtF2J9YhZ6Ow8KeeNuiaIUUdthQ34GjC0Jimrt8rQd3TXTlLzwgN6AWRDXdQq8LnI1fqcU7Y8HEGk1NI6YYJ/pVnpulPp+cedfyXXi5+o9xYrKLOK8VXpwfc6PQooOToKEhOMrtzjmEA5lzvZ19qeOaaSqW1uDIIus7cFjf2cibmXWMSWH+6lJOQTl9Qzm01BwT3LIKRGGUZ4JqMlN8Knzb1gcQqXq8p6e44cfhEF64e0hl4bimlQsMWT/61uskJfevTpjlogkkc7wPlF+A+nmlI2o9crYJGl7M3zrsldjvAoobzmRBV3BDByOvDQKOdWb1uxG6sO0cwmgrHdlhAMeUGshopfuW3ZIgtLxs4qkiKrndY6qOLqKthiwWtBRyNLzWxnA/F5ymZSpDWEnDhhy3KBXtwUqo9DczTtPMmwYy3z8zBJ5XyhPY9YiBpqohnGndHACic7gK2lPPRoazwZhe8sKFUPSEIqpNWxmC6biBiMBC9lYb7PqkuoFuUNRS+aEYKudpZzATsfokeW+8wU8iDWp537q7BRCzWH3y9FtABlqveF8mrwWLzf0iNxG8fJJG869ZS9r/9RyHHgOJzgs6SPsXwRC2WcFACPLZS+omCJwtWQiraUInw+enTCM0A8xeVEzX6eH12xmKTpR9/c+XWAKOv6xqMdlrWz7bEgz4WKLk/0o2IExceTkXP4jW1r7xEGkAUWsYgxrGwvqFba8N8mWgymS9oeyZuueH7+p+R43H7o2yzMsdr6O6cNPxvs4irPeI3heCM3+ZXzWLAMEX6c4s6uQdKcNBwn0wvgPeNdujn89W3YNpw65nuUxo16oWH2OHqHHAr4Z7vy8BCFyroyTC9mpIszBDSjQTkc58oeVWwdyBFYrevfdTAs8tcr2BNcR0Qepw+8N71rYV1RBCcUn9T8Jho29iSSMk2+rQmEK74m+LBzLTpv82Ma4rfS9QUzvj8Z93RwUGLQHX/Jc/kyTLwLvAxPw95zcyybpRh8xh1fF08eLyHeXo0S7x6I40jVTkUailRCEy/tnfOlMGLxb3XdrPnDOyayQy2adsE3GS8IGVgqF8PDNTRDvZ9wAWHsNTITA+OyVFbyXwjnxwLmiHVLVdyC3Ts25I05tEcJLUrmM2M2GPCHwsUTss3u2hBumAl3Gw8mpdG0j9y/X0h68BFfoABXUZP7rGYlM2jAeSuSnl2IFnm/xjbNliStFHb/hprb0G/E1j2bVF2oRbrbnQXvFAQCgC0QIkE+1Qmg9UOazdVJKWfCGEUVAZyqMBZOovzxQ00lrt5JQSJ+N7E89qrMRI2TCA6Ls3C7N61i/YaBYV0pOElf4cSOcXcHdZcmrZMPjKPxhUtNBRkHK079BEDmOdtnrkj0z1TSEE5RmArrYVVCtiZupaJ27TA9aixHK0hoZdZ8oSUD5XeAG2kuwBfJQfND/Nic57glwmGenrk5vfABc+pVN+ht1+VU7kGsKxwhFXPli9XbLYC+hTjH0oiHoEt0a8n3yJD8/+FW6QBakFC7p6dWrYC2E9PVy+Pq3hYU9GyoOKVPf3P0QmIHDdW9ji4EGofBLd+5Tv8/hh5mZJ0Kfu8RIBnMipQCQ6aZEAnsfOEweglqDpjuHlXFGH377Wbs7fEvpr/3ZBTaiOh6DS6JuGg0Imj6ll+sWcbvjPGsreaHD6CqW+3YylLxCSkZmmsSV6ZU8EPRqbRxW9GFZX6y1Ux+khLNVDh7h6OXMoiSI3yl7wPg2fXN0iseKVL7LlpHbOg4q4X6E6hoe7orbHq3/nrTAcb4CMbTYd1cshiChzhGnojIscF/Twn8+XoLAJPSweBybLD0RE4Yjs5aU1rBRfIJ5XdzgmDX9h2DQDmZB+TWxtnuEKd+ZB0gTB0gitvACja7ruYcdJFvWpgQle9Y82PNRW4jcTEc038a4YeBbR/Fnk7Gz2U+opkWnsvT6GUtn2iXmlVnMnsR40OTuBdero6q4DEBwAMh54DVAaz5ZqNfVUbEu23RbkchvQzHFkA6RK2kvLvWwJ7sZf2/k+FXE9Ad4KaGwWpjHuKOJFVTOQpSVz7Sx7VhNNff6ohkszMolqoy/gW/Y+Yd7UX0GMXX2lvrdURlDbm2ByFNg2HHk5Ow7Jz9QreZCr0WrWko/PP1LD9Jgx5cXP6aynFFdQKrC0wU4Dwtz06jckyQHpn2vupqUEl4xgvtrdPQFBBSIGquKPVafPWEsHieZ7G+YJQhovvgRQt0SMj/vr1vls06P5AVYXoxWnfrvUGi3PltKlkueeTKAE4hpC+AFqMDlDGzVqwGkkgUSFKEYT4u4kXC/ByCkjtKIm7WmU5MYBdkKu50/+CF/mkOvUoq6r4PH5QuZ7U3aJHg3q5llgSSk0hpQ93Wyx5jiRTIW1T38JaLte6dxj6cSWNAhL7Rul8rUDfyqhxfAgZyDGns9fqg6mh+eLIpJwKfcp4t/I8MZ9YBZ4nkiCC02dyC2xTpvIeeq6FxoS5vfSfAlprW55bkJexbZ/VA7PrXGOh/kHjU8Ft+w7uHY/9Gv1a2miV8NJMUvsM6XTS/jXiYcTQ0CkRhH2fhi+Oktyc/fDdhcw/K38Ggj05dnjH4zJ6HovBQ0uFflIzLunOjBTpmDe2St3W8+rb9lIMEvDJ+X076U927C5ZdJvTKp3zy81gXCf5uZGx6N4nQQoZOyOWSRtY5vN/F/0aZtVoYga/JodOXZZOn47GXkrxtiki3DXH8VhxX3o7Y+WJJ3a1Ocb5ClTz8CcTFiidvCwgeiM0G91vu+YA/hWJ9MEqMADwCxTSgDTfDl6V3/VHbmnXH5OKrO8ZpVbLj/Stwkp+HEQHKPAMnvhSlZmc9eHSqAG06hXPD+kSPjFqXaJXfgNXw2rjpM6t+ZoEMuHq+afGHak3BLx8j6krhFLwrKDK1e7yRFswAcfCr4aNLgMxwR4nLsUXasMOF5QgW/QDWNN9aAZuKotifjxbrAKEs6LnL46Joz9r4Ub2se4eor4rWG73COcDZ7Ud5JU163OnLx2EP7sf0x++vZbYWGqSBEOKWzW/ImfJVZUGJrjrcZGtvim5B33WBxJqsu1YEWK/1MJrqZ5GJmy7vJb8ZDlu6x4kAvAQSP5B5gyBbg/6e4MoHENze06OeNreq6qm2n6izEfwNa2/1fOLrhkLthjPzDMCtHhNzhH1GELA4FajTK3Gk+mM1VXUxg5PTW4wdtz4HAzM11F+Pf7VjNgdZySE+lZbGYKBqhBs+8BDms2R993S/wfiOT/OT45Dot5ez6Dbh98VUuyocoTqtEtMukTQkXJklX4saS5pyHczEOoPzGvCgiYfLD12gM9Y5/cMFFBd2dDOTrXxUy5IXjZJQmQsNSkpWRUM+N5zR4kccJFwOelYUWP427yE6HlrwfhZ9k+QbaxUdCMLJeZFCP+qePZaGgd3oQzs+eTGdxNsZiJqZi6OnY9NIX2iaj2cdKCcINS7G3L3g6xZE8VSwt2XsdxngU/3iLSwH38mejr9IJxtM7dpYtNiOStOJLf31ImOggwFC0SaTaIoK5kljl2NjShXdziyp9W/XmvYdg0zJ2PNzXJIQvSGfN6skH4k8xjO34eRk+BvO0jJF5VjYKdvE/sGxY+WHjJBmsqrIjg/JwRpyb7VfvBKahu/+9YSuObKL5QOQmHeAzJwMDwmE1BcbAHQi0CVsxg16iwyO1wfU4qMCkl9DxCgqhfRM6JazEWTAOmft1bWOcAxK7lVIqV2m14qFBYGorBDVhfiZ4wKTZcUDOB8JBbBtNIp3pg3UnKyJdMaRDnCkrkVUO/dtWabg3dIQG8BgENbroouz16B4DJd46IVQuRH2hsdENJUC0FOQz2EnnpiIM3OzGHZ3m1aEQGro7LIv8ps2+5qQTTWTqWUHPmuhZW2VO1sWBR6RYcCkuuMCCJvXP4yJu3NV8jCvKabKtX5A+mjIozv5CUMw3XUD4LSVUiYpRWwswhs96YGBd3m2c5jz/u84ORNzixbMbaGPglAXEutOpHsOJYa3roLXoRkF8FXHkRVRdCJ2wPPFCYp5O/EQ2G+VHvl4RLWD17P9FPXw2qVTGn6qqlZ51iarXqy+htkrfvW5bXHZF7F17d3O+MgeGGghiFrVczbowHVoAwqoKiJVorfZ0U34inikS/Ue9P4QOb/LI+SCHYmJDhpgd4zZ1Py0XC6AiMsJpG0LQxW4/y8OWeYPqdWYqM0YkwTtsgisTWVcVuClVs5m3F5TmKATtgOn792kNNP5otQJ9BrVBoQkV0j1FKwXDvaJktgM90xi/gipE7Oj1RAT4FSAtourLCA3sXdAXBH7RskVzaL7TqeOa1vmJMlbNbGhWNXiiPmfffi5eP1DGr1c2mjTKKsiYtwQO77c+goaD1eCTYsP8+3OG+bFEraDniX/XvlXg/mXuVGHAk5642Qh4WXz6On3Ot1KwLBaKKybJP0qU5Ufq3usPiYIAHI6tWJ49BuR+iTcb07Qr1iDvDy4Ro2kgkyQTihCmRauT3LRWNheDmDjv+OCSUugj51rrg1nGcjHOoE4tHIke13pODyHtXlHtmuzYp4jW+/Aj3952+2aFpnFli6P95yGSVC5tUPo8hksfUADoIC1lPErBTzcrdgfJIRY6bgb4Wh6uyBCRJfb0maZaMfaXnWwz3uzTmWARjoQQdxJeKh/QU/31gkpj9C5LB/FfbOAkWu5UN+nKt4awi1XUJKKiwFXSDEqaIuDWQfBw3pT/cSfSWAyabGCkk5E/JdYjr+O2D2BoEMCHsEFalF2qQxzui9/N4cIsPH9fbT+JWDlNfXWGuZPY5wWFXxLqBhGFW1i/A0ZTyzkDQvXlcBXrYhI6zHnsYdGHrqWSiiQvsmyPcA3tOkvNei6SpuSFfkTNbjbCvP46ZO2Pxs8pBHKDDQ+YeoV5jsdvgBKCiS+UltoFiplhdR/2PdLkrJJTSd5XRtc99aZtN5l3IVKN1fs1VrUa6+YxbTPJ/up/Vj6zS0aSUfpnYofRLJU9UEYpnavOlBAMmeZ2f9XzjnvXDHPre8KISvlMBWHcVhmSowY8LFkfekcScVYqlHZNQSNyAj9ACSRuG5nGVLZFtoepA6I7aDzqg4+UGj/E3tl9aV7KG9Zme77JzJ2lHoHTpCjOE6XhUxNGRximttOMtfeRvasvvApVG4uVyDZ9C9R77JCFB+ZDB+a+I0caS4KMKc4eOje+nm4tfs8Q08AvVctAlpiQHpkXqvXquUh60h3w/u4oKnQclCw+Q91OetVZjugHyyx4qwffTwB0IEylOgBBblY1NSuyTN6A8cQikmCS1/TnMZa5btO5Jsgwc1J/BFPf9iuEwJ+uCH1ZA9mN/qbBp2dsH0uMzt09f8ARfYN3lmhwzNozFX76vEe1ar14qLaiyfJ5iHxYigXolUWjjlZ2OCVpMGe8/ez/OPBMxQMaAfIbCk5VyV5KUNoGG316OD2MNdYqURRq0dT+/+ERmVCvSZqULwUWHc1ZVXX6Ry06/ExMKhMX4TheLG5sv5dogk8vH9y9AJ8vq8ySqU1HOZiVXmdCv3WNtGCQXUhFjd6xvYEz1sLYV6A8Qc3nmRNxxtQehGuGQxYL2PHed5uxu9fWtrx5q/nO4/qgPdK/C0EdWXF0kT97eH4IEom0hMVf+oWVYMfKeyxpw3g0nxYf1t5A4SxuYlpdgj3uAs2Bm/RNhRw7DQH9uqviKqcsw3Hh7W9KzBMKvVDbt+/qW5M6hmH1QyjvRInSHoLmosmKwAngmppeS4LT3uG93hi/9vGmajJsQ7MUELfK8v0AaaYQadWGr69X5EJJf6UN05BihlUTgYoLLorxNA4i6QP6yjTcyUZRcvRG8c4WVLUBsKjqgdKNcKZJG/Of28V4Aq6IJqjN9b/2QPgdzo++qdxi8w6bwDV5ftwVznyccSlhtidXgQVg8mKu5xK/LZyfeypav89bo66Uq651GEAd+DVj9ikXACnAbVDEO3NuhVOYslgfdKsldr77+ah1/QQ2r7w3uG+Ea5Aw3ymnFzSPs4UQt3hA7UDEdINWeL7481xJRhG9ysqRyZhXs0fZiMByoQ9NONUBCzj9je+AarWwuHntXuZbIKxmGRqZIZjV/oTu4lDDhKiIJaDqIQamL5CcYmfLvnh3T0Gevm5S3PRFuXitRkxwyv4JWadhO+QOV1WJM0gHtmC1WkbJr2j05/SuaDDKwsCbiwwgIdD8AkkKRaMS9mz8c827N1amNBfeh0cGGXbDDm8xrw9h8UPhrcScxqVIk0nHQLHZECXHExeN8wbS8XBMiyh613zAgoBiE94S+YUEIByPbjSIKJHDsoYnU+qxe1uuQrE6bm1JcA0bX40yUF89nwGq1r1Jvtus8gplUfNunGFqddYyy1+1hcsbMSWzSLHn1oi5pMmUcXYNkCh60dcrftq7Wddv94eZo/5YsTG0VA4VUPEJP/VR1JkaoGgfqvgDttp4iskkLWocEk9Ub5EMFZhOy7yAtSXykRK+ofMmjks0hbRan+wuRZM9jtNmp3htEgyoudoNtJjovzuktSQ+EHq4nfW4iNwyaBV06kH1kfIzAvGEVOU9ZsHAzLwuQ3oWFJZHUmLFutFjrl+MaVTegZcz9UF4kH+glu8DzdYptZGAG3sFsPMzrrc+41Bq3O/Crq8jiaYQ1NfAUKclTWkqk62xAiFDx/30E7MopH/5RjvLZFbuA7j3/wd+pomk5ggeA69e57+282i/bncd4Rc3UBRHdVjrTdDQBbR2/HoRe9bBKbFvWc/1xMx1W3+1xnxXzaEt627pmXoesZycJNLtufe+x1ff0jrfPyZJef+IdLwp4fNLYktdV5dmKVUjhLaB1UOKzxraEWp0qPYF4gNtHGLOoUOwGSEd37eiuMV4jBUcC7ajvD4YcABIb0uUqfryR2NMqi2I02SlTY5aRlua1rm48BL6FOnknK8FCsjE0NQ+rm0zjkvgKfuvtxRcxq11UKbB42MKds9WGTK4wf4Y+UYcpuy6iyH4kRy0BsBJI6on7ymxGh0LJtQSkSOvRP5YVXE636y/12GLErzb0B300ENj7KSDfIDki4KzxTDJkKltv+ajSn4+B8HrJgrws7bWT4nJwY6ksKJFwmDSCdVZcAbG9Grh1nnmVmz1cYXpsmYWMZmLaMzfmJPP1jtIvVNsCHHkYxGaz6Gv9ZFTrDxJWtDKdaTYf0Bh4KBwcSA7Synf5El1rLgk7XxFyhkoyVIJgcU/wafoZdsrfJv0KRE0hB2GcAd5Hl2v6sn0lA1ELV4xYt7zOMmmMq53hekkJc+h61uFVAIfeEae008AGusY0GOdyhoR3vui6FhmCUQXcuxqtBI30/1FylxD2+YJgOMC+831QG2OU400igsgf3AJwEmP6oO2vdvE+lREHfvK4seK/YTBhhYwb/szNdPVvoCh/wRXr4GRxZUlaatlM1JB5gwfTIuSqKoOQaZJGy4VLWluYCemlwDoUjDotVnosbr7shJvmAhiyUbJwFoyXYcmaG2kEnWxSvo+md7N8kpQJTeHA7KzLTKZ0NMgNOu/MJretZeOt68dUMkVt7Svz2BEygLp5GfQwdzpkauVTN00pE+gCk9SYdX0KOgIh3AwROCsboBLRtHztTSy1jfIjwqeg5djddqQXthy9kGEUIAsfJmxHAD2KRxf2zwSiOwNgWtehfvq+TzTxy8FpYudH9CdcWtIKjSCPuoDWNtDXbQpCtG/dyXNwmgWg2xMvHYav+7GXUAj4VdSKUdkk4mLeCwAqCC2HkjcXoMH9EYPnraZNAWRHNfNP/puOAi+PEuIoDT1GPedwOSAaHUu2hoIqmZTjL8wOCxmZbwe/gzcRrNmjpBsumyqro1No2IJpN6kRrlOexrXnBn6J8I+JJqnSJvUeYfGDDu2WXAxtjOsyK2g92rZkvGyMkSYtXiEEXxMUqemdKpF1AHWWDTcBQwCe1cKWcHRI8x/UAaoLWL1GHEz35dRdBA4OewJBvhfPGVpv4V2TFuNXoODWeswn6HKqdiBX/WSOHrpE/H5ixnMkoodufqIMaNFg73fNH6XBCZ7zYqnhWnzKYtumCP4HOIxMinbfKTiHnKG8JOYkMgoPalyB/K5E2Pjwq50QrfhlMcWkihSJXmG6IlJ7/gElu01t7eLnKiTgwqP54fgimzaDw+aajCpNep5f7lp5QkD6nLAHx5HNW69uEh+4tX2JPS/0bwWj9F214CXtu2bix5DXt3XXP49qtRGZdT6jxUHEHvrrJD/3TNUqQtx5ts19bzzZtkcVxMe5ovQHntgexRjQIp2Lkldz31dIWNTO1UhozrKW8loQoWQuvPzHl4m3DAK+ulcA4qOjYXJdxtc+Px1KXdJIfM24bLkdhTmINlekJae9BdgfTrpvnUeKcs1XSaT2AD+bvVCdZhS5c9UZaeFVqb/XdVj4CspaPWuWioE0Zru9OzeaSertSQN/6qoMjpn4lxC7SGEMhSMK42JWg43qMubI7aRLq5BjjVbjQnWeJsd44onLy0HfJSF/zPSKrT1KKoSZkTCCVjEA2wzgfP5aJFbFXSW85t8HlhKnNlNQBuH83qhAjY/6t7a2rg18Gwm7pIInTm9URWCW1x/28e0KnNAXBILVVtj5bNbGxvyi5izHCmFDz7b/o3EkiNbb8MMVV1tbQYhjKxF2effwr4ZOLMZ9pExjiNQ+W3Zv5DtxmkDtVqQx3gunwlWiB29m//4Z9zd6UO31jiWgnLycKdmViQWho0CazSpQtA+5mRim1rSASiwYVRXnRd23/Mi+QPa1TQ1CHJ9CkFxMurobtGsBCvUtv4k5PxKWxNFGQIso1mC/PwXd17mQLncSoOiSVYjfwtLQib5mOuXZB+Zw+ioohkyQLqEDTOE8GfA18pax8LQP4oCwNQHeqjxVo+GX/zyG+/9JLm5gO4otUbNXcBbL60vDK5YMcL5Vrl/ATw96KsbfYBEXFneBmzMHfgdhdJHdi8OH/cDoHuyH01aVs/GuUPEXEjOcDZ0G+aZ8vJoqZYZ/qcPRzKMOSzL8riyW7OsrOfi9UOO5f/Gb3M3kOJ9ixiD44jg1vEZGiU7Oco2Sow9DUUnMSxkyPQbqEeCvgqIdrjMWzS02NgMZz1wbEf+pgqIdV0IcaOyY9R9r7gn7rN8elweKblg+AtUtrF+SwIwKcvao2qlQmnCDzywKdHdsyyrE4iQXsYCwg1GeNgs1IwYZUfX+9c2FJWgdQgs3+wsfijqQkdElcWSqFyJN9di5vcDGWqdKussI7REbIuiTTeslrLyVtJBKNJOZW4cXyYiWHnEmTbfSIF6vHg/2/wM7H7Zaw28wxM+G6cKVIxFg/wcxAZzMwc8W9j8ManwD1R5D0vh0l9J1uDDt3R58Uj3SLa1NLy7b7HceTFMUYFFp4OJwV5pEmVCN7tLoLUMDwLwJHZNzai+Vi5VDDWM8A1u+CLUZcLtf1N7x6aT6tJ16lCmtR48nTTis58azrcbA2J4IwPVeDs4X+96XiJ+xo2TkeMRyA6PrCsjuIhlzZF833+cdb8o4mQt8N672DyhBBB88gKz7hOYZaj+SuVgDcfo6qbAft1pFs1S9u+t46g4uJ4NMtK0BEugJw2GwNCBQWg9TRz5JueuuKXJK6vS3TR0nwG1QJSa8dqSVPDdpNWbz134HYTjHB/hZgHgU/xUxazzY+iuUkQsTy6e69frCAj7yMfB70YBmj7AcPkP0kkvRHj3Joyxhn6qjLY/kf7WUX5qAWOq/uzVOolOHVq2EgOaYNd7ZkernOHE8/sbQfhabvf2Zh89fk2nHCO4fneREwJMlFLwIsXSLDN487/towPRvpyEyKpdslZxB5Q0V7F0XL2szU/RPZdOwd2xDujwVb/DV4p3MS65acip8lfuy2lk6pUfBm0QptgMaaqfmIY69DZ8MGH95pNN32u7OIfCr/nq8FDD6+CYbZMmlclxd6L8siNxkFIITORIOGpdO2p7RPGAOPcYCdSnz6LYZu1VmZ6wOtOesPUqevXqzTm0i7471BOTwxQts5Sew3ep54CKbehJcAVuxMSzhYoK+r4lFc2o+PPMaxYO9I4ZZuVGdZB+RstYqnU6ptzrnCwaWIWW7klv+hZwPFfawoqi4OZryLc3Tgk1m07zuG89GfXikpGRcV3f5vYFPE0uGpHA/YEq8OGAtIsqfdRGJq4OiHddCuj19dqaQXIkkqT7yn5ufMtr/5tD0CmH6ynEV6iWRzyBSgbZNI8TInf6TyZj0pyaR55rPhOA6EE2Und8CIWwjbTMKLgjilqYJJviDI8SLtyaQVM44lbBSev+Za2F1bYN68yKyI9fJeJTC8U+u9hqRxvNb9Yk8JUJ/a+mg5pT4W8hBVKk9m0CCecbU6Ewddz4EjZLNcTfrhdgffWp4W3x2uBa6Vx2Z5LzODf8ZVuu2RovcUNSexK9a1rOx0XjLINLEE9Lpcy1LAVpjCT8NKUANPeAthzccjqCN7DBLX5/3N85mgVJMD3Urj/51Sq1PuiqkS6+VT2+LT/YfIjs9XBueDS1tltyT0pC3ODjQfDecH2RghqV6f0fdX8DNjbA6zEZkqgawCwKoex94NK5izdg/m56VA0lKD7wpXEtytdXdxDVhpUPyLKI5eyw084HAykiN1iBVugy4PMB8Q/fuPW7nl+WgDyy2yljk8wUrbJ9gqm7u2gzk80sOEGRF5UGmWREhLzql7ObtmZkInzsGE64207uey/zekrOBgc2FW+GK9nE49lU+UDKEKip7YCj9X8qnN1gvdlti3kC7qL5Hv7DrunzLJHkYpXDxzCBrth40m1KtY+WhcAees+FQswEUsITm8Ly00Z5TihqCdDlbm/RHWXmkOd9ObB/Aho6m3w6dTNMgR3jmXutH6AERdEg66UzCX0yNAd5XdB2VIJSV3N9woiddEjcDDl7opJ34BX4s8xpgunLOqmEZKZrGrGI5ajS2FGEEsLgx58KG8czIhKxNDZds2zHzc9PnKjjnn91gjHHJb4OBir/nTdkCF6SMFcxtWKOpJslFwe5/UgjyltZrbainc9u3q58JMi2bhW6vx4iS8/PA5P8p1bXzoGZ7i4Trp215uO8GZYBEy76R4rdD7dTrhdylnf+wKuwH/K+JTjszkwMfxFYcHur0/KJBW4Jwy36HD3gwOgEpLAGq+iJ7hzbejmn1nul8J4X3zkaWF/VAKcHsw0kCeDf9U6Y4Oq6vJ0v/KflRlEHVnlEBCXbauHwO4Tss6eiSXcJgd9etf39G9CMCkDceQcpDjOF4sOIQpC0p6OhvVYo6At/tYhgJNtsF18YRmSEuVPW4Ax+MTTyp2vdbjm7opcay7aBcT1GTwEMYBUejHCgQApNybl5r2Jb2KiY6HaiT+AVVQJm/Z4KkZfRo50+1DN0UrPXEwn69WIbdURLDJpVzarN76jHqDLQqjV32a2m2ibWF0ZZkLa7b2W2tR8y4R56kdCL5p1rE7T8jh9CBujHoflN4DsDn3CjSm2mP68Kj4fPqMv1A2Ns4+mtC7wtjcjFg2m2aFhytOwTpZt4dKgqfKn9Lc9m2zuujp1y4VM4Xu30YSScD+3TLo0amhaQKKRs5qEBzgkz/C8DCCMaaAb67YtsnARg0QbjRmYYgB/7/BpG8WaATTczknWvlbKbORps1AdWlA7wW5v8TdUbTTyolI0C5P98bJXIiJF41DL03qZ4+0dqF2BlucFIvy3KBLTXWQa9oRLhjFwLj0hkp+H/2kl3550OLae0dI13N24amiI8usz9HQkhpzIwWbGiBrtP4jkBaIqwjf8crPwWtUtaoCISpfdcyywFAwlnJgGmas23lPLbP3cE95IFsAyIYukziHRL+Ws/Yg22vgUsMitwzv/GKg0BQhzNJwRl9X3fBpvMWKW0x1Hzl2Bdw/B0dAljzuwMbzW3wYOWkTsOtlgGWOIQej2mQO9jNE5uKFKsV0d+fClp+U9U65ro6zluYrEWGNvn+LWYUtnHGmNreQ/2qaKwsekIislHRatvug/oN9CLo7JfHB9G5pN+QFxd+aJnBtHRVcl4DEYTIP3EReXG77HDAlh4KAqSgWGuY4736pdeYMoeO2YnCLj07IRMdqqoDmOsZhAf5A+1iph8dlx9jxzhO9mom7RXGji1A2Ktpvi3qgeIZ9iGkMk8xXCBcoWO/ifYHc3jiZwzqD6jWAmccWtEJKHNZSKIQ63F1s9/TLQlqtx8fXeliXwIjK+sqAiLU+JROVVpUD4vxcHvMpfH3vyoLZIyoGkgpPR9sFJDGHkGoNOjyCrXcQObNEN2dKvQ6Mm9F/GXeN2BP+sY3lefVv71mGuF7Z45fohRTvZI5aqhEQj38t0eSocV8VOHUojlgmPTMbT0DxR5Xxsox1AKux4upa+twyk5K1u0otFwtjhwprIlUdxEhPJF8Hjj8CvzVCbTSJISgY4L3UXxXmHHTiyQghz5WNxSx+tVIty0ZwFyVs6oT0B7LfSZQl6lookiqrRTq+LAU+8EdUUt5XUwimhh48GjoR/XsgOqXHhrJd9UYz7kmw4eWNnZ2LBbNk0EmnxAo3NeixBg1JCpWkQvZWBiZ/GuFFXvtjnDJapvozfutWwcUM6ygzvvSGfkO3CmEwRntzb7nuq7bD5Re63y42ObKrA5QajhHk4jwBQUIK++GuimLQoOcNLUa/oLCRn3omhN6BR6neOShSl1VZWgNmfOxuoT3siZIQCiYli+Ne3/LCiLJ+n6etLTXxPSJIOUmAhvM+MGGvY/9YPFJPhJm573TmRxp2tJz51+GHb7nwYUWtuq0a1JOtLWo6GgZYaqQbg6T3QPxrQfpHhWAI5fgqdS72Iio3J8ZS7HJe5cMDcXwlOjXyhKdbLFu1IFaFNmgSm/ftP/W43OZ5LVRzqC43EGld9Lt08HKJm7N4j3ghK9wXMGlnEXhOVtOkQ662IV+TTRt45S7T4pX8wkZi3CKAhGD8zSy0Sres90FMHeN2MpfEZFptJztcKFftn0TYV4jLXL1UKPqJVEmx4VmyRfA8T8rrY4DeORBYEcCdWULV8nv0Rl+sAeDNMMLUP+I+85wrC+kCA3s+7nirTyHLM9gKEs964gL2nQoGxCTpwzNTm4KQsygPL0xPBmj1JuYlFwQ8EVPUfdFiErxVorOEiF1hM2uPn1lSFqM7T/9LAPc4a1oiCuZOO1QBSW5S8lWgewndXP4pozCWvx6SgNsIY3FFqUcHFts1vSOQY++/DGI0TgKrzzd2/DNY3dRRLDdmLBBB45ZXNne6oubGzc1KX56+c9qDG4QpiYiasD2f2jvgL90+6bfVZwfbGOJj3/X3lMW3gjrWT54aONGpPHOiXd4zHNfSNQGdfXrQPsNekJmWQWWWHGA5RhJb3M675k3wHljNsacLEzxnjEjPkwd+T9GnfCCrLBwwO2r0U2cYazlArGnw4teUcC4h2aDRw0WA85w43vk9/FfYjV7I8qMO87McOE7Oxl8BbcSdwkqIWklmVpUOZX2mMyKmHqcaE703tV4GA2E58aEGuJgP+qYUrMJJ/6ihRGWQY2QLmNmpTfTn3b484Mm4sY8CukFEnOt6VFNI40pQhRYoS2jGwhPofsSIH86LDyTljdpJnLB4amNL0cfPfxxDhLtyg5AAxMrLNJKQrT4//Mm68aKaLs0pQs/0p/cdEe8T0W78pAiR4TEeUq7HmDyzE66iq8WaZFdxiv0oMimMJHcYFK02/Qhfxs+RtIUSVW0v/B+jKJ2vFMib4Pb9wJWId63Uuq60Z3mtazuqWL6Oujc1iBbRxdmcuoqltIGcy8UOLJTIkux6BFaJkJLeMrxq3Ehd2raod9Bp1krFer0f2G8eyuHF+aQ65WJutuJMd4EKNywYtm0WaCePpE93ej61M69xDhuUQHObByX3DQ+BkCYbREkID9+n0cJ6Jz9TLuea5pJQTXxgTMNn5bTRP5t8ZnB6SkZpfIqKSb10T55aUalYt5bWSQGUfBBgbdmzYVcf3TH9QNQt6ElyiNaX/5TRfe/5bY2Q8TSDESoUA6WCn9GFtSkC0zmb2AWfLEptDkf1Nxkhxuxq2EWTen90eCq5xE2qYMWWGjni+5VYAQFv+TMNITdV2utWLnlm3tovY9QV5ziDywfBLD9oyqVn3KatglxYF4LS77BCWF9BWFHLvZGun0J3AgNYe1oOnLJuXCmlF70bLDXcT6inEWmmiK29ryqkjEp6LmC/HNZXeFGmig5aDgRFE6Tc3XGGrwHnGU6IUOpeWBZpPmgjs+MAgYYQhZrgo7LSyJs04nh8q1SU5jBJooPJ7mlo/AbfVe7M8DLX6xQJB6tz5UP/UkJ18/BYUp4leewBT8I6QGAzV3LKQR4rAr2stOYml0VnBn0xzdKC5b6dF6ndExYUJkg4SlGoVp3fYQdug7AeZxLqoqj0bpeVytmyEOMzcv4EQe5AhMUsIHM+B2LjQoef2F6h6ER4rQ4wQL4c4PP7I8voLV04j9/O4TLeUnqHY5FpC5CsJpCoA3jCW8+G50Dm7UhufQeRUdGQYRLquqyia9f5c/9inaDuxwtDjvJzOcrOzvM7IgS/ZhvvjGvSaxPei8+4i3aHIyIWkbBbEPSRc9e59FW7PuWiXyKBh9q9soORdVEy9L5/dTu0zBPEZMYnraQfafYqSc/RSbgGB4tFT3kJ5KOzZd0zSaC8WYLKlFXMuHqBjnEdWaSq6nHYekdSQLquS1tfYcCnnk1isGxHoxNrlGSDRRY9k0lQiqXumpw0LN+ZR5qBBZlaseBZBO+oj6JkPAZJrrd5IjlyOa91O23NiKDUAvFUG8FxKFWIn1jpE8ZXtuwV6DsJOl/T0NxP7S9STnKvzCQDWh0omh+vuoifbHx5qc2rcesPcrZv6EaDaDN/6rAXpc7Sfm/rLSzEh+zNXwFwmJXEkh1RF1ipD3J6kJx+CoZJKT1T8qne5+r15JCBvAdudYvhTfi1jIZW2gfJRhOiPcPMECmIl0Z/LqvKVSCxnWZT7gi7eHf7FBGHL7MR2Kz2b9lFDdnnl7xvIljV4u9G5eacVCvJST7D5RiV6KlE7DLA4LlLJ5sEeRzMlTlRPm2G6Rh8l2F/Y7stHm8l7OcXQUEgc4rlu58m/fGage9wOtYR1NnN+9ChAq1eVJfAXGaHnAnyBIU15tXR23MbFezCs20ujEj1UB/PMy3ApqTxOHTVQhcjE/9hM2lu+1/Ftw1EU9IO0MndA+7NmbVChCHIufYYEkUZFiNwGG6yQQtlY8tpw36x657r0a1TJJFPogC21uLkAiyoLlxHfCtTTTtbnu5C8Z7OJb8Q79nPdZv78xEES0G166fhTM4WVTHXEgNJplDzFiEbwFKpWINbp3sBtZO4FkwXfF5L0b26vdn8Og77BDRiFyfoAPt5aCOwZFVCi5B4sbMcMi+8QliybyQKdAVg0iwpLoRpqlSPiQ14DCI6JwEKnvA6h/75nvPji2G1H1bJFz9zcv/3v8G9iz4h3xmkK5nJsdJK2DUZ1mqs8xe2mQfivPUGSJyZ217t1L+f8fwuJpeKhWTBWQD8vGIscYRA9OQBkfylrjpVSQDejebm3c0X2yza7UjJrxGIRPzm4gCdV+Wj3kNJa6Rp6AOGtN1Hu6loBGrRa+THU9KgkIi9+cynk59DFgF1FVV+Wb81CXQvhb1uOynUYtOFr5VF2xZk5OzMWZoXTqeqwQJRcpDhbM9kwlxtoSuXRYGkmfKm1AKytcHdV7p7hDXGBC4NwtVY2tAgxFW69RsxJt/qXXV29hHc7lrF3gIHPIDmk5y813nid61iuIr+K01nnlz678kxAF9rlzK/+m/h939m/zEUF0fFCzHedliwczO1Ick159xpUp2+oZieGMjWSqzPb/VmfXEHbk3+9KmFejQkKxjYmDOp7zK2GWpNhF+GQd5DeQz1R2hNwzngFehJtUsErhBDrcKswevC5Xg/VDRAQ5emxPZfc2GY3UdvJrznnoyQASOMwQwL9YgmT4jKdapKkj6Tm2bbMquGBkajGef2wjS5IALqvXjdI1M+NaRPswH8boK/9elmZqdJC8rRUtPEepuoyb1cDjWoz5zgSmbKUUCmeRA5VDp5zrSmixm1a3iLFZH2l5rzdxtmLhUv4nU9JLug63MfdOeSJLqQjCrX4xOtoqMwpK2CjxReVsGe4Wx3Fffw4xuH4+gT593N1mwFuTcpeP5KaAbD+D/43nbhBzZk4XZejzifNEKhgTG/VvFVtQSxf6a1Jeul8LRF2yFwc3V8buV+laZIUofX+yZDj9ThhrW0sjmSkMZDW+75/N0oayjwJPhdjAveYVEv7HWbdfYjGOMK04Z0flVHX/n8pRi43vNnHdBEHNHYMmR5WvUNGqgaqo3UTSqGz8q32ysJCjRE7Jufv+fL/g2T8Dh8mXEmu/9C5bY2IyC/l5tmyn02S1C3JQLJAqYu7sFzVpcZPIV128mdMNFD+rmgA/iBUzQZSpuB9DyzEwWxJ+IixJFItdvfkFMHOwTXAhxEtN98iLt+QTAXHvW+hwMXY/9s91jqwv+7wmiEHcfUgUYgarpimXR4Ruoc5qJJcoixP1vDMKDOLkLJzwW0ONuTUbAnQLuexGUqpMbwNZOgh98p6f+CxLSlWxH3+CLQhxMEKJ2uyTlLPS8YlG10ILmJKVIBeU9OFn2AzkrnG/+5lIbzOdFl1X6jDh/p39E2tE8M05ekwXuNWvYHDAGPiKiKEhkQM/Uu/hcy/BQGPM3VoxsTpFChHnMdFx2QkZ5i5hxjic/LFwTaZAgVZELMIWyr6+sMeDuAsPnDkyXs2mjXptieN/4D95NCjxn/xiQIbhOgIn9VOlDQDZVkKP33RP8Mdho53icfxk8tUkPa9Y44JuP0ZqLXfNyRk+Ur7j6QXslL0S93+l+VVin3ph7bfrsONCMJIzbBj/tLiTNnEKBo7ehsH5TvUyA6l1XSF+l5dLjxy1AbntzJFPyQt/b9vTUwEadhlU0LEIoHKSEtc/2tRcUdnZ0ydK4HNM1sxGhiCIeG89giYgTr1oxPxI4eAzWW6IfcHjp/z/42fmX0LDsd9KulGdBI77K4cATEKirEA9vf7mYU7ViUDssCCirR3RUsXhpF1banwWJRt6g/ARZM+IkCGg/3bDyqJaby7zt+njGXDd90l94ygIErYA+B+MdzlAe4bock3iti5rXVHZqP9Ix+6ZctF109rQsXIV4W5YE+F+6iPPbsjIE7Ex1g7e38yx7pyNpcz07YdhwsAufDRzeGxDHDE5fHH6kGi0uf1OTdRWX+l/JpGZIVzZlNwGiC5Dayyti/yNht/vzTRpqvKn0JX0gTqcac7Td1T8nNaqxmwONiEm6m8hCieOkup5hEs1ZRzNEZ7l7x149EkFYOOD6Oj7gQnbK6RjZ8OzfFd45iZ3H00/JbE9m+4ztnHcgNAEU6+sPSclqwbS4jNruoAzT1GXedTF+FVkxuQM1OLJjW42TNhXRWihz4jZvIE59ni+6lRW7JLc7tXyjKN5Ob2+Xwk9EQzei6e3/qcNuN0SB6yDkE6FmRRgnLRRJWHID5Btv3vruUTeIUYH0NB4WH8jGMc9m6ZKP1w88SgdP82mC5pcRXDehudKcK+f85ChXLLX8Wblz4oGHEtxH8O4VFKDk13MnK1vzl2LqS3GP8VIOIDwI2xBANxWX6Qj6YOlGd5GaHVgBo0S0HCxvpy0GOE81d6HMP487fRJer1tuYVZLT6ETptDRZ+fHLWf+9mrdwW+FDvlvlInlnu6gmP2LHTRn/daJgn3ApIW1Onr3sHlz0Oz9jUlCXsEuINlZPiy8Eei13/W9pqCrmUmBe5unbmikw0e3C8hQvS7lcgpNYevxFCPnTqND47oXfi+agYsaHrs+Ooy7gDxQdJu5gCQQ05QGtwyah+OCpCc+IomLJ+RVQnUH24hEy1uFkKz5ZmLYFTOsXbhemnxHwTZ9/2sRE32IjmBLj6bB1c3RXdN/CXcy+/OAf152FlE/zCw9t4Ccx9mhNwZEf2IYPN/o+jjpKesCKWG1ehI4qD6AJEjyPrunpopW3HMcNPfqPCmc0KIVwbhbQJsUW+TE46mEk9mllFilc7y+TY0aZ4Qx3bDQmTH/fZa+j7WDQl/oKifgx8rmVtCcpgnium9uSKGRqhJkNviFO8Y2eArTTsraursLKIxfTjXmZVeyVtTcWNZuMe7NmhRDioH2Sbg/BFq2SFKL0G+qBYbUW1Z2ifSAt0XXWfLYUf7yt0kyyDwzpaW/TQfw2xLhX07aJ3oEatQ5Pf/U25okoz2T/MSzA8O9aa3/hbx18fUUyGDbLxGNxP0hkXODY5AMUpNOVDcGf5S7VK3TsZ1mCBMD3ss/7lGqH4aYwRGhO7vmewkpb6z4bp2y5DSkPf576RN9gMqYHhMLpV35Ghfin+xkCf06L5tfcOmSMkXCJGZKQRIplJVWqb2VjTYo/vUUyRfvR7WY9JmfqTtsHwHAQqv+69RB9/TrHOtmunpeMay3E/3tD2XyTAmUrCZoU6P5zXxvksJU2mYMlAGR8Uytj3SYeRN/LqJiWpxMQa3Rtebt9hXz7ogVGNn0nKB2lAfjRmWFIQHRqSFMa5n5MjOfqgsyBiAIeXUM9fVwHIKY7g3Irf217dqsQUbs6pn6kKKxs/5nIjGRpsEJe052zI0xCerwiDVSSwjEz0hCWstFFj2LrY11RXyF2GxV7yRBtlI+Z0M25gLhyh5aav1+i0I3b2yyNCQP4+U+3MurDB5WNsLiqQtCXiG17krmbjOY6FxNIwk3PrF9FTbI+jFW8Y9tO09aKOAlWBdKGB4KXYeJLEjbwC7UdOfifBUiXp9ufrDoAm8fVA2E0GSL7T7B+rD7tcIrX3nPJ017joht7Zen9daDmx8R90MI7x0ycsBZKOlgOm/8hVisbVJxZ88wmHJ1BQEPYaGWVhMGowhPnpGgm2mAq6UeIxm+PBDEzuQ8JRjVREdbO+ATtwQXDQX0Oc6JO5INtV1SIilPtjkQl/2ImW3VeAPus1WjFiqLmMKYyP0JTKg29b/0uO5h4LQuwKymbnmJ7ElZcijnIwpfgXalMs85NG1x4Jmv1TeyDZUwAp5mq7fDYidFnZCEWgWdWEy9SovWQ0UepsyNiFCPKybUdhGPDivYxHENMEb/V7pPdpu+hotT3s1h1wzlZGFhOLmsGGVx2ZgaBAxhtuNSULq1yyWykJcJRda9CXEQ1cgo+rUpJP3Bzstz7h7I8oJg67vaphakEvVjjPkcs/LC1IedljKe/W/XIQQLkp4m1E85EDSTsReUHOEbsatu97usQjz2bs0QIpvr05RvkiX8nVJiz+vCYXyARMrTFTt5DHZSyCqhhhLJrYkkYjWX5I0po6URpcVvOf3kKkjcPP5kQCI0znQ6NrKup61eiWOV9dviJPI57s18epLQAQyM09gDYjhrcSuzP07rSu0vBktSUBHy0Q4u9vsuc8PzLnPHKF9ODkc1u97kIJu3+S6dltdeFr+ZmF+0/dyfkTgZGVpzzhppzOO9uTRsBYthVAc0HOZgy1KL5wcvn00ue2NEiFYNGkaRVwj1UbsH392Z1xnZ8ZQveyj7qfDom6871/4lis1mSxKBnxvFWn9uF1NbLGKrf3ajoKEr8kd1/bpiBq/0deofpbPzZjr1D+WgNUDrn/iHy87GhTzyVUuAuw2PEzCJaY9FUyGG5B/mMauoRI7vTAe6H7vgDhlghVaBdLvXbEoUQqkhyF2csHQuTX3p/ZeyDrI7LNEh48OYjOyvNjB7d8Y2+Q8JQFJYJo9C2p1OvBZEm0bqkdlLffUKUIFeacf0Hk+34vUYtqsxjxpjZfiAicq4EmLHcsEHC8356XhdNmtlAjjwnJQraTqNwC+DeeN6IXWYZa2jj8uzhHWuSxAcxs17oas8jYMHv+FlICF06nKB+nHZvJgKp9hpC8DLkRZBaaPkEhkpAhFEyny7IkYjHiK3S0ZOdMPENF+9jh4blaWjeRR5wDSrF4iYTAEsvZQ8PRyvqMXNTIiMVfDtO5m8RAKh8BIzarZTOa/+EGrMpsIaSg9HbTCGEjw8wiErKHRnk/FE1YYUqKcFw+VVcL1YLXgF4ZBXREZ1L8lBxkelzSGdiLdj4u5/pboksojuxqai04d5cwqu/IyNNc8sV7V82M2DKXIr5RnSErKM6W5hhfMUFV+6vMccLDJrM53LqaEkEn45TyjxpSf+FwYXfDVkLRAe7gS34uWFogbvy42YbJsKAaX3+Da2LmrMVKMXv9DCLaQdTEsmwTlscgFE9nDXbwYufqPHTivW/8MJPiQ7RR8tJxOQIA6bjJQ3LMIqhU8pFCIUPr53Uk9vWKPvU0bFSCgYoo3f/y96GTW9ItdVLGZR6ETgoDx81ggZQIt3MBji3Uj9g4WU6TWgJrBscxSvaHD5/9TMVggUOMd9g2uG9Lr3xNwx4I4/5c3onZju9YbNWgZsAWJUNUzyVcdd2Ou8VGmJ62TLmv41pGRDuu+7uKUv0M7+EP9Xs04wEay41eyh71j379rOB9arBo+FV3WDRvfZs4S0qAQnRVaJaneC+7qpvc8cHEknU3HmO+SMEeoP+jHYJkUbI553O5xjFM62KMCH3J7BLHhQRIBaMFoH4AbyN8qcH8M6edW/g9+JOtNDJb+GxtLA8qXORDXCtnEFzpcp6u/OWIYjVlkeopvvvc+Nam7EfreTVnIx3WVlOSmgo49xvhGDyykWmDhr+xowtJY/RsJX4462CYW9x2s6VsURUDOvZ9v2dq3p8xb5a68O0EFwbX8U5t5uPiIyaRSn3q7gKRDqeBWfIlADK7xEhvuvYKTsP+ROIblWCUGC4yP737ytsRaTTNVEhJkVzEkPZOZ+4ktwfmb4xUhd6cl7o7C3m2WBVDYURC/jTsa6KbLTjgsph6P72m/gad+lTl1/dYoPnzO6yeLpoaPx84lY1Rc5YNjK/PISDucLvCjfzuW0L1/APjYz8VXHDh0sDy7m6x8etlUnioSzKAQt6TOb6ge3kmT0muwXMYiQLLDpRSqpeA5cguUpozFGTWVHo1WQnGRGhgEp+zXXSmiz8KUqmNFiEKymTYD49j3gLSeB9uw+wLvtqGBBgJUCAyTHuixMekHCgODmHmSUlYhDtNK4zLaBKsvhsIcQu5dNDk7pI+3vEAxeFzVJ1NaP2rtrEBSJPL1E6APPqoE9eQQ8OeJJbdXMes9eqqn0hgcP7xalv0GZK6bALCEIr5y00Kk2GhBo/w01XCas7XRhImeyuWebBse+M2xx/FZJDOGD6+GqE7bHHqyy3kdAe1Izxq2BaqeE6UN7IyJI/lqbbpgoendfjYiZGHfyMh1gEQVqaqAeMGL8L5Vkv/kp4Xd7ArvzyyxyvOKkYGguRNMMKPWCYYE17QiPQbviU2b1LxhPNqTPXqxUuL87dZGeFhIlOUSQplPdyxfUIpsfpgkQhsvrUl2w5D+fKug9y3AJQHBjrCcZIg+73iDriHaF52VFC1AyREx6RhH4Rs5u/8syau+8LqNVqONz8mZnUeslbJPPlIF8FBNTa+3zrOT/3Pbb9ZSEBVf30SZD9FY0zzbvYBsUFgvTZSfpKb6scNCWktEpbupVWyU6HwGbhhJObKdffU7xeR8iiz40zN6TDfcMqfwjHYJfCYm4Q+iFtOPFLtrqWW5zn2tQUqJhzGNgkUaewAa+Y8p5N1Djl/tFdFfW8/VFykc2+bfE1g0MDneooh8vRUKrE4aP0YJ8aERvBGhr8L6EBOvqeoQ/nWAscdh+S1EdouT5JLaxeripGiEftO/N0GVC7tyy2pLgfjdOq2m12AeUOoO/4cdhcuLoCSXIfCToVd8SfPrRpq1hhsXuc9A7GZHYbAXT5Iv8KjrZod8zSkcBFSPcV1KrPb6kJ1BsjmzojzpmmriW1lB+uKyT5RWpCgOKMG5aBc9rfu+DeUybOcuvQtoKm2hse8ndrJjNEQQ1PLm1bCxxnAiivFX7dOQ9brXDiPshUnPktxXVgE4+eIgZ7kU58xCpEo78cfx/Vo+RmLu5vJWvCyMTvzOqvYQCCwKq/kdOaZLuWbzvz6J5zAxiics3FUI1CgRjezLxHXZEsBYt4pi5ttRBH0QLUOrjTEo9BmhHd8R0u49c4s8hc8zuy4dNzRhm6fM5ibAi2uew9a3UHClbTTdeYUbjugh8ZFCpIE9zZW56CTYD8WW5plQXMZNliX6N/A+4I1Yun9KsokX0SJ8wDU9XIsqjvWxnRun7hi1foiu85CDhia+tzHET8T412yC7cwQYmLabvej/qZnNP8Y7dvfqs3OhiW/A7btM6n3lmvKYTYcJiB+0DcWvkp/5RK63LQdO5Oe61cdVSNedH4ELJcZ9iCIdW4zhT/DxYbPaweo2Wjujkq9AD9yyTzr2v8tfaHjaW7nltgvC0xEfUp2jlrPJL0ojdIkUp+hvcKhZ5dpz9qsKxBWlq+BShOC0CZFXY7D5eFlhhQ2RHVvftuW1N4dLgs1bTQ6AYPJikChT/perlq5K/M+WJK4pkVZU5PIO5ZADPyxTxsj0cTplJrj8A9dWp6FDyDKsZ/UoZJM73v6NmmMykPugu11H/TRid7b4vOHdkcUjLxAggLpWYG+wLbk5hn1In2oNttoWBdicKx3TnhrY2BrMSjeNnPk1RzDFN73b8EZH2mJEMJYbWySwSAzvtiyCiLGl9br0VRJcqLtNuwt9n2iRphQplM9W0ZAyA0IbFi5zupk6fzHJZsC1Eeddpfeh4nDSdb6JdChULo2mOOT0Isk7GLSII2WDBHbC1xKXAYz3F3hdcVYnjAPvWW5DbLv3tds7Nr8aG8tpn04L26PnxhKpgcAo1UEGoKathzFbE1yMbquP7bDlI2c+4j92Ta2ghJFDCVQVSUR6eh0l83tG81WFqSQtqVxmapMj4+bt51Qzl3Q4WaIvUHjXQ6R6qY0hvamSI2JWazndvYUVCLTAlvf8+c9P4jD84yQBuhAS5z72DJ7Xv7ZS/eNR9YiYmpHlOXXFYPSngm3YE0lNqBPB8rlG2kNf0H5EZOrKokGt2BzhDl5PhFFiBz3UFZAiN65Dvxk8Q5p/GGrw9Ow2Qqh4dK5Yb3DeHINuVgm01kQcXjUWBjuDxuSAoKRQqrIE8vAK54x8ARclhw7aM01TdwkHqoGUUOtXGTfk2zfat+PT8xCghO5iUcCWIaH6til1ehRFl3ryOca5h0DefPWc7L+Pxba+4fZJbKWoYtg5LjCNUovy4hWSR5dz5oKs01VxARe6vIZXD1T0wsT05a4iqjKxdQTdbEHAX9HvaSr2YF6KILGeu9gpod0CEfues8oYyIUt3JEGtZ4ToJSs631JfYFfpjTNw3xewkBdFZavRZ4mYfkijhJzv97Su78tx2RB+SNfqTad/UyPdqkkzvI3iLDE3U7ZvLy1gLLaRgW23jGSiZz/hMQNXeGG5rxq+44sh8CdsDPJo2qq40ObfN1UOZv36qC5eO6Yf+BprRzuUv7rTAECF/NJc1TOnYNTPAP/UEclBCzH3DDCoctaKBBy0BvK25YhwX2S6xR2uRBMxKcZfNIt9CUCKzPHWQOtePu55d54M7s+K0oL2Bd5PpoPKbMIz6iJHoOff0UD99t8vSY51UV+eA7LqUEIy0KYb35QaK/xUD34F3FghxPCfVjFxzbjewSZMvx2pZ8hVSAftzobcG0Bv8KL3kwj0+10bG81aonGSOsp88pJQlrNx401cgv2Vq9MhmvM0DDbBYhXxGRsG+uNNTrjxWDUL4e84vWCAnQigiFCohYIu6rlXIxAOrtqRXhrjeukZt3XHeC/on3Xxb6A6rk8Z60ta0sMtmGJeezFlcWVrEkGpDtK6S+HdMz8gXOlY7lTohuduQXVpoBLTRijXHzzli8MPSp5GtCUj6i/gI4KJNL/LLPzq32SVzYDiM7dA4UmnNSdnuy6+NSJJRoofaUej1wa1TNhIybyqFpn1wRsursEpEz/QC4fyH95Qe6xQ72mRoy/Qg8oVB5/xGBtcNFIPW+uZ7b5N0p1+Svh4khSmxfX433ortRYm6oz6TAB9Ir24N3nEszZuBeORkDX37CbmHZZ8KFe/VQiIjBnriIGw+qgcloYNT9lceln/pUKmRw388u0V72OS3f3tq9koFn4+G/QrcP7bTVnQSLReIWb1GJ7Xpw9/f1VFLBTT/ipPJTlWNxMvooMowO6opmP1C5PpBn07MPabtUCIyqr12VWJT+pzG1HkA+32JGLT8tT85nprnwscvPzmu3uIaxqmcKSQIgkfXxptbfrQ/vrxTik8rTBTf+s9YKLyGAzmU9FxY5E9Vtc0GxH5LPJ9zDrWNOxKbZaQQMzC6TBRXcRwq00CBN73bCJXY3vczD8mpfjvECs1iw+/0l5GgdfWleTWOcKCzpqh/ReraA3FnRq68R9PxGheRrdOGEVNa7+a3YxTYl0Di/TS6/8q1mX/5byEipzhV1Vj5wj2sv1D4tcucS4C6tqF/pHjLdnN/LobYTz9o3YsZ6ynbA0q0aOldZnSdbSZEp4eIfz+0OofESdzduofq2GgzeZAcV0KLgqmvk4ijE9Fhp54z8koKsy58zeE4FSaZf4hmUcPWMPSL6aD0nWVAUrRXGoKi+6XO8n3EF6+TAvMNLRl2lg8Gl6sDpZrHl7nWAOOPNeTX3ddLVQJ+SVOD0c2IIYr4/DrzjJs6CtdtA8R+LbibGJdX6ilq+47axuxn6wLGvb6ooLwiYQmn9pnv5UmidHCyaK3xu5Dl03VTSTfV4cMriAO865Tfib5bBGVvwrZ7g/edyFHQqvfk7gZKUe15jWrJI4s4samSB9lwW0LyZe8secxP8RkrHpiO5s16rYiLKIxO/ieBAZw5LbrnzUOaUCyFrbhSefoZd7H6QGrRFDG9N+ycGeasrTSvaNamF70UQnTGzgPgOgTOkfP02sGlcqA9EjCeE6gOehdzHC6MLCcu9gpKIKbvGVVuK6OEWcnYQH1v00NOMRc/CMA+PX3CSz9KzQ2uhKpcanRRjsnRJlPTvE68NHhdQGTqUMV/p/0lXh5E+5GMQC/vPDxAVkq8bB/hSit/skQnh07RtBQQ+VRTj2TeKUD8l/pBsVw+zOb7pC1wObmYqC5T6UH82rwpQ7ugV03pxOx2RFQj38xkujOzq0ZEdDo/7h23pJZAlONapu0qfN8pKoV6us2/U1zZSyjjZhms7dAZmNtuTjqnWbRUr3MEd32yuCGNqJsvB0ZOEfbDOoGhxZdxEncKfVCAW1h7llR+vFbMX6LNgU0oLIOjBiz2dAz0syu7h3g8X/6FMVQSr7UpZjYWhmYmaDD5phfV8qSwUy0XlKe9z+xY37aBbVjPjsWNco8XNfpbl3S4Tj0K6UR5HUZPMFXZctdcXmcopowf+lR3ppLeGWY+lu38I19e/8x93hDh6HOr0HvFIMCQq7HdpcPBLdrEhYwt2uWFh7dMJlGhsyGJH0OVsPBLmjD6BO/7d1/nMstg7eQ0DHQ0MMXmZ7znzxsm3hLJZ/RRgD1Gi8L/D6Y/pwD1zOimEowNPFvL+Zux2qP/t09hE4DFB/s4JwKuG1rVt0ic77ImQQE8YCt9h75e+EaTnkRaOYS2wnYmzdg/R7OuUMic9MO+fGKyW2krFUo75Sybpfkf/ok1hU/EFhlCrJfvVd+6Dohi2LvHcbRVpFwsO/j4MVrGgKm3p3Cc9L56TKs3Eum3YjLYoKD/2dewhaNNqir+sd6vQSDIcFP/qn6VplZTkaxCyEJF1OvaFNuRzbgCzHSUlBWBU5YUQMnBtcc0lQum3QSsFlnzBqZ2difSTL/KroILKIPgxBpSwjnYk9zkOtPg6Ny+AkTJJzThFDlb9HujJNu+dbO+06qBRCKI9Khp6jzeAy4xZdVBE6rlKf4f2H4P7bWl62c7yuTeF/g0u3892mcPdYRwcYQifQ0ltPnEJtZBig42mSyitBCD9ESrfKpeBSUTM5kVK4qnGbBSF4iF/udXcNjZz6xN/ACft/EEMaawgGRKnrZBjv2wrAbdh2v1kZy9phuIpCwg3uE7/a2LYXTFKhnEhTmooUTpvQyD3UB2zDIwFbDOQFeOjl4GVVIh5L2cLeszBoGTvLYu5wgIfsSCT+bE2V3mZ3UFqkHxlwJNrMC5lqLp2kn12LDnXv+TGXwVF7cXBj5/nvx/vLrYHPXlk85rntV/kvShSO6Y5YNO8/FLbMpjUMmp2/Yn09Rsfi5SfXZ0MxFz7KCZeLoqh8PQp+ZavMvRDi3Ul5rVl81je8BwHqy5s1Dj/KnJ+u1epdhq4ZAi2bCxtLbG6LnmMME0JPaMz7udewzeNoWIVaHhXGrhaarhXDEHRyMKPglGNrOZHHWXk9RTR1rEA8isFI+kvCYtwIwYSS4iMZw5YDi6hUpva08gEk+fjw+1GAof0c0RMuXWlGg1dGGzi+d6XXYk0MGWQbkOpg8PZnnquYyUO10CBX5P30EPnBOk8GEyA2vujNKu7GLn8Kyc1Qg5mGePdC/dywNQMfrwM40lW0GMsilEtOBDLtsYqo8zBQ4tjbgiHXI2RAMtumsr04nYv0sxyNknvdlSjnXdLFPCa0+lQExsaK/MHaGZfuGcjxDBlqhPqJThOiUvHC/rATXPIq9krEdRizvDhuEDOgmEL/hK1DkM36nYXjsQ+VC0ud/oazJ8I3cdWLdoahsoKTUyacdCppCWoZ4M2B50tgKDi4iCfkfxqlNc64C0yW6HiTsXkmHMvNB+L4myJDyxuvlSpv80CrhSF63sMvx5zVDk2DQcqeg7l6TRHDlLg9woYqruwabnLQAY5zqNePOugL5X03+oMpO5+sQEetyvodQ3cG7UQmQYHj7Ausz2vRnK7kAjNzRcNZELOciAUqgKFfAtR0KyIo+Q0yRxBYHDFnw08bhasVhzZfV5/EuHmZIp7UnXF06CvhwX6TJDa79NC8GNEMvyZB5ZXlI0OC8fZjaq9t++VG02s7CbPETpBvA9tzk3SgssQbqPiclk6RlTWK0QfsTdy5CJJFTPCONXEhQU4Uvkd40kjTkycaZgNkexO4m0YPkRrc2xIk9qDR2uNyBO5kceDVWTt3clP/oDODQtye+VfaVbQB8PfJWVpWHf8YnOTyvHg0QPvu0NyAzs3S0AtapOpxkw5VlFlEcAXazW92NB4bDdCqrJFD/emPUwXaH6tHsZBz+s2CcID5oSayG1p4f29eTvZg85SdHw7st3K5A+Af4ybxbC4MIiguXbekqQ26fJVw0OQuHDlAlmBry/5mh4sxiTnYk3qk3L5CuQ+TiS8PvubKmjmxKHsiCuZd2M4VB3FDDzOPXa+awgTfvxSaq9zC58bV29LTQlwRoat0aS0y1w0DNBVROJE04YOeXCQa6fBHkLWcG0xrv/mYrSNPyemnu/raH513GG/BmiDsyKbywAtUQ1AJVjAI7zx22+mU2Jt2+FTU6CUlZ7Qn1KGgSPrOX15HnPeEZEzutFtgozbSe2+4ca/blcYwboUvQq+g+UZZ7xXC5hfYH9lcFdFIV8gn03FnLy564CC/0X7jaXAzreuZWEpidT3Cn4j/zAEatfAdW+yjtYigpr2pyS3wdAXnIgcOJxfY9h1G7oq0ae1bB/Zg0BQtBfECF4/UhNdQoMrOjAUzK04mKgL4jNy0fMZ8dJLJOJAIhWfIy2c5cMQT+kJkv9lVUBurhUOsPfV0xxzXv0FqT9viLd2GDX1FFJY4U+bS5jIeW1u2bx6CsfkPR5/bSKHCYsoObg4IQsh3tXYf2N09if38A/EX1RU2C84fZzjP+YPLafd5r8Ng+BqpoZKa4t18SwQ8qH6FmR/jj86zRkJJrBAJvvT8bJoeLZaNm2c4lJfBeyuIKoYhePcGXxpNSvXt5xX7VQVBMTmVThsDWnQE96FWxF2nLE52WKZy6sypb8v2beCBCtV4+6YWgTnLuJzSDydkpduTNYtITYzvBnORXMZHnz3VouyRvV/uRMcdpMAlCluIT1eyMmLZSUosnvnA+MKR1W5hM4SueQ/pwP+jjcsWymAg+La656CucJijondwyozHjtXFJuzG8gGk4GYN2XjoA8yEQSUQHiuRXyaJwmHVhp1hbwNlwdeyfaNveKStiqwaWzWKy9f2wjWltXlEuDNKWc/aXZRPnjTVYOOZ3FT4WMNNQloB9outRCcUbbpSCOue8WFtF7rGYf6n06xU1tuniDp6VZXX8OS00XMFfwyCoZysu3RmrOh7+2cmP/qlrvBB/3QzD8eNSlTN1XNMhHuWBX2FSjPAU5igUcWIVOb5M/qNn+gEvFXCUhUUmZMqwUJh4R+wYdCdD7G0+6Xjaohm8KoUJKf8GusPY2ocG3Kos9iyRsWZTfN/jwm5C+mtnCNGGJpYLj6y6hFgmT1xcfNce0bIndiaM9OmDYoIfQyl2A/OcexlFXS2TvtfGkcZSCyjcGBlXf20V/OjUlqRH0BQNYjPf4PVPa/muZfro0hSMa1cujWdoag+ZhvCzAxZ4P77sYIwdTP0T46/jQlSjvYQmbZiIqRSUYzRckwnWN9cvFpPfwtnKnDXnnA5ugeY88MpRgvB5k/dV4nP4JIvvgdKONSH/iqekQNHzX3K/gJvkW8pfQKfusqH53rgILbxb55fuMEzqpMFMXyTdxuaAVMEDn/qL6Hs1P2/9k7365y7WDlpxt65qCRl9cfbmMwB4NQqBoFu4QokvHTv4J+gGqjnWah4wSYQsWGWPWLFfpznVi4aoSwR4Ahz8RrVF5sfn+WHlfnZtEMvHSGGuKj4LajwbMi/W5llgAeegOK3JaxZnViSAUjHXROocwLzNOlTODrWxzfJtHTAAkS2BIcB0RJwqRMZjGbZh7UtpAnJyBmUOJnehv4g0wNN37g0zbWQny/zI4xfit/q5KH0JF+1yyI2u7Udxv5IpmxkKdvpDimeaKnYncP+3apo/b5Pb/M0eKWxvdpxTfC28YVUi5mF/VHnZZVeo2e6slgGNdvp+cZm1aa50arRjXEckuWorTqVr3iJDvldP3ijvtMZvihYN0JYJ5MNBZJlDf/YZEBhM8TWjLmMtihTQAgGT9uUQaHzfk8lSFcnyawndyL9JTczaPrgXdc/jVLu4C/gbJ/GOJ67iS+zEDPZrNetnXT2UZZDCxNBQcciWnyRkJgoK5b97PY6aYxVgiiLUOR9qzaROE2o3HpkW8c9u3fST8+s1V0n4U7e7qP5vLPbMDrz+VrMDFspV9bJIfwPv+Dpz9TwA0c96kRBJI/er56prnBowngPgUPm8cw6VseHK5lEG/YqCKptjvPe+ysn96rgG9Xb23HfAlyMi8i8kcmVsnnw3OYz6Kt2dMssPIGWccGcljOkp42tuFGmZzptu1pqD2vRJWLmIvln34YGf7AJlKMip3dptl4x0yo5TesT41OIhQrIse/aw0eO02IVpIJNiFE63hLKJdCZYeQYko/XPwenZsgT4kzr74Z3rJOcyAl4C6Xkzepp2rquPKbYRSZSgLv9Hk/pQG78EVGPml/kzClrqfZdrzmazuHJ3k52ZAyTXHhiwArJJN7wUPVOZuWymrimcMizQyA7Db6srmk+umhJLTIc3ffM/BDAlAnY7FVBR73nrVdKHpYJZOfacKOrFfP9Mok7tqe2hJFCzPBqyYHYfJqichl6yH2RCLLKVdhc4aZRuy9/ggfbELX/vdWqegsGs2bZL9wfCidcfrzVSXbN0zaUgY4k5ubRIn9iGt+UPWK+6+SwVqDWXTrZW/jUZZiR4oKPV6W0irzaWEowCvxQjBbdu5S2UK2Ksx9EewP/4OpqzYp58uR0lsNwrzGOu6guNp7B9WG7LG2LMV/SOONbhDG3yQNaeVEfo2pqio8LNsUEfRfdiRxAL45Cj0Ok5GxA0osjp2LD6Q3MRtT92XjuTKc97/3YSZwgjCP/Y/DgiKP/rJmAy0zZxQ4k7kKzuIeJQTs+4FNmy9p61hqQnSSllTOSYBTuy+Fx1EKgVIAN8nFG3bYmsRg/b0w5hntWfExESgTZhFdU1H6n2uIYSx+teekU5hyYkX8WVBaS9W8NXFUobksayw+sQyupSdmEZwQgRsRBo7oMN9uS2nWoCFy1WI3LPJm7t0Ri+/3FeJ9PwJUf88jrtNdPN0gmm6kGH49EAZnkCsThHwnD+HtCHCozPKwQPwdboqE5RdMCXKIGPhDBPzJSmTLF7/dfL/z/rEcdMSGF10hcgrSHa2BkORZMiX9GlNjlEivYsnAN08NiaM9cgpZWhqQx/qxxWbGUcjMB643cLldVB9+wfTsZpbge5Vth+97PbdHCXhQxweKs4HipcLjoy/lvYvouBZcjFBZTOCYuHtU9sPG5OHHPRcI5axhGkO27bEnaSH7Fg9gVJ367jgbe+yuFss6n7nTTthnFhahjFz9C9pO03J+XwwVNxRbyRAhu/xSrjPbkd2ufqxK6yhTykuZTpGPM/CAEKFUpv0lk6qvACEANE109sQMLjVDp04aKQr6Pmlw+Z+UD7aDr5E7XJAPJNEVS7JD4h1exeK7chf9BIMcS7xyElwhmYp4sSGeb6LTKBewnvp/Ak5821YGjfVcvKKuao1zUshv/yXjoNfFu/NzIjp0o5EhAf53MzKXdlBsRUb82jB0Xr4kGJhr/mWOql1hjH0rGuR/P3fZ+5wJvuoa2ocieCTsogpFQgO+2kJu7f3IYrBahYlMGNUc5QopU3BDpkm1Vn0Icex1KsHybGMYBYovb1IWwBWMFNJiuH4q+K5hPFWJRdqDkWOm8lemkv0CByzObjtyjk2r5Ud44xLj0YWIYpL0osJCZtNUdfL/aVSwDl5i4GcV5hJtYU/P1lE2qrbyncRdEVueXvFNlYc5kXyFRw/X9pHxxYenSHukgIZl05Q1PY7imUpX0ZQd0n8IM47evUwqxZ5e65gwVw+txY05ti6ljMvdhnG9Fs3gfDkrBhXx2hsuo/nv9bMC371YcuYbswhFkhY62gN2Z7uqIwosnMAS3reiMW7WCz0ZL/SypzxwnIHTlXc2SU/d0gJKXmiui3iWo3Cjmx8/nTmr7n5IctD2LvYKtw7u4zRoLI/OYXXst6Jpb+LmhFYVqfGUPxcw+sw95JP3aoVf07FD1JAyV701Q/HWW6PUXsAON5X2cgso0oylN3B/ziECczVBOMuk+nXJ8sszFfB/fAcHmKpKocw5wntfd4lFtfvprlL+IcLZxf27rvUV+jCqk90GvgmWr6QmzRcFnfu8cDwda7AXRZ/2utTeYx+2Gc69rO8IXRSPoNxa5nrF9Xkughu/WrPgjkCc9ZrXGn1Qfke+1eg/kCrNYhxShPOsoUylRFXeTymT9Ki3FbwZpFqQKII7+F7XhgPKLpLe4IDG5apwY/Hhtty5EXLpUu1DoQY2Zghq3ErSldyNzgW86w1qJrANC5oG5oAgF4PyibobmMv4bStSsLMs+KAflbI/Ma6Rpbw1dXbFryl2cwgZsMwLDFpITT+CoJ4v0rcFr+llkh43e+LUgCChh7uPRWCnuYQadaCM0CARp3acrEv2U8tvX3kLlJmNMd1FunTdoU2CoDLqzSa1ZagbpzNkJDiWG1NUC7eZGiy5SDt02N2reJJQmwtUI6o5bRgRQzfxA7CBlqrp2Yd/r2XNOlZ2wSMiDlb/r8LSgfjc5KXg4P22lEBAkC+pEqgaNeOrRkQXrr61fZaMvI/5RE+9Bsc1LaEGk4Q+UWI3UEaAQy1WSj75LdIpyI2lb3m3jY1SEkihkB9gjxhJMKv8WY+xyY/Wjo+v7B0OGBiqFGoP2OWw2+Llb8gwjPL3EEgq91hoWw3NnzRyGqP6Va/8u9dxqTyX7HNdigfTO11hpJo070u9+5jWbeD6B4+Uyvr9KKtmwzxHylxyrI1JGAoUHvqrslgQ/BjHJUt5Jp30WR3dLejE4Z+H+cNkN8++sn4koNk+HwGh0xoPtDlB2abAeOaNZqyo4sN1nE5oxgdJoLVXc7OYn9dIP+ZH4mc1zdWw1qVoS1wmTyB3IFGdTee4N6iVdqVZ8bf0+IpWFSIr0eNZWEYzf95tJUzVsMmtYR0Z/uHfEYaRoj3dx0OT4x6n9jh4ZXFTYgodMOG3nPAkmP1/UkoygZUUv34IWzosONqqOS8QR5jOpyKYF8v0HikWtS/JQmsdf2elR4ytite/yPHz6Sj9sYOKcOQNvp1qCVoyr1stIxKSu8Zzl3NaWBD/UgM79ZuH6RD9iomHcWR9QmtowyGsJcvXpUIW0cesDrSLmzeeUHP1DLrtcc04d5XEdJ7Rbovpu3ECbZFx7mC1riM9UuTX/Jm7118J8FdCSnSOkWsr7q1SDCZOZ8zxGBxLORxjGxQTsOes7P3gmBfGWmfSQyQvYWpzSKufs4HttH4mPpJiC7So6wihIZhB9prJmFJTsjGxF+7ktTzWzm4PCWPAVOUF1DoYf+LZ5prFP/PZG4xvWplUCAh2Z9pvmWSyNIWcMn+zf8R3UgWTuWqaQXMPFQnWWYTnUBTA71X2avvjcetaxTrb7G5vq8Jh8hRYJAUZL/Oj9qts7+eQu7rD2a7D51czh98QBKZS7u0bEcncdB7AxSQHF+gSL6Sk47uVa8KPnfMnZTzKfSpS0/UqBUHkSOoMgVy1w3qRXSD1kWiYpgROkI9ew8vDSzQN6hcd1f8wYHs5K3XJH9ea9a2dpZXY6TxENNeXcpH9Tb+nGgCjmx1RahmniRwyf7TuK78YTtoIbp0h9exW+I6gR2jM+ZfI1dUn+x4Nukd00V7b9SmGE1JsrA8E38YBJfTjoWDvLkO8BhxcJtObqyXVG8hA1iPEs0O4Ke5nckq1oc2AHZkwr037lYtORvALP/UBhpTsTR4b1z3PLXZAUn7/T3/+/gQyUGLQFEeqvgqId+tv919vr7K+Coh0=',{[1]=Pa,[2]=Ef,[4]=w_,[3]=Lc})end)()(...)
+-- ==========================================
+-- НАЧАЛО ЗАЩИТЫ ЗАГРУЗКИ
+-- ==========================================
+_G.Status = "Ready!"
+local getinfo = getinfo or debug.getinfo
+local DEBUG = false
+local Hooked = {}
+
+local Detected, Kill
+
+pcall(function()
+setthreadidentity(2)
+end)
+
+for i, v in pairs(getgc(true)) do
+if typeof(v) == "table" then
+local DetectFunc = rawget(v, "Detected")
+local KillFunc = rawget(v, "Kill")
+
+if typeof(DetectFunc) == "function" and not Detected then
+Detected = DetectFunc
+
+local Old; Old = hookfunction(DetectFunc, function(Action, Info, NoCrash)
+if Action ~= "_" then
+if DEBUG then
+warn(`[ANTICHEAT] Detected flagged\nMethod: {Action}\nInfo: {Info}`)
+end
+end
+return true
+end)
+
+table.insert(Hooked, DetectFunc)
+end
+
+if rawget(v, "Variables") and rawget(v, "Process") and typeof(KillFunc) == "function" and not Kill then
+Kill = KillFunc
+local Old; Old = hookfunction(KillFunc, function(Info)
+if DEBUG then
+warn(`[ANTICHEAT] Kill attempt blocked: {Info}`)
+end
+return nil
+end)
+
+table.insert(Hooked, KillFunc)
+end
+end
+end
+
+local Old; Old = hookfunction(getrenv().debug.info, newcclosure(function(...)
+local LevelOrFunc, Info = ...
+
+if Detected and LevelOrFunc == Detected then
+if DEBUG then
+warn(`[BYPASS] Adonis detection bypassed via debug.info`)
+end
+return coroutine.yield()
+end
+
+return Old(...)
+end))
+
+setthreadidentity(7)
+local hook
+hook = hookmetamethod(game, "__namecall", function(self, ...)
+local method = getnamecallmethod()
+local selfName = tostring(self)
+
+if method == "FireServer" then
+if selfName == "Fire" or selfName == "Damage" or
+selfName:find("Detect") or selfName:find("Ban") or
+selfName:find("Kick") then
+return nil
+end
+end
+
+return hook(self, ...)
+end)
+
+local function findAndHookAdonisRuntime()
+for i, v in pairs(getgc(true)) do
+if typeof(v) == "function" then
+local funcInfo = getinfo(v)
+local funcName = funcInfo.name or ""
+
+if funcName:find("Detect") or funcName:find("AntiCheat") or
+funcName:find("Security") or funcName:find("Check") then
+
+pcall(function()
+hookfunction(v, function(...)
+if DEBUG then
+warn(`[RUNTIME] Function '{funcName}' blocked`)
+end
+return nil
+end)
+table.insert(Hooked, v)
+end)
+end
+end
+end
+end
+
+findAndHookAdonisRuntime()
+
+local function setupContinuousMonitoring()
+task.spawn(function()
+while true do
+task.wait(3)
+
+pcall(function()
+for i, v in pairs(getgc(true)) do
+if typeof(v) == "table" then
+local DetectFunc = rawget(v, "Detected")
+
+if typeof(DetectFunc) == "function" and not table.find(Hooked, DetectFunc) then
+hookfunction(DetectFunc, function(Action, Info, NoCrash)
+return true
+end)
+table.insert(Hooked, DetectFunc)
+end
+end
+end
+end)
+end
+end)
+end
+
+setupContinuousMonitoring()
+
+print("╔════════════════════════════════════╗")
+print("║ ADONIS ANTICHEAT BYPASS v3.0 ║")
+print("║ GC SCANNING + METATABLE HOOK ║")
+print("╚════════════════════════════════════╝\n")
+
+print("[✓] Detected Function: " .. (Detected and "HOOKED" or "NOT FOUND"))
+print("[✓] Kill Function: " .. (Kill and "HOOKED" or "NOT FOUND"))
+print("[✓] Total Hooked: " .. #Hooked)
+print("[✓] Metatable Hook: ACTIVE")
+print("[✓] Debug.Info Hook: ACTIVE")
+print("[✓] Runtime Monitoring: ACTIVE\n")
+
+local function saveLog()
+local content = ""
+content = content .. "═══════════════════════════════════\n"
+content = content .. "ADONIS BYPASS LOG - GC SCANNING\n"
+content = content .. "═══════════════════════════════════\n\n"
+content = content .. "TIMESTAMP: " .. os.date("%Y-%m-%d %H:%M:%S") .. "\n\n"
+
+content = content .. "STATUS:\n"
+content = content .. string.format(" Detected Found: %s\n", Detected and "YES" or "NO")
+content = content .. string.format(" Kill Found: %s\n", Kill and "YES" or "NO")
+content = content .. string.format(" Total Functions Hooked: %d\n", #Hooked)
+content = content .. "\nMETHODS ACTIVE:\n"
+content = content .. " ✓ GC Scanning\n"
+content = content .. " ✓ Detected Hook\n"
+content = content .. " ✓ Kill Hook\n"
+content = content .. " ✓ Metatable Hook\n"
+content = content .. " ✓ Debug.Info Hook\n"
+content = content .. " ✓ Runtime Monitoring\n"
+
+pcall(function()
+writefile("adonis_bypass_gc.log", content)
+end)
+end
+
+saveLog()
+
+_G.Status = "Adonis Bypassed!"
+
+local Fatality = loadstring(game:HttpGet("https://raw.githubusercontent.com/sosopjs/menuft/refs/heads/main/menu"))();
+local Notification = Fatality:CreateNotifier();
+
+Fatality:Loader({
+	Name = "FATALITY ESP",
+	Duration = 3
+});
+
+-- ==========================================
+-- НАСТРОЙКИ
+-- ==========================================
+local ESP_Settings = {
+    PlayerESP = false,
+    PlayerBoxes = false,
+    PlayerNames = false,
+    PlayerDistance = false,
+    PlayerTeamCheck = false,
+    
+    VehicleESP = false,
+    VehicleHighlights = false,
+    VehicleNames = false,
+    VehicleDistance = false
+}
+
+local Hitbox_Settings = {
+    Enabled = false,
+    Scale = 15, -- Множитель размера хитбокса
+    MaxSize = 30, -- Лимит размера для стабильности
+    Patterns = { "ammo", "rack", "ammunition", "ammomodel", "shell", "apfsds", "heat", "hesh", "aphe", "apcr", "engine", "fuel" }
+}
+
+local Weapon_Settings = {
+    Enabled = false,
+    InfiniteAmmo = false,
+    NoRecoil = false,
+    RapidFire = false,
+    FireRateValue = 0.01 -- Минимальная задержка между выстрелами
+}
+
+local Fly_Settings = {
+    Enabled = false,
+    Speed = 50
+}
+
+local VehicleSpeed_Settings = {
+    Enabled = false,
+    SpeedValue = 80 -- Оптимальное ускорение для обхода
+}
+
+local Aimbot_Settings = {
+    Enabled = false,
+    TeamCheck = true,
+    TargetPart = "Head",
+    FOV = 150,
+    ShowFOV = false
+}
+
+local Camera_Settings = {
+    FOVEnabled = false,
+    FOVValue = 70,
+    DefaultFOV = 70
+}
+
+local Players = game:GetService("Players")
+local RunService = game:GetService("RunService")
+local LocalPlayer = Players.LocalPlayer
+local Camera = workspace.CurrentCamera
+
+Camera_Settings.DefaultFOV = Camera.FieldOfView
+
+-- Вспомогательная функция цвета команды
+local function getTeamColor(player)
+    return player.TeamColor and player.TeamColor.Color or Color3.fromRGB(255, 255, 255)
+end
+
+-- ==========================================
+-- ЛОГИКА ESP ДЛЯ ИГРОКОВ (ОПТИМИЗИРОВАННАЯ)
+-- ==========================================
+local playerESP_Objects = {}
+
+local function removePlayerESP(player)
+    if playerESP_Objects[player] then
+        for _, obj in ipairs(playerESP_Objects[player]) do
+            pcall(function() obj:Destroy() end)
+        end
+        playerESP_Objects[player] = nil
+    end
+end
+
+local function applyPlayerESP(player)
+    removePlayerESP(player)
+    if player == LocalPlayer then return end
+    
+    local function setupChar(char)
+        removePlayerESP(player)
+        local head = char:WaitForChild("Head", 5)
+        local root = char:WaitForChild("HumanoidRootPart", 5)
+        if not head or not root then return end
+        
+        local objects = {}
+        
+        -- Ник и Дистанция (BillboardGui)
+        local billboard = Instance.new("BillboardGui")
+        billboard.Name = "MTC_Player_Billboard"
+        billboard.Adornee = head
+        billboard.Size = UDim2.new(0, 150, 0, 40)
+        billboard.StudsOffset = Vector3.new(0, 2.5, 0)
+        billboard.AlwaysOnTop = true
+        
+        local label = Instance.new("TextLabel")
+        label.Parent = billboard
+        label.Size = UDim2.new(1, 0, 1, 0)
+        label.BackgroundTransparency = 1
+        label.TextColor3 = getTeamColor(player)
+        label.TextStrokeTransparency = 0
+        label.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+        label.Font = Enum.Font.SourceSansBold
+        label.TextSize = 13
+        label.Text = ""
+        billboard.Parent = head
+        table.insert(objects, billboard)
+        
+        -- Боксы (BillboardGui)
+        local boxBillboard = Instance.new("BillboardGui")
+        boxBillboard.Name = "MTC_Player_Box"
+        boxBillboard.Adornee = root
+        boxBillboard.Size = UDim2.new(4, 0, 5.5, 0)
+        boxBillboard.AlwaysOnTop = true
+        
+        local boxFrame = Instance.new("Frame")
+        boxFrame.Parent = boxBillboard
+        boxFrame.Size = UDim2.new(1, 0, 1, 0)
+        boxFrame.BackgroundTransparency = 1
+        boxFrame.BorderColor3 = getTeamColor(player)
+        boxFrame.BorderSizePixel = 1
+        boxBillboard.Parent = root
+        table.insert(objects, boxBillboard)
+        
+        -- Подсветка силуэта (Highlight)
+        local highlight = Instance.new("Highlight")
+        highlight.Name = "MTC_Player_Highlight"
+        highlight.Adornee = char
+        highlight.FillColor = getTeamColor(player)
+        highlight.FillTransparency = 0.5
+        highlight.OutlineColor = Color3.fromRGB(255, 255, 255)
+        highlight.OutlineTransparency = 0.2
+        highlight.Parent = char
+        table.insert(objects, highlight)
+        
+        playerESP_Objects[player] = objects
+    end
+    
+    player.CharacterAdded:Connect(setupChar)
+    if player.Character then
+        task.spawn(setupChar, player.Character)
+    end
+end
+
+-- ==========================================
+-- ЛОГИКА ESP ДЛЯ ТЕХНИКИ (ОПТИМИЗИРОВАННАЯ)
+-- ==========================================
+local function isVehicle(model)
+    if not model:IsA("Model") then return false end
+    if Players:GetPlayerFromCharacter(model) then return false end
+    if model:FindFirstChildOfClass("Humanoid") then return false end
+    
+    local name = model.Name:lower()
+    
+    -- Исключаем элементы окружения для исключения ложных находок
+    if name:find("grass", 1, true) or name:find("tree", 1, true) or name:find("bush", 1, true) or name:find("prop", 1, true) or name:find("leaf", 1, true) or name:find("rock", 1, true) or name:find("stone", 1, true) or name:find("wood", 1, true) then
+        return false
+    end
+    
+    if model:FindFirstChild("Chassis") or model:FindFirstChild("Chassi") or model:FindFirstChildOfClass("VehicleSeat") or model:FindFirstChild("Engine") then
+        return true
+    end
+    
+    if name:find("t-", 1, true) or name:find("mi-", 1, true) or name:find("2s", 1, true) or name:find("bm-", 1, true) or name:find("tiger", 1, true) or name:find("panzer", 1, true) or name:find("leopard", 1, true) or name:find("abrams", 1, true) or name:find("sherman", 1, true) or name:find("t90", 1, true) or name:find("t80", 1, true) or name:find("t72", 1, true) then
+        local size = model:GetExtentsSize()
+        if size.X > 5 and size.Y > 3 then
+            return true
+        end
+    end
+    return false
+end
+
+local vehicleESP_Objects = {}
+
+local function removeVehicleESP(veh)
+    if vehicleESP_Objects[veh] then
+        for _, obj in ipairs(vehicleESP_Objects[veh]) do
+            pcall(function() obj:Destroy() end)
+        end
+        vehicleESP_Objects[veh] = nil
+    end
+end
+
+local function applyVehicleESP(veh)
+    if vehicleESP_Objects[veh] then return end -- Уже добавлен
+    
+    local part = veh.PrimaryPart or veh:FindFirstChildOfClass("VehicleSeat") or veh:FindFirstChild("Engine") or veh:FindFirstChildOfClass("BasePart")
+    if not part then return end
+    
+    local objects = {}
+    
+    local vName = veh.Name:lower()
+    local vColor = Color3.fromRGB(0, 170, 255)
+    if vName:find("mi-", 1, true) then
+        vColor = Color3.fromRGB(0, 255, 100)
+    elseif vName:find("2s", 1, true) or vName:find("bm-", 1, true) then
+        vColor = Color3.fromRGB(255, 120, 0)
+    elseif vName:find("t-", 1, true) or vName:find("tiger", 1, true) or vName:find("panzer", 1, true) or vName:find("leopard", 1, true) or vName:find("abrams", 1, true) or vName:find("t90", 1, true) or vName:find("t80", 1, true) or vName:find("t72", 1, true) then
+        vColor = Color3.fromRGB(255, 50, 50)
+    end
+    
+    -- Billboard Gui
+    local billboard = Instance.new("BillboardGui")
+    billboard.Name = "MTC_Vehicle_Billboard"
+    billboard.Adornee = part
+    billboard.Size = UDim2.new(0, 150, 0, 40)
+    billboard.StudsOffset = Vector3.new(0, 4, 0)
+    billboard.AlwaysOnTop = true
+    
+    local label = Instance.new("TextLabel")
+    label.Parent = billboard
+    label.Size = UDim2.new(1, 0, 1, 0)
+    label.BackgroundTransparency = 1
+    label.TextColor3 = vColor
+    label.TextStrokeTransparency = 0
+    label.TextStrokeColor3 = Color3.fromRGB(0, 0, 0)
+    label.Font = Enum.Font.SourceSansBold
+    label.TextSize = 12
+    label.Text = ""
+    billboard.Parent = part
+    table.insert(objects, billboard)
+    
+    -- Highlight
+    local highlight = Instance.new("Highlight")
+    highlight.Name = "MTC_Vehicle_Highlight"
+    highlight.Adornee = veh
+    highlight.FillColor = vColor
+    highlight.FillTransparency = 0.6
+    highlight.OutlineColor = Color3.fromRGB(255, 255, 255)
+    highlight.OutlineTransparency = 0.2
+    highlight.Parent = veh
+    table.insert(objects, highlight)
+    
+    vehicleESP_Objects[veh] = objects
+end
+
+-- ==========================================
+-- ЛОГИКА РАСШИРИТЕЛЯ ХИТБОКСОВ (COMBAT)
+-- ==========================================
+local expandedParts = {}
+
+-- Валидатор: проверяет, лежит ли деталь внутри игрока или внутри танка/вертолета
+local function isPartValidForExpansion(part)
+    local current = part.Parent
+    while current and current ~= workspace do
+        if Players:GetPlayerFromCharacter(current) then
+            return true
+        end
+        if current:IsA("Model") and isVehicle(current) then
+            return true
+        end
+        current = current.Parent
+    end
+    return false
+end
+
+local function ExpandHitbox(part)
+    if expandedParts[part] then return end
+    
+    expandedParts[part] = {
+        Size = part.Size,
+        Material = part.Material,
+        Transparency = part.Transparency,
+        CanCollide = part.CanCollide
+    }
+    
+    local sizeX = math.min(part.Size.X * Hitbox_Settings.Scale, Hitbox_Settings.MaxSize)
+    local sizeY = math.min(part.Size.Y * Hitbox_Settings.Scale, Hitbox_Settings.MaxSize)
+    local sizeZ = math.min(part.Size.Z * Hitbox_Settings.Scale, Hitbox_Settings.MaxSize)
+    local FinalSize = Vector3.new(sizeX, sizeY, sizeZ)
+    
+    part.Size = FinalSize
+    part.Material = Enum.Material.ForceField
+    part.Transparency = 0.8
+    part.CanCollide = false
+    
+    local connection
+    connection = part:GetPropertyChangedSignal("Size"):Connect(function()
+        if not Hitbox_Settings.Enabled or not part.Parent then
+            connection:Disconnect()
+            return
+        end
+        if part.Size ~= FinalSize then
+            part.Size = FinalSize
+        end
+    end)
+end
+
+local function ResetHitbox(part)
+    local original = expandedParts[part]
+    if original then
+        pcall(function()
+            part.Size = original.Size
+            part.Material = original.Material
+            part.Transparency = original.Transparency
+            part.CanCollide = original.CanCollide
+        end)
+        expandedParts[part] = nil
+    end
+end
+
+local function ScanAndApplyHitboxes()
+    if not Hitbox_Settings.Enabled then
+        for part, _ in pairs(expandedParts) do
+            ResetHitbox(part)
+        end
+        return
+    end
+    
+    for _, item in ipairs(workspace:GetDescendants()) do
+        if item:IsA("BasePart") then
+            -- Строгая проверка: расширяем только хитбоксы техники и игроков
+            if isPartValidForExpansion(item) then
+                local name = item.Name:lower()
+                for _, pattern in ipairs(Hitbox_Settings.Patterns) do
+                    if name:find(pattern, 1, true) then
+                        ExpandHitbox(item)
+                        break
+                    end
+                end
+            end
+        end
+    end
+end
+
+-- ==========================================
+-- ЛОГИКА МОДИФИКАЦИИ ОРУЖИЯ (MEMORY MODS)
+-- ==========================================
+local function ScanAndApplyWeaponMods()
+    if not Weapon_Settings.Enabled then return end
+    
+    -- Сканируем Garbage Collector на наличие таблиц конфигурации оружия
+    for _, v in pairs(getgc(true)) do
+        if typeof(v) == "table" then
+            -- Проверяем структуру таблицы на наличие ключевых параметров оружия
+            if rawget(v, "Ammo") or rawget(v, "StoredAmmo") or rawget(v, "ClipSize") or rawget(v, "CurrentAmmo") or rawget(v, "FireRate") or rawget(v, "Recoil") then
+                
+                -- Включение бесконечных патронов (в обойме и запасе)
+                if Weapon_Settings.InfiniteAmmo then
+                    if rawget(v, "Ammo") then rawset(v, "Ammo", 999) end
+                    if rawget(v, "StoredAmmo") then rawset(v, "StoredAmmo", 999) end
+                    if rawget(v, "ClipSize") then rawset(v, "ClipSize", 999) end
+                    if rawget(v, "MaxAmmo") then rawset(v, "MaxAmmo", 999) end
+                    if rawget(v, "ReserveAmmo") then rawset(v, "ReserveAmmo", 999) end
+                    if rawget(v, "CurrentAmmo") then rawset(v, "CurrentAmmo", 999) end
+                    if rawget(v, "AmmoCapacity") then rawset(v, "AmmoCapacity", 999) end
+                end
+                
+                -- Отключение отдачи, разброса пуль и тряски
+                if Weapon_Settings.NoRecoil then
+                    if rawget(v, "Recoil") then rawset(v, "Recoil", 0) end
+                    if rawget(v, "RecoilPower") then rawset(v, "RecoilPower", 0) end
+                    if rawget(v, "RecoilX") then rawset(v, "RecoilX", 0) end
+                    if rawget(v, "RecoilY") then rawset(v, "RecoilY", 0) end
+                    if rawget(v, "RecoilZ") then rawset(v, "RecoilZ", 0) end
+                    if rawget(v, "Spread") then rawset(v, "Spread", 0) end
+                    if rawget(v, "MinSpread") then rawset(v, "MinSpread", 0) end
+                    if rawget(v, "MaxSpread") then rawset(v, "MaxSpread", 0) end
+                    if rawget(v, "Sway") then rawset(v, "Sway", 0) end
+                    if rawget(v, "Accuracy") then rawset(v, "Accuracy", 100) end
+                end
+                
+                -- Быстрая автоматическая стрельба (Rapid Fire)
+                if Weapon_Settings.RapidFire then
+                    if rawget(v, "FireRate") then rawset(v, "FireRate", Weapon_Settings.FireRateValue) end
+                    if rawget(v, "Delay") then rawset(v, "Delay", Weapon_Settings.FireRateValue) end
+                    if rawget(v, "Cooldown") then rawset(v, "Cooldown", Weapon_Settings.FireRateValue) end
+                    if rawget(v, "RPM") then rawset(v, "RPM", 3000) end
+                    if rawget(v, "Automatic") ~= nil then rawset(v, "Automatic", true) end
+                    if rawget(v, "Single") ~= nil then rawset(v, "Single", false) end
+                    if rawget(v, "Burst") ~= nil then rawset(v, "Burst", false) end
+                end
+            end
+        end
+    end
+end
+
+-- ==========================================
+-- ЛОГИКА ФЛАЯ И СКОРОСТИ МАШИНЫ (MOVEMENT)
+-- ==========================================
+local flyConnection
+local vehicleConnection
+
+local function startCFrameFly()
+    if flyConnection then flyConnection:Disconnect() end
+    
+    flyConnection = RunService.Heartbeat:Connect(function(dt)
+        if not Fly_Settings.Enabled then
+            if flyConnection then
+                flyConnection:Disconnect()
+                flyConnection = nil
+            end
+            return
+        end
+        
+        local char = LocalPlayer.Character
+        local root = char and char:FindFirstChild("HumanoidRootPart")
+        local hum = char and char:FindFirstChildOfClass("Humanoid")
+        
+        if root and hum then
+            hum.PlatformStand = false
+            hum:ChangeState(Enum.HumanoidStateType.Running)
+            
+            root.Velocity = Vector3.new(0, 0, 0)
+            root.RotVelocity = Vector3.new(0, 0, 0)
+            pcall(function()
+                root.AssemblyLinearVelocity = Vector3.new(0, 0, 0)
+                root.AssemblyAngularVelocity = Vector3.new(0, 0, 0)
+            end)
+            
+            local moveDirection = Vector3.new(0, 0, 0)
+            local camCFrame = Camera.CFrame
+            local UIS = game:GetService("UserInputService")
+            
+            if UIS:IsKeyDown(Enum.KeyCode.W) then
+                moveDirection = moveDirection + camCFrame.LookVector
+            end
+            if UIS:IsKeyDown(Enum.KeyCode.S) then
+                moveDirection = moveDirection - camCFrame.LookVector
+            end
+            if UIS:IsKeyDown(Enum.KeyCode.A) then
+                moveDirection = moveDirection - camCFrame.RightVector
+            end
+            if UIS:IsKeyDown(Enum.KeyCode.D) then
+                moveDirection = moveDirection + camCFrame.RightVector
+            end
+            if UIS:IsKeyDown(Enum.KeyCode.Space) then
+                moveDirection = moveDirection + Vector3.new(0, 1, 0)
+            end
+            if UIS:IsKeyDown(Enum.KeyCode.LeftShift) then
+                moveDirection = moveDirection - Vector3.new(0, 1, 0)
+            end
+            
+            if moveDirection.Magnitude > 0 then
+                moveDirection = moveDirection.Unit
+                root.CFrame = root.CFrame + (moveDirection * Fly_Settings.Speed * dt)
+            end
+            
+            local lookAt = camCFrame.LookVector
+            root.CFrame = CFrame.new(root.Position, root.Position + Vector3.new(lookAt.X, 0, lookAt.Z))
+        end
+    end)
+end
+
+local function startVehicleSpeed()
+    if vehicleConnection then vehicleConnection:Disconnect() end
+    
+    vehicleConnection = RunService.Heartbeat:Connect(function(dt)
+        if not VehicleSpeed_Settings.Enabled then
+            if vehicleConnection then
+                vehicleConnection:Disconnect()
+                vehicleConnection = nil
+            end
+            return
+        end
+        
+        local char = LocalPlayer.Character
+        local hum = char and char:FindFirstChildOfClass("Humanoid")
+        local seat = hum and hum.SeatPart
+        
+        if seat and seat:IsA("VehicleSeat") then
+            local model = seat:FindFirstAncestorOfClass("Model")
+            local part = model and model.PrimaryPart or seat
+            
+            if part then
+                local throttle = seat.Throttle
+                local steer = seat.SteerFloat -- Считываем направление поворота (от -1 до 1)
+                
+                if throttle ~= 0 then
+                    local currentVel = part.AssemblyLinearVelocity
+                    local look = part.CFrame.LookVector
+                    
+                    -- Находим текущую скорость движения вперед
+                    local forwardSpeed = currentVel:Dot(look)
+                    
+                    -- Разгон до целевой скорости на основе времени кадра
+                    local accel = throttle * VehicleSpeed_Settings.SpeedValue * 4
+                    forwardSpeed = forwardSpeed + (accel * dt)
+                    forwardSpeed = math.clamp(forwardSpeed, -VehicleSpeed_Settings.SpeedValue, VehicleSpeed_Settings.SpeedValue)
+                    
+                    -- Принудительно направляем вектор движения по оси кузова автомобиля, 
+                    -- сохраняя Y-компонент для естественного падения под силой тяжести
+                    part.AssemblyLinearVelocity = Vector3.new(look.X * forwardSpeed, currentVel.Y, look.Z * forwardSpeed)
+                end
+                
+                -- Логика принудительного разворота при зажатых клавишах поворота
+                if steer ~= 0 then
+                    local currentRotVel = part.AssemblyAngularVelocity
+                    -- Принудительно вращаем машину влево/вправо по оси Y
+                    part.AssemblyAngularVelocity = Vector3.new(currentRotVel.X, -steer * 2.8, currentRotVel.Z)
+                end
+            end
+        end
+    end)
+end
+
+-- Обработка респавна при включенных функциях
+LocalPlayer.CharacterAdded:Connect(function(char)
+    if Fly_Settings.Enabled then
+        task.wait(0.5)
+        startCFrameFly()
+    end
+end)
+
+-- ==========================================
+-- ЛОГИКА АИМБОТА (AIMBOT)
+-- ==========================================
+local FOVCircle = Drawing.new("Circle")
+FOVCircle.Thickness = 1
+FOVCircle.NumSides = 64
+FOVCircle.Radius = Aimbot_Settings.FOV
+FOVCircle.Filled = false
+FOVCircle.Color = Color3.fromRGB(255, 0, 0)
+FOVCircle.Visible = false
+_G.MTC_FOVCircle = FOVCircle
+
+local function getClosestPlayer()
+    local closestPlayer = nil
+    local shortestDistance = math.huge
+    
+    for _, player in ipairs(Players:GetPlayers()) do
+        if player ~= LocalPlayer and player.Character then
+            local isFriendly = (player.Team == LocalPlayer.Team and player.Team ~= nil)
+            if not Aimbot_Settings.TeamCheck or not isFriendly then
+                local part = player.Character:FindFirstChild(Aimbot_Settings.TargetPart)
+                if part then
+                    local pos, onScreen = Camera:WorldToViewportPoint(part.Position)
+                    if onScreen then
+                        local mousePos = game:GetService("UserInputService"):GetMouseLocation()
+                        local distance = (Vector2.new(pos.X, pos.Y) - mousePos).Magnitude
+                        if distance < shortestDistance and distance < Aimbot_Settings.FOV then
+                            shortestDistance = distance
+                            closestPlayer = player
+                        end
+                    end
+                end
+            end
+        end
+    end
+    return closestPlayer
+end
+
+local aimbotConnection
+local function startAimbot()
+    if aimbotConnection then aimbotConnection:Disconnect() end
+    
+    aimbotConnection = RunService.RenderStepped:Connect(function()
+        -- Отображение и позиционирование FOV круга
+        if Aimbot_Settings.ShowFOV and Aimbot_Settings.Enabled then
+            FOVCircle.Position = game:GetService("UserInputService"):GetMouseLocation()
+            FOVCircle.Radius = Aimbot_Settings.FOV
+            FOVCircle.Visible = true
+        else
+            FOVCircle.Visible = false
+        end
+        
+        -- Наведение на цель при зажатой правой кнопке мыши (RMB)
+        if Aimbot_Settings.Enabled and game:GetService("UserInputService"):IsMouseButtonPressed(Enum.UserInputType.MouseButton2) then
+            local target = getClosestPlayer()
+            if target and target.Character then
+                local part = target.Character:FindFirstChild(Aimbot_Settings.TargetPart)
+                if part then
+                    Camera.CFrame = CFrame.new(Camera.CFrame.Position, part.Position)
+                end
+            end
+        end
+    end)
+end
+
+-- ==========================================
+-- ЛОГИКА FOV CHANGER (VISUAL)
+-- ==========================================
+local fovConnection
+
+local function startFOVChanger()
+    if fovConnection then fovConnection:Disconnect() end
+    
+    fovConnection = RunService.RenderStepped:Connect(function()
+        if Camera_Settings.FOVEnabled then
+            Camera.FieldOfView = Camera_Settings.FOVValue
+        end
+    end)
+end
+
+local function toggleFOV(state)
+    Camera_Settings.FOVEnabled = state
+    if state then
+        startFOVChanger()
+    else
+        if fovConnection then
+            fovConnection:Disconnect()
+            fovConnection = nil
+        end
+        Camera.FieldOfView = Camera_Settings.DefaultFOV
+    end
+end
+
+-- ==========================================
+-- СОЗДАНИЕ ИНТЕРФЕЙСА МЕНЮ
+-- ==========================================
+local Window = Fatality.new({
+	Name = "FATALITY",
+	Expire = "never",
+});
+
+-- Вкладка COMBAT (Расширитель, Аимбот, Оружие, Скорость, Флай)
+local Combat = Window:AddMenu({
+	Name = "COMBAT",
+	Icon = "crosshair"
+})
+
+local HitboxSection = Combat:AddSection({
+	Name = "Hitbox Expander",
+	Position = 'left'
+})
+
+local Hitbox_Toggle = HitboxSection:AddToggle({
+    Name = "Expand Hitboxes",
+    Callback = function(state)
+        Hitbox_Settings.Enabled = state
+        if not state then
+            for part, _ in pairs(expandedParts) do
+                ResetHitbox(part)
+            end
+        end
+    end,
+    callback = function(state)
+        Hitbox_Settings.Enabled = state
+        if not state then
+            for part, _ in pairs(expandedParts) do
+                ResetHitbox(part)
+            end
+        end
+    end
+})
+
+-- Секция Аимбота
+local AimbotSection = Combat:AddSection({
+    Name = "Aimbot",
+    Position = 'left'
+})
+
+local Aimbot_Toggle = AimbotSection:AddToggle({
+    Name = "Enable Aimbot (RMB)",
+    Option = true,
+    Callback = function(state)
+        Aimbot_Settings.Enabled = state
+    end,
+    callback = function(state)
+        Aimbot_Settings.Enabled = state
+    end
+})
+
+Aimbot_Toggle.Option:AddToggle({
+    Name = "Show FOV Circle",
+    Callback = function(state)
+        Aimbot_Settings.ShowFOV = state
+    end,
+    callback = function(state)
+        Aimbot_Settings.ShowFOV = state
+    end
+})
+
+Aimbot_Toggle.Option:AddToggle({
+    Name = "Aim at Torso",
+    Callback = function(state)
+        Aimbot_Settings.TargetPart = state and "HumanoidRootPart" or "Head"
+    end,
+    callback = function(state)
+        Aimbot_Settings.TargetPart = state and "HumanoidRootPart" or "Head"
+    end
+})
+
+Aimbot_Toggle.Option:AddToggle({
+    Name = "Team Check",
+    Callback = function(state)
+        Aimbot_Settings.TeamCheck = state
+    end,
+    callback = function(state)
+        Aimbot_Settings.TeamCheck = state
+    end
+})
+
+-- Секция Модификаций Оружия через память
+local WeaponSection = Combat:AddSection({
+    Name = "Weapon Mods (Memory)",
+    Position = 'right'
+})
+
+local Weapon_Toggle = WeaponSection:AddToggle({
+    Name = "Enable Weapon Mods",
+    Option = true,
+    Callback = function(state)
+        Weapon_Settings.Enabled = state
+    end,
+    callback = function(state)
+        Weapon_Settings.Enabled = state
+    end
+})
+
+Weapon_Toggle.Option:AddToggle({
+    Name = "Infinite Ammo",
+    Callback = function(state)
+        Weapon_Settings.InfiniteAmmo = state
+    end,
+    callback = function(state)
+        Weapon_Settings.InfiniteAmmo = state
+    end
+})
+
+Weapon_Toggle.Option:AddToggle({
+    Name = "No Recoil & Spread",
+    Callback = function(state)
+        Weapon_Settings.NoRecoil = state
+    end,
+    callback = function(state)
+        Weapon_Settings.NoRecoil = state
+    end
+})
+
+Weapon_Toggle.Option:AddToggle({
+    Name = "Rapid Fire (Automatic)",
+    Callback = function(state)
+        Weapon_Settings.RapidFire = state
+    end,
+    callback = function(state)
+        Weapon_Settings.RapidFire = state
+    end
+})
+
+-- Секция Перемещения (Флай и Машины)
+local MovementSection = Combat:AddSection({
+	Name = "Movement",
+	Position = 'right'
+})
+
+local Fly_Toggle = MovementSection:AddToggle({
+    Name = "CFrame Fly (MTC Bypass)",
+    Option = true,
+    Callback = function(state)
+        Fly_Settings.Enabled = state
+        if state then
+            startCFrameFly()
+        else
+            if flyConnection then
+                flyConnection:Disconnect()
+                flyConnection = nil
+            end
+            local char = LocalPlayer.Character
+            local hum = char and char:FindFirstChildOfClass("Humanoid")
+            if hum then
+                hum:ChangeState(Enum.HumanoidStateType.GettingUp)
+            end
+        end
+    end,
+    callback = function(state)
+        Fly_Settings.Enabled = state
+        if state then
+            startCFrameFly()
+        else
+            if flyConnection then
+                flyConnection:Disconnect()
+                flyConnection = nil
+            end
+            local char = LocalPlayer.Character
+            local hum = char and char:FindFirstChildOfClass("Humanoid")
+            if hum then
+                hum:ChangeState(Enum.HumanoidStateType.GettingUp)
+            end
+        end
+    end
+})
+
+Fly_Toggle.Option:AddToggle({
+    Name = "Fast Speed (100)",
+    Callback = function(state)
+        Fly_Settings.Speed = state and 100 or 50
+    end,
+    callback = function(state)
+        Fly_Settings.Speed = state and 100 or 50
+    end
+})
+
+local VehicleSpeed_Toggle = MovementSection:AddToggle({
+    Name = "Vehicle Speed Boost",
+    Option = true,
+    Callback = function(state)
+        VehicleSpeed_Settings.Enabled = state
+        if state then
+            startVehicleSpeed()
+        else
+            if vehicleConnection then
+                vehicleConnection:Disconnect()
+                vehicleConnection = nil
+            end
+        end
+    end,
+    callback = function(state)
+        VehicleSpeed_Settings.Enabled = state
+        if state then
+            startVehicleSpeed()
+        else
+            if vehicleConnection then
+                vehicleConnection:Disconnect()
+                vehicleConnection = nil
+            end
+        end
+    end
+})
+
+VehicleSpeed_Toggle.Option:AddToggle({
+    Name = "Insane Speed Boost",
+    Callback = function(state)
+        VehicleSpeed_Settings.SpeedValue = state and 220 or 80
+    end,
+    callback = function(state)
+        VehicleSpeed_Settings.SpeedValue = state and 220 or 80
+    end
+})
+
+-- Вкладка VISUAL (ESP)
+local Visual = Window:AddMenu({
+	Name = "VISUAL",
+	Icon = "eye"
+})
+
+local ESPSection = Visual:AddSection({
+	Name = "ESP",
+	Position = 'left'
+})
+
+local PlayerESP_Toggle = ESPSection:AddToggle({
+    Name = "Player ESP",
+    Option = true,
+    Callback = function(state)
+        ESP_Settings.PlayerESP = state
+    end,
+    callback = function(state)
+        ESP_Settings.PlayerESP = state
+    end
+})
+
+PlayerESP_Toggle.Option:AddToggle({
+    Name = "Boxes",
+    Callback = function(state)
+        ESP_Settings.PlayerBoxes = state
+    end,
+    callback = function(state)
+        ESP_Settings.PlayerBoxes = state
+    end
+})
+
+PlayerESP_Toggle.Option:AddToggle({
+    Name = "Names",
+    Callback = function(state)
+        ESP_Settings.PlayerNames = state
+    end,
+    callback = function(state)
+        ESP_Settings.PlayerNames = state
+    end
+})
+
+PlayerESP_Toggle.Option:AddToggle({
+    Name = "Distance",
+    Callback = function(state)
+        ESP_Settings.PlayerDistance = state
+    end,
+    callback = function(state)
+        ESP_Settings.PlayerDistance = state
+    end
+})
+
+PlayerESP_Toggle.Option:AddToggle({
+    Name = "Team Check",
+    Callback = function(state)
+        ESP_Settings.PlayerTeamCheck = state
+    end,
+    callback = function(state)
+        ESP_Settings.PlayerTeamCheck = state
+    end
+})
+
+local VehicleESP_Toggle = ESPSection:AddToggle({
+    Name = "Vehicle ESP",
+    Option = true,
+    Callback = function(state)
+        ESP_Settings.VehicleESP = state
+    end,
+    callback = function(state)
+        ESP_Settings.VehicleESP = state
+    end
+})
+
+VehicleESP_Toggle.Option:AddToggle({
+    Name = "Highlights",
+    Callback = function(state)
+        ESP_Settings.VehicleHighlights = state
+    end,
+    callback = function(state)
+        ESP_Settings.VehicleHighlights = state
+    end
+})
+
+VehicleESP_Toggle.Option:AddToggle({
+    Name = "Names",
+    Callback = function(state)
+        ESP_Settings.VehicleNames = state
+    end,
+    callback = function(state)
+        ESP_Settings.VehicleNames = state
+    end
+})
+
+VehicleESP_Toggle.Option:AddToggle({
+    Name = "Distance",
+    Callback = function(state)
+        ESP_Settings.VehicleDistance = state
+    end,
+    callback = function(state)
+        ESP_Settings.VehicleDistance = state
+    end
+})
+
+-- Секция настроек камеры (FOV Changer)
+local CameraSection = Visual:AddSection({
+	Name = "Camera Settings",
+	Position = 'right'
+})
+
+local FOV_Toggle = CameraSection:AddToggle({
+    Name = "Enable FOV Changer",
+    Callback = function(state)
+        toggleFOV(state)
+    end,
+    callback = function(state)
+        toggleFOV(state)
+    end
+})
+
+CameraSection:AddSlider({
+    Name = "Field Of View",
+    Min = 30,
+    Max = 140,
+    min = 30,
+    max = 140,
+    Default = 70,
+    default = 70,
+    Callback = function(value)
+        Camera_Settings.FOVValue = value
+    end,
+    callback = function(value)
+        Camera_Settings.FOVValue = value
+    end
+})
+
+-- ==========================================
+-- ИНИЦИАЛИЗАЦИЯ И ОПТИМИЗИРОВАННЫЕ ЦИКЛЫ
+-- ==========================================
+
+-- Игроки
+for _, p in ipairs(Players:GetPlayers()) do
+    if p ~= LocalPlayer then
+        p.CharacterAdded:Connect(function()
+            task.wait(0.5)
+            applyPlayerESP(p)
+        end)
+        if p.Character then
+            applyPlayerESP(p)
+        end
+    end
+end
+
+Players.PlayerAdded:Connect(function(p)
+    p.CharacterAdded:Connect(function()
+        task.wait(0.5)
+        applyPlayerESP(p)
+    end)
+end)
+
+Players.PlayerRemoving:Connect(function(p)
+    removePlayerESP(p)
+end)
+
+-- Легкое и быстрое сканирование техники
+local function scanVehicles()
+    for _, child in ipairs(workspace:GetChildren()) do
+        if child:IsA("Model") and isVehicle(child) then
+            applyVehicleESP(child)
+        elseif child.Name == "Vehicles" or child.Name == "Tanks" then
+            for _, subChild in ipairs(child:GetChildren()) do
+                if subChild:IsA("Model") and isVehicle(subChild) then
+                    applyVehicleESP(subChild)
+                end
+            end
+        end
+    end
+end
+
+-- Единый оптимизированный цикл для обновления ESP
+task.spawn(function()
+    while true do
+        task.wait(0.1)
+        
+        -- Обновление игроков
+        for player, objects in pairs(playerESP_Objects) do
+            pcall(function()
+                local char = player.Character
+                local root = char and char:FindFirstChild("HumanoidRootPart")
+                if not player.Parent or not char or not char.Parent or not root then
+                    removePlayerESP(player)
+                    return
+                end
+                
+                local billboard, label, boxBillboard, boxFrame, highlight
+                for _, obj in ipairs(objects) do
+                    if obj.Name == "MTC_Player_Billboard" then
+                        billboard = obj
+                        label = obj:FindFirstChildOfClass("TextLabel")
+                    elseif obj.Name == "MTC_Player_Box" then
+                        boxBillboard = obj
+                        boxFrame = obj:FindFirstChildOfClass("Frame")
+                    elseif obj.Name == "MTC_Player_Highlight" then
+                        highlight = obj
+                    end
+                end
+                
+                local isFriendly = (player.Team == LocalPlayer.Team and player.Team ~= nil)
+                local teamAllowed = (not ESP_Settings.PlayerTeamCheck or not isFriendly)
+                local isEnabled = ESP_Settings.PlayerESP and teamAllowed
+                
+                if isEnabled then
+                    if ESP_Settings.PlayerNames or ESP_Settings.PlayerDistance then
+                        if billboard then billboard.Enabled = true end
+                        if label then
+                            local text = ""
+                            if ESP_Settings.PlayerNames then
+                                text = player.DisplayName or player.Name
+                            end
+                            if ESP_Settings.PlayerDistance then
+                                local dist = math.round((root.Position - Camera.Focus.Position).Magnitude)
+                                text = (text ~= "" and text .. " [" .. dist .. "m]") or ("[" .. dist .. "m]")
+                            end
+                            label.Text = text
+                            label.TextColor3 = getTeamColor(player)
+                        end
+                    else
+                        if billboard then billboard.Enabled = false end
+                    end
+                    
+                    if ESP_Settings.PlayerBoxes then
+                        if boxBillboard then boxBillboard.Enabled = true end
+                        if boxFrame then boxFrame.BorderColor3 = getTeamColor(player) end
+                        if highlight then
+                            highlight.Enabled = true
+                            highlight.FillColor = getTeamColor(player)
+                        end
+                    else
+                        if boxBillboard then boxBillboard.Enabled = false end
+                        if highlight then highlight.Enabled = false end
+                    end
+                else
+                    if billboard then billboard.Enabled = false end
+                    if boxBillboard then boxBillboard.Enabled = false end
+                    if highlight then highlight.Enabled = false end
+                end
+            end)
+        end
+        
+        -- Обновление техники
+        for veh, objects in pairs(vehicleESP_Objects) do
+            pcall(function()
+                local part = veh.PrimaryPart or veh:FindFirstChildOfClass("VehicleSeat") or veh:FindFirstChild("Engine") or veh:FindFirstChildOfClass("BasePart")
+                if not veh.Parent or not part or not part.Parent then
+                    removeVehicleESP(veh)
+                    return
+                end
+                
+                local billboard, label, highlight
+                for _, obj in ipairs(objects) do
+                    if obj.Name == "MTC_Vehicle_Billboard" then
+                        billboard = obj
+                        label = obj:FindFirstChildOfClass("TextLabel")
+                    elseif obj.Name == "MTC_Vehicle_Highlight" then
+                        highlight = obj
+                    end
+                end
+                
+                if ESP_Settings.VehicleESP then
+                    if ESP_Settings.VehicleNames or ESP_Settings.VehicleDistance then
+                        if billboard then billboard.Enabled = true end
+                        if label then
+                            local text = ""
+                            if ESP_Settings.VehicleNames then
+                                text = veh.Name
+                            end
+                            if ESP_Settings.VehicleDistance then
+                                local AmericanDist = math.round((part.Position - Camera.Focus.Position).Magnitude)
+                                text = (text ~= "" and text .. " [" .. AmericanDist .. "m]") or ("[" .. AmericanDist .. "m]")
+                            end
+                            label.Text = text
+                        end
+                    else
+                        if billboard then billboard.Enabled = false end
+                    end
+                    
+                    if ESP_Settings.VehicleHighlights then
+                        if highlight then highlight.Enabled = true end
+                    else
+                        if highlight then highlight.Enabled = false end
+                    end
+                else
+                    if billboard then billboard.Enabled = false end
+                    if highlight then highlight.Enabled = false end
+                end
+            end)
+        end
+    end
+end)
+
+-- Автоматический подхват новых хитбоксов в фоне
+workspace.DescendantAdded:Connect(function(obj)
+    if Hitbox_Settings.Enabled and obj:IsA("BasePart") then
+        if isPartValidForExpansion(obj) then
+            local name = obj.Name:lower()
+            for _, pattern in ipairs(Hitbox_Settings.Patterns) do
+                if name:find(pattern, 1, true) then
+                    ExpandHitbox(obj)
+                    break
+                end
+            end
+        end
+    end
+end)
+
+-- Редкие задачи (сканирование техники, хитбоксов и оружия) — раз в 1.5 секунды
+task.spawn(function()
+    while true do
+        pcall(scanVehicles)
+        if Hitbox_Settings.Enabled then
+            pcall(ScanAndApplyHitboxes)
+        end
+        if Weapon_Settings.Enabled then
+            pcall(ScanAndApplyWeaponMods)
+        end
+        task.wait(1.5)
+    end
+end)
+
+-- Запуск логики аимбота
+task.spawn(startAimbot)
+
+-- ==========================================
+-- ИНДИКАТОР УСПЕШНОЙ ЗАГРУЗКИ ДО ДНА
+-- ==========================================
+ScriptFullyLoaded = true
+
+-- Финал выполнения. Возвращаем таблицу с результатами обхода Adonis, 
+-- не нарушая синтаксис компиляции Lua
+return {
+    Hooked = Hooked,
+    DetectedHooked = Detected ~= nil,
+    KillHooked = Kill ~= nil,
+    Status = _G.Status
+}
